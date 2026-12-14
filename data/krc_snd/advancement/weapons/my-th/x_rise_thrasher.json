@@ -11,7 +11,7 @@
 			  "predicate": {
 				"equipment": {
 				  "mainhand": {
-					"items": "kamenridercraft:x_rise_thrasher"
+					"items": "#krc_snd:item_alias/x_rise_thrasher"
 				  }
 				}
 			  }

@@ -1,0 +1,8 @@
+{
+  "parent": "krc_snd:flags/root",
+  "criteria": {
+	"x_rise_buckle": {
+	  "trigger": "minecraft:impossible"
+	}
+  }
+}
