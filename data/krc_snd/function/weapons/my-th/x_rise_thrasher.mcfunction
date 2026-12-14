@@ -1,0 +1,4 @@
+execute unless items entity @s armor.feet kamenridercraft:my_th_driver run playsound kamenridercraft:x_rise_thrasher_1 player @a[scores={krc.configs.weapon_snd=1}] ~ ~1 ~
+execute if items entity @s armor.feet kamenridercraft:my_th_driver unless score @s toku.form1 matches 15..17 run playsound kamenridercraft:x_rise_thrasher_1 player @a[scores={krc.configs.weapon_snd=1}] ~ ~1 ~
+execute if items entity @s armor.feet kamenridercraft:my_th_driver if score @s toku.form1 matches 15..17 run playsound kamenridercraft:x_rise_thrasher_2 player @a[scores={krc.configs.weapon_snd=1}] ~ ~1 ~
+advancement revoke @s only krc_snd:weapons/my-th/x_rise_thrasher
