@@ -22,13 +22,12 @@ execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if 
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:gochipod run tag @s add special_gochizo
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:hexenheim_gochizo run tag @s add special_gochizo
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:hexenheim_gochizo run tag @s add sweets
-execute if score @s krc.henshin-stage matches 4 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:chocodongun run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:belt_gavv_close",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 14..15 if entity @n[type=item,distance=..5,tag=valid,tag=gochipod] run function krc_snd:play_global {name:"kamenridercraft:gochipod_flip",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 14 if entity @n[type=item,distance=..5,tag=valid,tag=gochipod] run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_master
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 14..15 if entity @n[type=item,distance=..5,tag=valid,tag=gochipod] run scoreboard players set @s krc.henshin-stage 3
+execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 15..16 if entity @n[type=item,distance=..5,tag=valid,tag=gochipod] run function krc_snd:play_global {name:"kamenridercraft:gochipod_flip",scope:"henshin_snd"}
+execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 15 if entity @n[type=item,distance=..5,tag=valid,tag=gochipod] run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_master
+execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 15..16 if entity @n[type=item,distance=..5,tag=valid,tag=gochipod] run scoreboard players set @s krc.henshin-stage 3
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:belt_gavv_open",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/gavv/gochizo 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=!gochipod,tag=!sweets] run function krc_snd:play_global {name:"kamenridercraft:gochizo_taste",scope:"henshin_snd"}
@@ -79,7 +78,7 @@ execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distan
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=ice] run advancement grant @s only krc_snd:henshin/gavv/gavv_standby_blizzardsorbet 1
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=gochipod] run advancement grant @s only krc_snd:henshin/gavv/gavv_standby_gochipod 1
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=sweets] run advancement grant @s only krc_snd:henshin/gavv/gavv_sweets_standby 1
-execute if score @s krc.henshin-stage matches 3 unless score @s toku.form1 matches 14..15 if entity @n[type=item,distance=..5,tag=gochipod] run scoreboard players set @s krc.seq1 34
+execute if score @s krc.henshin-stage matches 3 unless score @s toku.form1 matches 15..16 if entity @n[type=item,distance=..5,tag=gochipod] run scoreboard players set @s krc.seq1 34
 execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.henshin-stage 4
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=!ice,tag=!gochipod] run function krc_snd:play_global {name:"kamenridercraft:belt_gavv_eat",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=ice] run function krc_snd:play_global {name:"kamenridercraft:belt_gavv_eat_ice",scope:"henshin_snd"}
@@ -101,8 +100,6 @@ execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gavv_standby_blizzardsorbet
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gavv_standby_gochipod
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gavv_standby_hexenheim
-execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:chocodongun run function krc_snd:play_global {name:"kamenridercraft:gochizo_pop_out",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:chocodongun run advancement grant @s only krc_snd:henshin/gavv/gavv_chocodon_seq 1
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/gavv/root
