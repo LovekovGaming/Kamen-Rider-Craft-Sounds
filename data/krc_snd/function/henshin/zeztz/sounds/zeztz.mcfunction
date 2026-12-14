@@ -133,6 +133,17 @@ execute if score @s toku.form1 matches 16 if score @s krc.seq1 matches 55 run ti
 execute if score @s toku.form1 matches 16 if score @s krc.seq1 matches 151 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.full_charge","color":"red"}
 execute if score @s toku.form1 matches 16 if score @s[advancements={krc_snd:flags/zeztz/temporary={zeztz_eyes_open=false}}] krc.seq1 matches 151 run scoreboard players set @s krc.seq1 314
 execute if score @s toku.form1 matches 16 if score @s[advancements={krc_snd:flags/zeztz/temporary={zeztz_eyes_open=true}}] krc.seq1 matches 230 run scoreboard players set @s krc.seq1 314
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 44 run function krc_snd:play_global {name:"kamenridercraft:physicam_advance",scope:"henshin_snd"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 46 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zeztz.good_morning","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"black","obfuscated":true}]
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 71 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zeztz.good_morning","color":"dark_aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"black","obfuscated":true}]
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 94 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zeztz.good_morning","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"aqua"}]
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 149 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.zeztz","color":"red"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 163 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.zeztz","color":"gold"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 177 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.zeztz","color":"white"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 191 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.zeztz","color":"dark_red"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 202 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.zeztz","color":"aqua"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 268 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.advance","color":"red"}
+execute if score @s toku.form1 matches 17 if score @s[advancements={krc_snd:flags/zeztz/temporary={zeztz_eyes_open=false}}] krc.seq1 matches 268 run scoreboard players set @s krc.seq1 314
 
 execute if score @s krc.seq1 matches ..313 run return 0
 execute if entity @s[advancements={krc_snd:flags/zeztz/temporary={zeztz_eyes_open=true}}] run function krc_snd:play_global {name:"kamenridercraft:zeztz_eyes_open",scope:"henshin_snd"}

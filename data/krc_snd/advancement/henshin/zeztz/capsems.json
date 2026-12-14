@@ -52,6 +52,9 @@
 	"agent": {
 	  "trigger": "minecraft:impossible"
 	},
+	"advance": {
+	  "trigger": "minecraft:impossible"
+	},
 	"special": {
 	  "trigger": "minecraft:impossible"
 	},
@@ -137,6 +140,7 @@
 	  "orderm",
 	  "rise",
 	  "agent",
+	  "advance",
 	  "special",
 	  "charge",
 	  "erase",

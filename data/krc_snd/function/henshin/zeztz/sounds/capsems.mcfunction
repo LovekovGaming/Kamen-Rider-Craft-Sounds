@@ -37,6 +37,8 @@ execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={catastrom=true
 execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={orderm=true}}] run function krc_snd:play_global {name:"kamenridercraft:dualmare_orderm",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={orderm=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.orderm","color":"aqua"}
 execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={rise=true}}] run function krc_snd:play_global {name:"kamenridercraft:exdreamrise_capsem",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={advance=true}}] run function krc_snd:play_global {name:"kamenridercraft:advance_capsem",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={advance=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.advance","color":"red"}
 execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={special=true}}] run function krc_snd:play_global {name:"kamenridercraft:zeztz_zeroider_capsem",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={special=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.special","color":"white"}
 execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={charge=true}}] run function krc_snd:play_global {name:"kamenridercraft:charge_capsem",scope:"henshin_snd"}
