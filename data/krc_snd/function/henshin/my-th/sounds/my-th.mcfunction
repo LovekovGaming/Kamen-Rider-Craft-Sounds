@@ -14,10 +14,10 @@ execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 16 run tit
 execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 60 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.turtle_2","color":"green"}
 execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 127 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.turtle_frame","color":"gold"}
 execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 127 run scoreboard players set @s krc.seq1 217
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 16 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.qilin_1","color":"dark_red"}
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 54 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.qilin_2","color":"gold"}
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 128 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.qilin_frame","color":"yellow"}
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 128 run scoreboard players set @s krc.seq1 217
+execute if score @s toku.form1 matches 4..5 if score @s krc.seq1 matches 16 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.qilin_1","color":"dark_red"}
+execute if score @s toku.form1 matches 4..5 if score @s krc.seq1 matches 54 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.qilin_2","color":"gold"}
+execute if score @s toku.form1 matches 4..5 if score @s krc.seq1 matches 128 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.qilin_frame","color":"yellow"}
+execute if score @s toku.form1 matches 4..5 if score @s krc.seq1 matches 128 run scoreboard players set @s krc.seq1 217
 execute if score @s toku.form1 matches 8 if score @s krc.seq1 matches 15 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.wolf_1","color":"dark_purple"}
 execute if score @s toku.form1 matches 8 if score @s krc.seq1 matches 74 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.wolf_2","color":"aqua"}
 execute if score @s toku.form1 matches 8 if score @s krc.seq1 matches 151 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.wolf_frame","color":"dark_purple"}
@@ -34,10 +34,10 @@ execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 15 run ti
 execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 87 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.mouse_2","color":"yellow"}
 execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 127 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.mouse_2","color":"yellow"}
 execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 197 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.fire_frame","color":"red"}
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 30 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.dragon_1","color":"blue"}
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 77 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_2","color":"yellow"}
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 117 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_2","color":"yellow"}
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 217 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.dragon_rising","color":"blue"}
+execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 30 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.dragon_1","color":"blue"}
+execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 77 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_2","color":"yellow"}
+execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 117 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_2","color":"yellow"}
+execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 217 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.dragon_rising","color":"blue"}
 execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 13 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.hedgehog","color":"gold"}
 execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 13 run scoreboard players set @s krc.seq1 217
 execute if score @s toku.form1 matches 22 if score @s krc.seq1 matches 13 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.elephant","color":"blue"}
