@@ -1,0 +1,8 @@
+advancement revoke @s only krc_snd:mobs/heisei/rengeza_bujin_gaim
+execute as @n[type=kamenridercraft:bujin_gaim,tag=!sounded_2,nbt={HurtTime:10s}] store result score @s krc.seq2 run data get entity @s Health
+execute as @n[type=kamenridercraft:bujin_gaim,tag=!sounded_2,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:blood_orange_lockseed_ochimusha"}] if score @s krc.seq2 matches ..24 run tag @s add sound_active
+execute as @n[type=kamenridercraft:bujin_gaim,tag=!sounded_2,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:blood_orange_lockseed_ochimusha"}] if score @s krc.seq2 matches ..24 run playsound kamenridercraft:bravo_henshin hostile @a[scores={krc.configs.mob_snd=1}] ~ ~1 ~
+execute as @n[type=kamenridercraft:bujin_gaim,tag=!sounded_2,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:blood_orange_lockseed_ochimusha"}] if score @s krc.seq2 matches ..24 run schedule function krc_snd:mobs/heisei/bujin_gaim_seq 1t replace
+execute as @n[type=kamenridercraft:bujin_gaim,tag=!sounded_2,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:blood_orange_lockseed_ochimusha"}] run tag @s remove sounded
+execute as @n[type=kamenridercraft:bujin_gaim,tag=!sounded_2,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:blood_orange_lockseed_ochimusha"}] if score @s krc.seq2 matches ..24 run tag @s add sounded_2
+execute as @n[type=kamenridercraft:bujin_gaim,tag=sounded_2,nbt={HurtTime:10s}] run scoreboard players reset @s krc.seq2
