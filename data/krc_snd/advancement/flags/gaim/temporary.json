@@ -6,6 +6,9 @@
 	},
 	"sengoku_driver_switch": {
 	  "trigger": "minecraft:impossible"
+	},
+	"heisei_rider_lockseed": {
+	  "trigger": "minecraft:impossible"
 	}
   }
 }
