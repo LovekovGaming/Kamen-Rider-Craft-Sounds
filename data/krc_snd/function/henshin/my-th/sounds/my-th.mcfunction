@@ -38,6 +38,11 @@ execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 30 ru
 execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 77 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_2","color":"yellow"}
 execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 117 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_2","color":"yellow"}
 execute if score @s toku.form1 matches 15..16 if score @s krc.seq1 matches 217 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.dragon_rising","color":"blue"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 30 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rabbit_1","color":"aqua"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 100 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_1","color":"yellow"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 140 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rising_1","color":"yellow"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 192 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.rabbit_rising","color":"aqua"}
+execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 192 run scoreboard players set @s krc.seq1 217
 execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 13 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.hedgehog","color":"gold"}
 execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 13 run scoreboard players set @s krc.seq1 217
 execute if score @s toku.form1 matches 22 if score @s krc.seq1 matches 13 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.elephant","color":"blue"}

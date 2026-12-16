@@ -17,6 +17,7 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ride_x-eggs_1_en
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ride_x-eggs_5_rising
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ride_x-eggs_5_rising_ability
+stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ride_x-eggs_4_rising
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:harinezumi_seed_x-eggs
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:zou_seed_x-eggs
 
@@ -39,6 +40,7 @@ execute if score @s toku.form1 matches 15 if score Form_Difference toku.form1 ma
 execute if score @s[advancements={tokudata:hooks/transform=false}] toku.form1 matches 16 run function krc_snd:play_global {name:"kamenridercraft:ride_x-eggs_5_rising",scope:"henshin_snd"}
 execute if score @s[advancements={tokudata:hooks/transform=true}] toku.form1 matches 16 run function krc_snd:play_global {name:"kamenridercraft:ride_x-eggs_5_rising_ability",scope:"henshin_snd"}
 execute if score @s[advancements={tokudata:hooks/transform=true}] toku.form1 matches 16 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.dragon_1","color":"blue"}
+execute if score @s toku.form1 matches 17 run function krc_snd:play_global {name:"kamenridercraft:ride_x-eggs_4_rising",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 21 run function krc_snd:play_global {name:"kamenridercraft:harinezumi_seed_x-eggs",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 22 run function krc_snd:play_global {name:"kamenridercraft:zou_seed_x-eggs",scope:"henshin_snd"}
 
