@@ -1,0 +1,4 @@
+advancement revoke @s only krc_snd:mobs/heisei/kurokage_trooper_suika
+execute as @n[type=kamenridercraft:kurokage_trooper,tag=!sounded,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{"slot_tex1":"kamenridercraft:suika_lockseed"}] run tag @s add sound_active
+execute as @n[type=kamenridercraft:kurokage_trooper,tag=!sounded,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{"slot_tex1":"kamenridercraft:suika_lockseed"}] run playsound kamenridercraft:gaim_henshin hostile @a[scores={krc.configs.mob_snd=1}] ~ ~1 ~
+execute as @n[type=kamenridercraft:kurokage_trooper,tag=!sounded,nbt={HurtTime:10s}] if items entity @s armor.feet *[minecraft:custom_data~{"slot_tex1":"kamenridercraft:suika_lockseed"}] run schedule function krc_snd:mobs/heisei/kurokage_trooper_seq 1t replace
