@@ -47,5 +47,8 @@ execute if score @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={survi
 execute if score @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={survive=true}}] krc.configs.ryuki_type matches 1 unless items entity @s armor.feet kamenridercraft:v_buckle_knight run function krc_snd:play_global {name:"kamenridercraft:dragon_knight_survive_mode",scope:"henshin_snd"}
 execute if score @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={survive=true}}] krc.configs.ryuki_type matches 1 if items entity @s armor.feet kamenridercraft:v_buckle_knight run function krc_snd:play_global {name:"kamenridercraft:wing_knight_survive_mode",scope:"henshin_snd"}
 execute if score @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={survive=true}}] krc.configs.ryuki_type matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ryuki.survive_mode"}
+execute if entity @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={legend_vent=true}}] run function krc_snd:play_global {name:"kamenridercraft:legend_vent",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={legend_vent=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ryuki.legend_vent"}
+
 scoreboard players set @s krc.seq1 0
 advancement revoke @s only krc_snd:henshin/ryuki/advent_card_sound

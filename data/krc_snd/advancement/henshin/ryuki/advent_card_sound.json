@@ -46,6 +46,9 @@
 	"survive": {
       "trigger": "minecraft:impossible"
     },
+	"legend_vent": {
+      "trigger": "minecraft:impossible"
+    },
     "2": {
       "trigger": "minecraft:tick",
       "conditions": {
@@ -98,7 +101,8 @@
 		"spin_vent",
 		"hold_vent",
 		"clear_vent",
-		"survive"
+		"survive",
+		"legend_vent"
 	],
 	[
 		"2"
