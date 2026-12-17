@@ -34,4 +34,3 @@ execute if score @s[advancements={tokudata:hooks/transform=true}] krc.henshin-st
 execute if score @s[advancements={tokudata:hooks/transform=true}] krc.henshin-stage matches 6 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:psyga_phone run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:faizlegs"}
 execute if score @s krc.henshin-stage matches 6.. run scoreboard players reset @s krc.henshin-stage
 advancement revoke @s from krc_snd:drop/555/root
-advancement revoke @s only krc_snd:henshin/common/reset

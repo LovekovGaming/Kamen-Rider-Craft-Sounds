@@ -10,4 +10,3 @@ execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:joker_t2_memory run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/w/root
-advancement revoke @s only krc_snd:henshin/common/reset

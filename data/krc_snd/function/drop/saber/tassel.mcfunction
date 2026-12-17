@@ -15,4 +15,3 @@ execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:tassel_dark_wonder_ride_book run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:sabertroso"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:tassel_dark_wonder_ride_book run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:saberlegs"}
 advancement revoke @s from krc_snd:drop/saber/root
-advancement revoke @s only krc_snd:henshin/common/reset

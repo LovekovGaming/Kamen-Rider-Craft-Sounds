@@ -35,4 +35,3 @@ execute if items entity @n[type=item,distance=..5,tag=valid] contents kamenrider
 
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/zero-one/root
-advancement revoke @s only krc_snd:henshin/common/reset

@@ -18,4 +18,3 @@ execute if score @s krc.henshin-stage matches 6 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 6 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:beta_mission_memory run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:faiztroso"}
 execute if score @s krc.henshin-stage matches 6 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:beta_mission_memory run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:faizlegs"}
 advancement revoke @s from krc_snd:drop/555/root
-advancement revoke @s only krc_snd:henshin/common/reset

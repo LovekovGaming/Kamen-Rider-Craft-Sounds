@@ -9,4 +9,3 @@ execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:goro_wine_bottle run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gtroso"}
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:goro_wine_bottle run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:glegs"}
 advancement revoke @s from krc_snd:drop/extras/root
-advancement revoke @s only krc_snd:henshin/common/reset

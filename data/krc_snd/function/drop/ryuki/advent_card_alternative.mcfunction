@@ -6,4 +6,3 @@ execute if score @s krc.configs.ryuki_type matches 1 as @n[type=item,distance=..
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:slash_dagger_vent run function krc_snd:drop/common/return_item
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:accele_vent run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/ryuki/root
-advancement revoke @s only krc_snd:henshin/common/reset

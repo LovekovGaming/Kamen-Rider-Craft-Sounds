@@ -14,4 +14,3 @@ execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ikaros_switch run scoreboard players set @s krc.seq1 0
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ikaros_switch run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/fourze/root
-advancement revoke @s only krc_snd:henshin/common/reset

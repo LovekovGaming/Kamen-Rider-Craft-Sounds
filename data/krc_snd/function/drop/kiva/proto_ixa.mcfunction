@@ -12,4 +12,3 @@ execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ixa_knuckle run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:kivatroso"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ixa_knuckle run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:kivalegs"}
 advancement revoke @s from krc_snd:drop/kiva/root
-advancement revoke @s only krc_snd:henshin/common/reset

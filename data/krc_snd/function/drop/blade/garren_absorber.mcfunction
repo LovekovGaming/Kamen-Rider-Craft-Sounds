@@ -17,4 +17,3 @@ execute if score @s krc.henshin-stage matches 3.. run stopsound @a[scores={krc.c
 execute if score @s krc.henshin-stage matches 3.. run advancement revoke @s only krc_snd:henshin/blade/king_form_standby
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage
 advancement revoke @s from krc_snd:drop/blade/root
-advancement revoke @s only krc_snd:henshin/common/reset

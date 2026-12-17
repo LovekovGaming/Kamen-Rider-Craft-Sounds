@@ -19,4 +19,3 @@ execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:tsukuyomi_ridewatch run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zi_o_legs"}
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:tsukuyomi_ridewatch run scoreboard players set @s krc.seq1 0
 advancement revoke @s from krc_snd:drop/zi-o/root
-advancement revoke @s only krc_snd:henshin/common/reset

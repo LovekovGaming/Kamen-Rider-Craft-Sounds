@@ -10,4 +10,3 @@ execute if score @s krc.henshin-stage matches 2 if score @s krc.configs.ryuki_ty
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 execute if score @s krc.henshin-stage matches 2.. run scoreboard players reset @s krc.henshin-stage
 advancement revoke @s from krc_snd:drop/ryuki/root
-advancement revoke @s only krc_snd:henshin/common/reset

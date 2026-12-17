@@ -5,4 +5,3 @@ execute if items entity @n[type=item,distance=..5,predicate=ssc_snd:valid_item] 
 execute if items entity @n[type=item,distance=..5,predicate=ssc_snd:valid_item] contents kamenridercraft:kirider_card run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:typhoon_kirider"}
 execute as @n[type=item,distance=..5,predicate=ssc_snd:valid_item] if items entity @s contents kamenridercraft:kirider_card run function ssc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/extras/root
-advancement revoke @s only krc_snd:henshin/common/reset

@@ -10,4 +10,3 @@ execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:chaos_ring_shion run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:ride_kamens_legs"}
 execute if score @s krc.henshin-stage matches 2.. run scoreboard players reset @s krc.henshin-stage
 advancement revoke @s from krc_snd:drop/ride_kamens/root
-advancement revoke @s only krc_snd:henshin/common/reset

@@ -104,4 +104,3 @@ execute if score @s krc.henshin-stage matches 5 unless score @s toku.form2 match
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/w/root
-advancement revoke @s only krc_snd:henshin/common/reset
