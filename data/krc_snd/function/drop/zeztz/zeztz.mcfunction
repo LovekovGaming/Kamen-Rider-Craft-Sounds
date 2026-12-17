@@ -22,6 +22,7 @@ execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entit
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 12..13 if entity @n[type=item,distance=..5,tag=valid,tag=dualmare] run scoreboard players add @s krc.henshin-stage 1
+execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/zeztz/standby_root
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=dualmare] run function krc_snd:play_global {name:"kamenridercraft:dualmare_in",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:sneaking unless items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:dualmare_capsem_orderm"}] if entity @n[type=item,distance=..5,tag=valid,tag=dualmare] run advancement grant @s only krc_snd:henshin/zeztz/capsems catastrom
 execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:sneaking unless items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:dualmare_capsem_orderm"}] if entity @n[type=item,distance=..5,tag=valid,tag=dualmare] run advancement grant @s only krc_snd:henshin/zeztz/zeztz_standby_catastrom 1
@@ -41,7 +42,6 @@ execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:shock_capsem run advancement grant @s only krc_snd:henshin/zeztz/zeztz_standby 1
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:advance_capsem run advancement grant @s only krc_snd:henshin/zeztz/capsems advance
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:shock_capsem run advancement grant @s only krc_snd:henshin/zeztz/nox_knight_standby 1
-execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/zeztz/standby_root
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:zeztz_standby
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nox_knight_standby
