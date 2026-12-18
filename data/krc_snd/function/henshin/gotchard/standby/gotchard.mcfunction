@@ -10,5 +10,4 @@ execute if entity @s[advancements={krc_snd:henshin/gotchard/gotchard_standby={2=
 execute if entity @s[advancements={krc_snd:henshin/gotchard/gotchard_standby={2=true}}] if score @s krc.seq1 matches 60 if score @s krc.seq2 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:gotchardriver_standby_1",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/gotchard/gotchard_standby={2=true}}] if score @s krc.seq1 matches 60 if score @s krc.seq2 matches 1.. run scoreboard players add @s krc.seq1 30
 
-execute if score @s krc.seq1 matches ..124 run return 0
-scoreboard players set @s krc.seq1 59
+execute if score @s krc.seq1 matches 125.. run scoreboard players set @s krc.seq1 59

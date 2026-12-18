@@ -3,5 +3,4 @@ scoreboard players add @s krc.seq1 1
 
 execute if score @s krc.seq1 matches 19 run function krc_snd:play_global {name:"kamenridercraft:swordriver_standby_ikazuchi",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..91 run return 0
-scoreboard players set @s krc.seq1 18
+execute if score @s krc.seq1 matches 92.. run scoreboard players set @s krc.seq1 18

@@ -5,5 +5,4 @@ execute if score @s krc.seq1 matches 28 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq1 matches 58 run function krc_snd:play_global {name:"kamenridercraft:ghost_driver_standby_necrom",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 58 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ghost.batchirimiya","color":"green"}," ",{"translate":"sound.kamenridercraft.ghost.batchirimiya","color":"green"}]
 
-execute if score @s krc.seq1 matches ..96 run return 0
-scoreboard players set @s krc.seq1 57
+execute if score @s krc.seq1 matches 97.. run scoreboard players set @s krc.seq1 57

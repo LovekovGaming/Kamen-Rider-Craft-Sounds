@@ -6,5 +6,4 @@ execute if score @s krc.seq1 matches 47 if score @s krc.configs.dread_standby ma
 execute if score @s krc.seq1 matches 47 if score @s krc.configs.dread_standby matches 1 run function krc_snd:play_global {name:"kamenridercraft:dreadriver_standby_scan_alt",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 47 if score @s krc.configs.dread_standby matches 1 run scoreboard players set @s krc.seq1 25
 
-execute if score @s krc.seq1 matches ..105 run return 0
-scoreboard players set @s krc.seq1 46
+execute if score @s krc.seq1 matches 106.. run scoreboard players set @s krc.seq1 46

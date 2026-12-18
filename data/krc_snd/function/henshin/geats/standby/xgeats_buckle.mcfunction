@@ -4,6 +4,4 @@ scoreboard players add @s krc.seq1 1
 execute if score @s krc.henshin-stage matches 1 if score @s krc.seq1 matches 64 run function krc_snd:play_global {name:"kamenridercraft:xgeats_standby",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2.. if score @s krc.seq1 matches 64 run function krc_snd:play_global {name:"kamenridercraft:desire_driver_standby_xgeats",scope:"henshin_snd"}
 
-execute if score @s krc.henshin-stage matches 1 if score @s krc.seq1 matches ..134 run return 0
-execute if score @s krc.henshin-stage matches 2.. if score @s krc.seq1 matches ..139 run return 0
-scoreboard players set @s krc.seq1 63
+execute if score @s krc.henshin-stage matches 1.. unless entity @s[scores={krc.henshin-stage=1,krc.seq1=..134}] unless entity @s[scores={krc.henshin-stage=2..,krc.seq1=..139}] run scoreboard players set @s krc.seq1 62

@@ -6,5 +6,4 @@ execute if score @s krc.seq2 matches 17 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq2 matches 42 run function krc_snd:play_global {name:"kamenridercraft:bite_cookie",scope:"henshin_snd"}
 execute if score @s krc.seq2 matches 42 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.bite_cookie_2","color":"dark_purple"}
 
-execute if score @s krc.seq2 matches ..65 run return 0
-scoreboard players set @s krc.seq2 16
+execute if score @s krc.seq2 matches 66.. run scoreboard players set @s krc.seq2 16

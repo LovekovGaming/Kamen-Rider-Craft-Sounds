@@ -4,5 +4,4 @@ execute if score @s krc.seq1 matches 21 run function krc_snd:play_global {name:"
 execute if score @s krc.seq1 matches 21 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kiva.doron_doron","color":"gray"}
 execute if score @s krc.seq1 matches 100 run function krc_snd:play_global {name:"kamenridercraft:artificial_kivat_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..134 run return 0
-scoreboard players set @s krc.seq1 99
+execute if score @s krc.seq1 matches 135.. run scoreboard players set @s krc.seq1 99

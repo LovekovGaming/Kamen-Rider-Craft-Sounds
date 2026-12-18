@@ -3,5 +3,4 @@ scoreboard players add @s krc.seq1 1
 
 execute if score @s krc.seq1 matches 30 run function krc_snd:play_global {name:"kamenridercraft:genomix_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..76 run return 0
-scoreboard players set @s krc.seq1 29
+execute if score @s krc.seq1 matches 77.. run scoreboard players set @s krc.seq1 29

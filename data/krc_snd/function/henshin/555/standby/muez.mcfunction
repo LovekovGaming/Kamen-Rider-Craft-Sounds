@@ -10,5 +10,4 @@ execute if score @s krc.seq1 matches 8 run title @s[scores={krc.configs.sound_su
 execute if score @s krc.seq1 matches 9 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.standing_by","color":"blue"}
 execute if score @s krc.seq1 matches 25 run function krc_snd:play_global {name:"kamenridercraft:muez_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..43 run return 0
-scoreboard players set @s krc.seq1 24
+execute if score @s krc.seq1 matches 44.. run scoreboard players set @s krc.seq1 24

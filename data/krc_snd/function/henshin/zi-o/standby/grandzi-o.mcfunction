@@ -14,5 +14,4 @@ execute if score @s krc.seq1 matches 358 run title @a[scores={krc.configs.sound_
 execute if score @s krc.seq1 matches 398 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ghost.kaigan","color":"white"},"   ",{"translate":"sound.kamenridercraft.ex-aid.level_up","color":"white"},"   ",{"translate":"sound.kamenridercraft.build.best","color":"red"}," ",{"translate":"sound.kamenridercraft.build.match","color":"blue"}]
 execute if score @s krc.seq1 matches 418 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.rider_time","color":"light_purple"}
 
-execute if score @s krc.seq1 matches ..462 run return 0
-scoreboard players set @s krc.seq1 24
+execute if score @s krc.seq1 matches 463.. run scoreboard players set @s krc.seq1 24

@@ -3,5 +3,4 @@ scoreboard players add @s krc.seq1 1
 
 execute if score @s krc.seq1 matches 46 run function krc_snd:play_global {name:"kamenridercraft:gazer_zero_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..107 run return 0
-scoreboard players set @s krc.seq1 45
+execute if score @s krc.seq1 matches 108.. run scoreboard players set @s krc.seq1 45

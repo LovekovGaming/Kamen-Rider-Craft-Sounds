@@ -4,5 +4,4 @@ scoreboard players add @s krc.seq1 1
 execute if score @s krc.seq1 matches 18 run function krc_snd:henshin/gotchard/sounds/el_dorado_cards
 execute if score @s krc.seq1 matches 76 run function krc_snd:play_global {name:"kamenridercraft:eldoradriver_standby_scan",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..117 run return 0
-scoreboard players set @s krc.seq1 75
+execute if score @s krc.seq1 matches 118.. run scoreboard players set @s krc.seq1 75

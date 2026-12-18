@@ -4,5 +4,4 @@ scoreboard players add @s krc.seq1 1
 execute if score @s krc.seq1 matches 16 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.changing","color":"dark_red"}
 execute if score @s krc.seq1 matches 40 run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_standby_changing",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..105 run return 0
-scoreboard players set @s krc.seq1 39
+execute if score @s krc.seq1 matches 106.. run scoreboard players set @s krc.seq1 39

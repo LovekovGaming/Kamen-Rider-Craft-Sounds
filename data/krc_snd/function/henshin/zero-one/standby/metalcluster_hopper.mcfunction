@@ -3,5 +3,4 @@ scoreboard players add @s krc.seq1 1
 execute if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.lets_rise","color":"gray"}
 execute if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:metalcluster_hopper_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..133 run return 0
-scoreboard players set @s krc.seq1 64
+execute if score @s krc.seq1 matches 134.. run scoreboard players set @s krc.seq1 64

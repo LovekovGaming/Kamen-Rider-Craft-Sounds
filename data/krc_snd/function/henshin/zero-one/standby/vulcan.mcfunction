@@ -21,5 +21,4 @@ execute if score @s[tag=warning] krc.seq1 matches 46 run title @a[scores={krc.co
 execute if score @s[tag=warning] krc.seq1 matches 63 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zero-one.warning","color":"red"}," ",{"translate":"sound.kamenridercraft.zero-one.kamen_rider_2","color":"white"}," ",{"translate":"sound.kamenridercraft.zero-one.warning","color":"red"}]
 execute if score @s[tag=warning] krc.seq1 matches 80 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zero-one.warning","color":"red"}," ",{"translate":"sound.kamenridercraft.zero-one.kamen_rider_1","color":"white"}," ",{"translate":"sound.kamenridercraft.zero-one.warning","color":"red"}]
 
-execute if score @s krc.seq1 matches ..96 run return 0
-scoreboard players set @s krc.seq1 28
+execute if score @s krc.seq1 matches 97.. run scoreboard players set @s krc.seq1 28

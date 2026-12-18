@@ -5,5 +5,4 @@ execute if score @s krc.seq1 matches 5 run title @a[scores={krc.configs.sound_su
 execute if score @s krc.seq1 matches 21 if score @s krc.configs.psyga_type matches 0 run function krc_snd:play_global {name:"kamenridercraft:psyga_standby",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 21 if score @s krc.configs.psyga_type matches 1 run function krc_snd:play_global {name:"kamenridercraft:faiz_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..29 run return 0
-scoreboard players set @s krc.seq1 20
+execute if score @s krc.seq1 matches 30.. run scoreboard players set @s krc.seq1 20

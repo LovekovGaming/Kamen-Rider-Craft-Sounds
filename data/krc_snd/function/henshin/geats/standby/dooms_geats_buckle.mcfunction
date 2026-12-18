@@ -3,5 +3,4 @@ scoreboard players add @s krc.seq1 1
 
 execute if score @s krc.seq1 matches 74 run function krc_snd:play_global {name:"kamenridercraft:dooms_geats_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..134 run return 0
-scoreboard players set @s krc.seq1 73
+execute if score @s krc.seq1 matches 135.. run scoreboard players set @s krc.seq1 73

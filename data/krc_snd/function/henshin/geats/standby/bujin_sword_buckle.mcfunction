@@ -3,5 +3,4 @@ scoreboard players add @s krc.seq1 1
 
 execute if score @s krc.seq1 matches 34 run function krc_snd:play_global {name:"kamenridercraft:desire_driver_standby_bujin",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..101 run return 0
-scoreboard players set @s krc.seq1 33
+execute if score @s krc.seq1 matches 102.. run scoreboard players set @s krc.seq1 33

@@ -9,5 +9,4 @@ execute if score @s[tag=attack_ride] krc.seq1 matches 7 run title @a[scores={krc
 execute if score @s[tag=attack_ride] krc.seq1 matches 7 run tag @s remove attack_ride
 execute if score @s krc.seq1 matches 14 run function krc_snd:play_global {name:"kamenridercraft:diend_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..35 run return 0
-scoreboard players set @s krc.seq1 13
+execute if score @s krc.seq1 matches 36.. run scoreboard players set @s krc.seq1 13

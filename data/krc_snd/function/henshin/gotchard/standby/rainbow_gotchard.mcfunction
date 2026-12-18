@@ -4,5 +4,4 @@ scoreboard players add @s krc.seq1 1
 execute if score @s krc.seq1 matches 22 if score @s krc.henshin-stage matches 5 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gotchange","color":"aqua"}
 execute if score @s krc.seq1 matches 39 run function krc_snd:play_global {name:"kamenridercraft:nijigon_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..102 run return 0
-scoreboard players set @s krc.seq1 38
+execute if score @s krc.seq1 matches 103.. run scoreboard players set @s krc.seq1 38

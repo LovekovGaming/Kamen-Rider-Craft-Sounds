@@ -14,5 +14,4 @@ execute if score @s[tag=authorise_thouser] krc.seq1 matches 15 run function krc_
 execute if score @s[tag=authorise_thouser] krc.seq1 matches 15 run tag @s remove authorise_thouser
 execute if score @s krc.seq1 matches 30 run function krc_snd:play_global {name:"kamenridercraft:zero-one_driver_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..98 run return 0
-scoreboard players set @s krc.seq1 29
+execute if score @s krc.seq1 matches 99.. run scoreboard players set @s krc.seq1 29

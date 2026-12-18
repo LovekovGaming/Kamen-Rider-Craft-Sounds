@@ -4,5 +4,4 @@ scoreboard players add @s krc.seq1 1
 execute if score @s krc.seq1 matches 19 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.liner_on","color":"dark_gray"}
 execute if score @s krc.seq1 matches 42 run function krc_snd:play_global {name:"kamenridercraft:tenliner_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..107 run return 0
-scoreboard players set @s krc.seq1 41
+execute if score @s krc.seq1 matches 108.. run scoreboard players set @s krc.seq1 41

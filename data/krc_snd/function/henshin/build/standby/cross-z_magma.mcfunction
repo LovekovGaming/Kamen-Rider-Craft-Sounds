@@ -5,5 +5,4 @@ execute if score @s krc.seq2 matches 22 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq2 matches 22 run scoreboard players add @s krc.seq1 4
 execute if score @s krc.seq2 matches 65 run function krc_snd:play_global {name:"kamenridercraft:cross-z_magma_standby_1",scope:"henshin_snd"}
 
-execute if score @s krc.seq2 matches ..249 run return 0
-scoreboard players set @s krc.seq2 64
+execute if score @s krc.seq2 matches 250.. run scoreboard players set @s krc.seq2 64

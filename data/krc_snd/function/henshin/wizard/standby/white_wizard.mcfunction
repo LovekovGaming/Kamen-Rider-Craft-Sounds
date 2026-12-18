@@ -7,5 +7,4 @@ execute if score @s krc.seq1 matches 6 run function krc_snd:play_global {name:"k
 execute if score @s krc.seq1 matches 46 run function krc_snd:play_global {name:"kamenridercraft:white_wizard_standby_change",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 46 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.wizard.shabadoobi_touch_henshin","color":"red"}
 
-execute if score @s krc.seq1 matches ..84 run return 0
-scoreboard players set @s krc.seq1 45
+execute if score @s krc.seq1 matches 85.. run scoreboard players set @s krc.seq1 45

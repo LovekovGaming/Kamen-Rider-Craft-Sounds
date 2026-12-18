@@ -5,5 +5,4 @@ execute if score @s krc.seq1 matches 24 run function krc_snd:play_global {name:"
 execute if score @s krc.seq1 matches 40 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.revice.come_on","color":"#9522ff"}," ",{"translate":"sound.kamenridercraft.revice.gold_spino_standby","color":"black","obfuscated":true}]
 execute if score @s krc.seq1 matches 53 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.revice.come_on","color":"#9522ff"}," ",{"translate":"sound.kamenridercraft.revice.gold_spino_standby","color":"yellow"}]
 
-execute if score @s krc.seq1 matches ..81 run return 0
-scoreboard players set @s krc.seq1 23
+execute if score @s krc.seq1 matches 82.. run scoreboard players set @s krc.seq1 23

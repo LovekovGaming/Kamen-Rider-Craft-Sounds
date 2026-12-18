@@ -9,5 +9,4 @@ execute if score @s[advancements={krc_snd:henshin/zeztz/capsems={advance=true}}]
 execute if score @s[advancements={krc_snd:henshin/zeztz/capsems={advance=true}}] krc.seq1 matches 15 run advancement revoke @s only krc_snd:henshin/zeztz/capsems advance
 execute if score @s krc.seq1 matches 40 run function krc_snd:play_global {name:"kamenridercraft:zeztz_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..77 run return 0
-scoreboard players set @s krc.seq1 39
+execute if score @s krc.seq1 matches 78.. run scoreboard players set @s krc.seq1 39

@@ -6,5 +6,4 @@ execute if score @s krc.seq2 matches 22 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq2 matches 45 run function krc_snd:play_global {name:"kamenridercraft:eat_gummy",scope:"henshin_snd"}
 execute if score @s krc.seq2 matches 45 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [""," ",{"translate":"sound.kamenridercraft.gavv.eat_gummy","color":"red"}]
 
-execute if score @s krc.seq2 matches ..66 run return 0
-scoreboard players set @s krc.seq2 21
+execute if score @s krc.seq2 matches 67.. run scoreboard players set @s krc.seq2 21

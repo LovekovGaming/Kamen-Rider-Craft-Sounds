@@ -15,5 +15,4 @@ execute if score @s krc.seq1 matches 72 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq1 matches 77 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.saber.bangbang","color":"yellow"}
 execute if score @s krc.seq1 matches 81 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.saber.bangbang","color":"light_purple"}
 
-execute if score @s krc.seq1 matches ..85 run return 0
-scoreboard players set @s krc.seq1 18
+execute if score @s krc.seq1 matches 86.. run scoreboard players set @s krc.seq1 18

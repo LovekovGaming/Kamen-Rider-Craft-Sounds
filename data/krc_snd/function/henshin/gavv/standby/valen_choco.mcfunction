@@ -8,5 +8,4 @@ execute if score @s krc.seq1 matches 46 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq1 matches 70 run function krc_snd:play_global {name:"kamenridercraft:set_choco",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 70 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.set_choco","color":"aqua"}
 
-execute if score @s krc.seq1 matches ..93 run return 0
-scoreboard players set @s krc.seq1 45
+execute if score @s krc.seq1 matches 94.. run scoreboard players set @s krc.seq1 45

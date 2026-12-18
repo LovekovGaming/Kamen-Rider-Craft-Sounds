@@ -5,5 +5,4 @@ execute if score @s krc.seq1 matches 42 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq1 matches 76 run function krc_snd:play_global {name:"kamenridercraft:build_driver_standby_1",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 77 run function krc_snd:play_global {name:"kamenridercraft:grease_blizzard_standby_1",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..142 run return 0
-scoreboard players set @s krc.seq1 75
+execute if score @s krc.seq1 matches 143.. run scoreboard players set @s krc.seq1 75

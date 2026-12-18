@@ -5,5 +5,4 @@ execute if score @s krc.seq1 matches 8 run function krc_snd:play_global {name:"k
 execute if score @s krc.seq1 matches 22 run function krc_snd:play_global {name:"kamenridercraft:beast_standby_start",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 75 run function krc_snd:play_global {name:"kamenridercraft:beast_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..117 run return 0
-scoreboard players set @s krc.seq1 74
+execute if score @s krc.seq1 matches 118.. run scoreboard players set @s krc.seq1 74

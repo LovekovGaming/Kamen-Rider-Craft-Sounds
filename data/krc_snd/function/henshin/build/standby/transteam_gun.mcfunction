@@ -9,5 +9,4 @@ execute if score @s[tag=cobra] krc.seq1 matches 20 run title @a[scores={krc.conf
 execute if score @s[tag=cobra] krc.seq1 matches 20 run tag @s remove cobra
 execute if score @s krc.seq1 matches 34 run function krc_snd:play_global {name:"kamenridercraft:transteam_gun_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..98 run return 0
-scoreboard players set @s krc.seq1 33
+execute if score @s krc.seq1 matches 99.. run scoreboard players set @s krc.seq1 33

@@ -6,5 +6,4 @@ execute if score @s krc.seq2 matches 16 run title @a[scores={krc.configs.sound_s
 execute if score @s krc.seq2 matches 16 run scoreboard players add @s krc.seq1 25
 execute if score @s krc.seq2 matches 44 run function krc_snd:play_global {name:"kamenridercraft:build_genius_standby_1",scope:"henshin_snd"}
 
-execute if score @s krc.seq2 matches ..118 run return 0
-scoreboard players set @s krc.seq2 43
+execute if score @s krc.seq2 matches 119.. run scoreboard players set @s krc.seq2 43

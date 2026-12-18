@@ -7,5 +7,4 @@ execute unless score @s krc.henshin-stage matches 5 if score @s krc.seq1 matches
 execute unless score @s krc.henshin-stage matches 5 if score @s krc.seq1 matches 114 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.maximum_zombie_standby"}
 execute unless score @s krc.henshin-stage matches 5 if score @s krc.seq1 matches 154 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.maximum_zombie_standby"}
 
-execute if score @s krc.seq1 matches ..205 run return 0
-scoreboard players set @s krc.seq1 73
+execute if score @s krc.seq1 matches 206.. run scoreboard players set @s krc.seq1 73

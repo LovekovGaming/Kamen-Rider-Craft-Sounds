@@ -6,5 +6,4 @@ execute if score @s[tag=no_standby] krc.seq1 matches 10 run scoreboard players s
 execute if score @s[tag=no_standby] krc.seq1 matches 0 run tag @s remove no_standby
 execute if score @s krc.seq1 matches 15 run function krc_snd:play_global {name:"kamenridercraft:birth_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..29 run return 0
-scoreboard players set @s krc.seq1 14
+execute if score @s krc.seq1 matches 30.. run scoreboard players set @s krc.seq1 14

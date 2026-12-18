@@ -18,5 +18,4 @@ execute if score @s[tag=final_form_ride_chalice] krc.seq1 matches 10 run title @
 execute if score @s[tag=final_form_ride_chalice] krc.seq1 matches 10 run tag @s remove final_form_ride_chalice
 execute if score @s krc.seq1 matches 19 run function krc_snd:play_global {name:"kamenridercraft:decadriver_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..41 run return 0
-scoreboard players set @s krc.seq1 18
+execute if score @s krc.seq1 matches 42.. run scoreboard players set @s krc.seq1 18

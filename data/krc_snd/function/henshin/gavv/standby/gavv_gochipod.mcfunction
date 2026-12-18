@@ -7,5 +7,4 @@ execute if score @s[advancements={krc_snd:flags/gavv/temporary={gochipod_master=
 execute if score @s[advancements={krc_snd:flags/gavv/temporary={gochipod_master=true}}] krc.seq1 matches 30 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.master","color":"#9522ff"}
 execute if score @s krc.seq1 matches 56 run function krc_snd:play_global {name:"kamenridercraft:gavv_standby_gochipod",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..120 run return 0
-scoreboard players set @s krc.seq1 55
+execute if score @s krc.seq1 matches 121.. run scoreboard players set @s krc.seq1 55

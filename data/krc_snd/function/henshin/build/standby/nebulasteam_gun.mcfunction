@@ -16,5 +16,4 @@ execute if score @s krc.henshin-stage matches 3 if score @s krc.seq1 matches 53 
 execute if score @s krc.henshin-stage matches 3 if score @s krc.seq1 matches 53 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.build.funky","color":"light_purple"}," ",{"translate":"sound.kamenridercraft.build.match","color":"light_purple"}]
 execute if score @s krc.seq1 matches 83 run function krc_snd:play_global {name:"kamenridercraft:nebulasteam_gun_standby",scope:"henshin_snd"}
 
-execute if score @s krc.seq1 matches ..147 run return 0
-scoreboard players set @s krc.seq1 82
+execute if score @s krc.seq1 matches 148.. run scoreboard players set @s krc.seq1 82
