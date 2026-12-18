@@ -8,8 +8,8 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/gotchard/wind_standby 1
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:chemy_card_in",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/gotchard/wind_chemy_cards 1
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuroana_ride_chemy_card run tag @s add kuroana
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:gigabaham_ride_chemy_card run tag @s add gigabaham
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuroana_ride_chemy_card run tag @s add kuroana
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:gigabaham_ride_chemy_card run tag @s add gigabaham
 
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:alchemisdriver_standby
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:alchemisdriver_standby_wind

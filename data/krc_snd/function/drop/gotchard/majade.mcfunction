@@ -17,12 +17,12 @@ execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distan
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s only krc_snd:henshin/gotchard/majade_chemy_cards twilight
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/gotchard/majade_chemy_cards 1
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid,tag=twilight_card] run advancement grant @s only krc_snd:henshin/gotchard/majade_chemy_cards twilight
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:neminemoon_ride_chemy_card run tag @s add neminemoon
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:the_sun_ride_chemy_card run tag @s add the_sun
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:unicon_ride_chemy_card run tag @s add unicon
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:yoacerberus_ride_chemy_card run tag @s add yoacerberus
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:twilight_the_sun_ride_chemy_card run tag @s add the_sun
-execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=valid] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:twilight_unicon_ride_chemy_card run tag @s add unicon
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:neminemoon_ride_chemy_card run tag @s add neminemoon
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:the_sun_ride_chemy_card run tag @s add the_sun
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:unicon_ride_chemy_card run tag @s add unicon
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:yoacerberus_ride_chemy_card run tag @s add yoacerberus
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:twilight_the_sun_ride_chemy_card run tag @s add the_sun
+execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:twilight_unicon_ride_chemy_card run tag @s add unicon
 
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:alchemisdriver_standby
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:alchemisdriver_standby_majade

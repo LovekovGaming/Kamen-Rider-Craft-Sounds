@@ -89,7 +89,7 @@ execute if score @s krc.henshin-stage matches 4..6 if items entity @n[type=item,
 execute if score @s krc.henshin-stage matches 4..6 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run scoreboard players set @s krc.henshin-stage 6
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/saber/standby_root
 execute if score @s krc.henshin-stage matches 4..7 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run advancement grant @s only krc_snd:henshin/saber/espada_standby 1
+execute if score @s krc.henshin-stage matches 7 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run advancement grant @s only krc_snd:henshin/saber/espada_standby 1
 execute if score @s krc.henshin-stage matches 7..9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run advancement revoke @s only krc_snd:henshin/saber/espada_standby
 execute if score @s krc.henshin-stage matches 7..9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_ikazuchi
 execute if score @s krc.henshin-stage matches 7..9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run scoreboard players set @s krc.seq1 0
@@ -97,7 +97,7 @@ execute if score @s krc.henshin-stage matches 7..9 if items entity @n[type=item,
 execute if score @s krc.henshin-stage matches 7..9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run scoreboard players set @s krc.henshin-stage 9
 execute if score @s krc.henshin-stage matches 8..9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:raimeiken_ikazuchi run scoreboard players set @s krc.henshin-stage 10
 execute if score @s krc.henshin-stage matches 8..9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:gekkou_raimeiken_ikazuchi run scoreboard players set @s krc.henshin-stage 10
-execute if score @s krc.henshin-stage matches 7..9 if entity @n[type=item,distance=..5,tag=valid] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run function krc_snd:play_global {name:"kamenridercraft:wrb_insert",scope:"henshin_snd"}
+execute if score @s krc.henshin-stage matches 7..9 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run function krc_snd:play_global {name:"kamenridercraft:wrb_insert",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 7..9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:arabiana_night_wonder_ride_book run function krc_snd:play_global {name:"kamenridercraft:arabiana_night_insert",scope:"henshin_snd"}
 
 execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/saber/root

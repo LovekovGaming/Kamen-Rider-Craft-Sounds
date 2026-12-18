@@ -4,7 +4,7 @@ execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entit
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:extra_shadow_capsem run tag @s add midnight
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1..6 if entity @n[type=item,distance=..5,tag=valid] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:midnight_shadow_capsem run scoreboard players set @s krc.henshin-stage 7
+execute if score @s krc.henshin-stage matches 1..6 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:midnight_shadow_capsem run scoreboard players set @s krc.henshin-stage 7
 execute if score @s krc.henshin-stage matches 1..4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:midnight_shadow_capsem run function krc_snd:play_global {name:"kamenridercraft:midnight_shadow_capsem_turn",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:midnight_shadow_capsem run function krc_snd:play_global {name:"kamenridercraft:midnight_shadow_capsem_separate",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 6 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:midnight_shadow_capsem run function krc_snd:play_global {name:"kamenridercraft:midnight_capsem",scope:"henshin_snd"}

@@ -2,10 +2,10 @@ execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/vram run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo run function krc_snd:play_global {name:"kamenridercraft:cup_on",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:purujelly_noir_gochizo run advancement grant @s only krc_snd:henshin/gavv/vram_standby 1
+execute if score @s krc.henshin-stage matches 1 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo run function krc_snd:play_global {name:"kamenridercraft:cup_on",scope:"henshin_snd"}
+execute if score @s krc.henshin-stage matches 1 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:purujelly_noir_gochizo run advancement grant @s only krc_snd:henshin/gavv/vram_standby 1
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:purujelly_noir_gochizo run advancement grant @s only krc_snd:henshin/gavv/vram_noir_standby 1
-execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo run scoreboard players set @s krc.henshin-stage 3
+execute if score @s krc.henshin-stage matches 2 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo run scoreboard players set @s krc.henshin-stage 3
 
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo run function krc_snd:play_global {name:"kamenridercraft:dessert_on",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:puddinte_gochizo run advancement grant @s only krc_snd:henshin/gavv/vram_drop_me_standby 1
