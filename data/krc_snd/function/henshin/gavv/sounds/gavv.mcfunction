@@ -128,7 +128,7 @@ execute if score @s toku.form1 matches 10 run title @a[scores={krc.configs.sound
 execute if score @s toku.form1 matches 11 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.bakucan","color":"yellow"}
 execute if score @s toku.form1 matches 12 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.bushel","color":"dark_green"}
 execute if score @s toku.form1 matches 13 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.caking","color":"red"}
-execute if score @s toku.form1 matches 16 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.hiehie","color":"aqua"}
+execute if score @s toku.form1 matches 14 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.hiehie","color":"aqua"}
 execute if score @s toku.form1 matches 17 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.amazingummy","color":"red"}
 execute if score @s toku.form1 matches 18 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.treat","color":"dark_aqua"}
 execute if score @s toku.form1 matches 19 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.shield_snack","color":"red"}
