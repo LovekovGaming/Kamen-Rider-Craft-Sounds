@@ -1,20 +1,10 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/fourze run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:elek_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:fire_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:magnet_switch_n run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:magnet_switch_n run tag @s add special
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:magnet_switch_s run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:magnet_switch_s run tag @s add special
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:cosmic_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:cosmic_switch run tag @s add special
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:fusion_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:super_rocket_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:super_launcher_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:clear_drill_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:clear_drill_switch run tag @s add special
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:shin_chan_switch run tag @s add states
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:nadeshiko_switch run tag @s remove valid
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/astroswitches/states run tag @s add states
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:magnet_switch_s run tag @s add special
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:cosmic_switch run tag @s add special
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:clear_drill_switch run tag @s add special
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:nadeshiko_switch run tag @s remove valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:rider/heisei/fourze_armor] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:cosmic_switch run scoreboard players set @s krc.henshin-stage 1
