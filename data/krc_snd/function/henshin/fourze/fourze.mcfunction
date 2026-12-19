@@ -3,15 +3,7 @@ function krc_snd:henshin/reset_henshin {series:fourze}
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:fourze_standby
 
 execute if entity @s[advancements={tokudata:hooks/transform=false}] run function krc_snd:play_global {name:"kamenridercraft:fourze_henshin",scope:"henshin_snd"}
-execute if entity @s[advancements={tokudata:hooks/transform=false}] run advancement grant @s only krc_snd:henshin/fourze/fourze_seq 1
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=1}] run scoreboard players set @s krc.seq1 44
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=2}] run scoreboard players set @s krc.seq1 49
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=3}] run scoreboard players set @s krc.seq1 74
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=4}] run scoreboard players set @s krc.seq1 33
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=5..6}] run scoreboard players set @s krc.seq1 24
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=7}] run scoreboard players set @s krc.seq1 49
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=8}] run scoreboard players set @s krc.seq1 107
-execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form5=9}] run scoreboard players set @s krc.seq1 56
+execute if entity @s[advancements={tokudata:hooks/transform=false}] run advancement grant @s only krc_snd:henshin/fourze/fourze_henshin_seq 1
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] if score Form_Difference toku.form1 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:switch_out",scope:"henshin_snd"}
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form2=0}] if score Form_Difference toku.form2 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:switch_out",scope:"henshin_snd"}
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form3=0}] if score Form_Difference toku.form3 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:switch_out",scope:"henshin_snd"}
@@ -50,8 +42,6 @@ execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.f
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=11}] unless score Form_Difference toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:rocket_drill_switch_on",scope:"henshin_snd"}
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=11}] unless score Form_Difference toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.rocket_drill","color":"yellow"}
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=11}] unless score Form_Difference toku.form1 matches 0 run advancement grant @s only krc_snd:henshin/fourze/fourze_seq 1
-execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=12}] unless score Form_Difference toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:riderman_switch_on",scope:"henshin_snd"}
-execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=12}] unless score Form_Difference toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.riderman_on","color":"blue"}
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=12}] unless score Form_Difference toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:riderman_switch_on",scope:"henshin_snd"}
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=12}] unless score Form_Difference toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.riderman_on","color":"blue"}
 execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=13}] unless score Form_Difference toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:stronger_switch_on",scope:"henshin_snd"}
