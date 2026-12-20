@@ -79,6 +79,15 @@
     "onicopter": {
 	  "trigger": "minecraft:impossible"
 	},
+    "tricatcher": {
+	  "trigger": "minecraft:impossible"
+	},
+    "zukyunliger": {
+	  "trigger": "minecraft:impossible"
+	},
+    "kesuorochi": {
+	  "trigger": "minecraft:impossible"
+	},
     "mooncerberus": {
 	  "trigger": "minecraft:impossible"
 	},
@@ -156,6 +165,9 @@
 	  "doctorhebi",
 	  "bakuontelevi",
 	  "onicopter",
+	  "tricatcher",
+	  "zukyunliger",
+	  "kesuorochi",
 	  "mooncerberus",
 	  "marsphoenix",
 	  "sununicorn",

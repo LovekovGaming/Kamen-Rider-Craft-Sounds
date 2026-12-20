@@ -97,6 +97,15 @@ execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 21 run sc
 execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 22 run function krc_snd:play_global {name:"kamenridercraft:gotcharbrothers_onicopter",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 22 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.gotchard.onicopter","color":"blue"}," ",{"translate":"sound.kamenridercraft.gotchard.here_we_go","color":"blue"}]
 execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 22 run scoreboard players add @s krc.seq1 32
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 23 run function krc_snd:play_global {name:"kamenridercraft:gotcharbrothers_tricatcher",scope:"henshin_snd"}
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 23 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.gotchard.tricatcher","color":"gold"}," ",{"translate":"sound.kamenridercraft.gotchard.here_we_go","color":"blue"}]
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 23 run scoreboard players add @s krc.seq1 46
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 24 run function krc_snd:play_global {name:"kamenridercraft:gotcharbrothers_zukyunliger",scope:"henshin_snd"}
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 24 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.gotchard.zukyunliger","color":"dark_blue"}," ",{"translate":"sound.kamenridercraft.gotchard.here_we_go","color":"blue"}]
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 24 run scoreboard players add @s krc.seq1 38
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 25 run function krc_snd:play_global {name:"kamenridercraft:gotcharbrothers_kesuorochi",scope:"henshin_snd"}
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 25 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.gotchard.kesuorochi","color":"blue"}," ",{"translate":"sound.kamenridercraft.gotchard.here_we_go","color":"blue"}]
+execute if score @s krc.seq1 matches 69 if score @s toku.form1 matches 25 run scoreboard players add @s krc.seq1 37
 
 execute if score @s krc.seq1 matches 2 if score @s toku.form1 matches 36..46 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gotchanko","obfuscated":true}
 execute if score @s krc.seq1 matches 4 if score @s toku.form1 matches 36..46 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gotchanko","obfuscated":true,"color":"dark_gray"}
