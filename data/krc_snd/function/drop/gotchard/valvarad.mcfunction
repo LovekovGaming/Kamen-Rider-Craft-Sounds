@@ -34,15 +34,15 @@ execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valvarusher] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gokin","color":"gray"}
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valvarusher] run scoreboard players set @s krc.seq1 0
 
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/gotchard/root
-execute if score @s krc.henshin-stage matches 5 unless items entity @s container.* kamenridercraft:valvaradraw_buckle_lachesis if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:valvarusher run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle"}
-execute if score @s krc.henshin-stage matches 5 unless items entity @s armor.feet #kamenridercraft:belts/gotchard_armor unless items entity @s container.* kamenridercraft:valvaradraw_buckle if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:valvarusher run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle_lachesis"}
-execute if score @s krc.henshin-stage matches 5 unless items entity @s armor.feet #kamenridercraft:belts/gotchard_armor unless predicate tokudata:sneaking if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:valvarusher run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle"}
-execute if score @s krc.henshin-stage matches 5 unless items entity @s armor.feet #kamenridercraft:belts/gotchard_armor if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:valvarusher run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle_lachesis"}
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gekiocopter
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gutsshovel
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:valvarusher_standby_2
+execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/gotchard/root
+execute if score @s krc.henshin-stage matches 5 unless items entity @s container.* kamenridercraft:valvaradraw_buckle_lachesis run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle"}
+execute if score @s krc.henshin-stage matches 5 unless items entity @s armor.feet #kamenridercraft:belts/gotchard_armor unless items entity @s container.* kamenridercraft:valvaradraw_buckle run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle_lachesis"}
+execute if score @s krc.henshin-stage matches 5 unless items entity @s armor.feet #kamenridercraft:belts/gotchard_armor unless predicate tokudata:sneaking run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle"}
+execute if score @s krc.henshin-stage matches 5 unless items entity @s armor.feet #kamenridercraft:belts/gotchard_armor if predicate tokudata:sneaking run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:valvaradraw_buckle_lachesis"}
+execute if score @s krc.henshin-stage matches 5 run tag @s remove gekiocopter
+execute if score @s krc.henshin-stage matches 5 run tag @s remove gutsshovel
+execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:valvarusher_standby_2
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/gotchard/root

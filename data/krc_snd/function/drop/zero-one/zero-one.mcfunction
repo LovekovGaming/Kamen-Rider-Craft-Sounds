@@ -1,8 +1,8 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/zero-one run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shining_assault_hopper_progrisekey run tag @s add specialrise
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:burning_falcon_progrisekey run tag @s add specialrise
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:amazing_caucasus_progrisekey run tag @s add specialrise
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:shining_assault_hopper_progrisekey run tag @s add specialrise
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:burning_falcon_progrisekey run tag @s add specialrise
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:amazing_caucasus_progrisekey run tag @s add specialrise
 execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #krc_snd:item_alias/assault_grip run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
@@ -160,19 +160,19 @@ execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:metalcluster_hopper_progrisekey run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.progrise","color":"green"}
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:metalcluster_hopper_progrisekey run advancement grant @s only krc_snd:henshin/zero-one/metalcluster_hopper_standby 1
 
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/zero-one/root
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/reiwa/zero-one_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zero_onehead"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/reiwa/zero-one_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zero_onetroso"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/reiwa/zero-one_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zero_onelegs"}
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove authorise
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove overrise
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove burnrise
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove authorise_thouser
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:zero-one_driver_standby
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:metalcluster_hopper_standby
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:hellrise_standby
+execute if score @s krc.henshin-stage matches 6 run advancement revoke @s from krc_snd:henshin/zero-one/root
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zero_onehead"}
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zero_onetroso"}
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zero_onelegs"}
+execute if score @s krc.henshin-stage matches 6 run tag @s remove authorise
+execute if score @s krc.henshin-stage matches 6 run tag @s remove overrise
+execute if score @s krc.henshin-stage matches 6 run tag @s remove burnrise
+execute if score @s krc.henshin-stage matches 6 run tag @s remove authorise_thouser
+execute if score @s krc.henshin-stage matches 6 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 6 run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:zero-one_driver_standby
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:metalcluster_hopper_standby
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:hellrise_standby
 execute if score @s krc.henshin-stage matches 6.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/zero-one/root

@@ -6,14 +6,13 @@ execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigni
 execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=true}}] unless score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:gotchar_igniter run tag @s add valid
 execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=true}}] as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:daybreak_hopper1_ride_chemy_card run tag @s add valid
 execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=true}}] as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:daybreak_steamliner_ride_chemy_card run tag @s add valid
-execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=false}}] as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shining_hopper1_ride_chemy_card run tag @s add valid
 execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=false}}] as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shining_hopper1_ride_chemy_card run tag @s add shining_chemy
-execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=false}}] as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shining_steamliner_ride_chemy_card run tag @s add valid
 execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=false}}] as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shining_steamliner_ride_chemy_card run tag @s add shining_chemy
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:daybreak_hopper1_ride_chemy_card run tag @s add hopper1_card
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shining_hopper1_ride_chemy_card run tag @s add hopper1_card
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:daybreak_steamliner_ride_chemy_card run tag @s add steamliner_card
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shining_steamliner_ride_chemy_card run tag @s add steamliner_card
+execute if entity @s[advancements={krc_snd:flags/gotchard/temporary={gotcharigniter_active=false}}] as @n[type=item,distance=..5,tag=shining_chemy] run tag @s add valid
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:daybreak_hopper1_ride_chemy_card run tag @s add hopper1_card
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:shining_hopper1_ride_chemy_card run tag @s add hopper1_card
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:daybreak_steamliner_ride_chemy_card run tag @s add steamliner_card
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:shining_steamliner_ride_chemy_card run tag @s add steamliner_card
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 2 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:gotchar_igniter run advancement revoke @s only krc_snd:henshin/gotchard/gotcharigniter_standby
@@ -42,16 +41,16 @@ execute if score @s[advancements={krc_snd:flags/gotchard/temporary={gotcharignit
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=hopper1_card] run advancement grant @s only krc_snd:henshin/gotchard/daybreak_chemy_cards hopper1
 execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distance=..5,tag=steamliner_card] run advancement grant @s only krc_snd:henshin/gotchard/daybreak_chemy_cards steamliner
 
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_1
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_2
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotcharigniter_standby_2
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:shining_daybreak_standby
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/gotchard/root
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_1
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_2
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotcharigniter_standby_2
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:shining_daybreak_standby
+execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/gotchard/root
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
+execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/gotchard/root

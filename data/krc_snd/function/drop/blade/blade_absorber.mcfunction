@@ -21,8 +21,8 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=evolution] run advancement grant @s only krc_snd:henshin/blade/king_form_standby 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=evolution] run function krc_snd:play_global {name:"kamenridercraft:king_start",scope:"henshin_snd"}
 
-execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
-execute if score @s krc.henshin-stage matches 3.. run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:king_standby
-execute if score @s krc.henshin-stage matches 3.. run advancement revoke @s only krc_snd:henshin/blade/king_form_standby
+execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:king_standby
+execute if score @s krc.henshin-stage matches 3 run advancement revoke @s only krc_snd:henshin/blade/king_form_standby
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage
+execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/blade/root

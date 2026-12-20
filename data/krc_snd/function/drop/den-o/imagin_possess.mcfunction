@@ -1,4 +1,3 @@
-
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:den_o_belt run tag @s add valid
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:pretty_den_o_belt run tag @s add valid
 

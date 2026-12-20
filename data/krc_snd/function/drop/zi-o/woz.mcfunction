@@ -41,14 +41,14 @@ execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 5 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ginga_miridewatch run function krc_snd:play_global {name:"kamenridercraft:miridewatch_open",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ginga_miridewatch run scoreboard players set @s krc.henshin-stage 6
 
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/zi-o/root
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/zi-o_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zi_o_head"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/zi-o_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zi_o_troso"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/zi-o_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zi_o_legs"}
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:woz_standby
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:finaly_standby
+execute if score @s krc.henshin-stage matches 6 run advancement revoke @s from krc_snd:henshin/zi-o/root
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/zi-o_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zi_o_head"}
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/zi-o_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zi_o_troso"}
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/zi-o_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zi_o_legs"}
+execute if score @s krc.henshin-stage matches 6 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 6 run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:woz_standby
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:finaly_standby
 execute if score @s krc.henshin-stage matches 6.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/zi-o/root

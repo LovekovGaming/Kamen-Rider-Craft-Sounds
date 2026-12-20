@@ -1,8 +1,8 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/raise_buckles/large run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:monster_raise_buckle run tag @s add special_buckle
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:monster_raise_buckle run tag @s add special_buckle
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/raise_buckles/armed run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/raise_buckles/armed run tag @s add armed_buckle
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/raise_buckles/armed run tag @s add armed_buckle
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fever_slot_raise_buckle run tag @s add special_buckle
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fever_slot_raise_buckle run tag @s add feverslot_buckle
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:powered_builder_raise_buckle run tag @s add special_buckle
@@ -26,10 +26,8 @@ execute if score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,p
 execute if score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:command_twin_buckle_cannon run tag @s add command_cannon_buckle
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:boost_mkii_raise_buckle run tag @s add valid
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:boost_mkii_raise_buckle run tag @s add boost_markii_buckle
-execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:boost_mkii_raise_buckle"}] unless score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add special_buckle
-execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:boost_mkii_raise_buckle"}] unless score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add unite_grip
-execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:boost_mkii_raise_buckle"}] unless score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add special_buckle
-execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:boost_mkii_raise_buckle"}] unless score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add unite_grip
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:boost_mkii_raise_buckle"}|minecraft:custom_data~{slot_tex3:"kamenridercraft:boost_mkii_raise_buckle"}] unless score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add special_buckle
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:boost_mkii_raise_buckle"}|minecraft:custom_data~{slot_tex3:"kamenridercraft:boost_mkii_raise_buckle"}] unless score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add unite_grip
 execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add special_buckle
 execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:unite_grip run tag @s add unite_grip
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:boost_mkiii_raise_buckle run tag @s add valid
@@ -268,40 +266,40 @@ execute if score @s krc.henshin-stage matches 4 if predicate tokudata:sneaking i
 execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=beat_buckle] run function krc_snd:play_global {name:"kamenridercraft:beat_key3",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=beat_buckle] run scoreboard players set @s krc.henshin-stage 2
 
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor unless score @s toku.form2 matches 30 unless score @s toku.form3 matches 30 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove set_creation
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor unless score @s toku.form2 matches 30 unless score @s toku.form3 matches 30 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove builder_hybrid
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor unless score @s toku.form2 matches 30 unless score @s toku.form3 matches 30 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove builder_all_might
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gigant_sword
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gigant_hammer
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gigant_blaster
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gigant_shooter
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gigant_dueler
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gigant_breaker
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run tag @s remove gigant_arms
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/geats/root
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:geatshead"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:geatstroso"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:geatslegs"}
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s only krc_snd:henshin/geats/gigant_buckle_seq
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_monster
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_beat1
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_beat2
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_beat3
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_fever
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_builder_warning
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_builder_creation
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:raising_sword_standby
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_command
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_laserboost
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:boost_markix_standby
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_geatsix
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_oneness
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_bujin
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_shinobi
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_plosion
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor unless score @s toku.form2 matches 30 unless score @s toku.form3 matches 30 run tag @s remove set_creation
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor unless score @s toku.form2 matches 30 unless score @s toku.form3 matches 30 run tag @s remove builder_hybrid
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor unless score @s toku.form2 matches 30 unless score @s toku.form3 matches 30 run tag @s remove builder_all_might
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor run tag @s remove gigant_sword
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor run tag @s remove gigant_hammer
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor run tag @s remove gigant_blaster
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor run tag @s remove gigant_shooter
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor run tag @s remove gigant_dueler
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor run tag @s remove gigant_breaker
+execute if score @s krc.henshin-stage matches 5 if predicate tokudata:rider/reiwa/geats_armor run tag @s remove gigant_arms
+execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/geats/root
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/geats_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:geatshead"}
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/geats_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:geatstroso"}
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/geats_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:geatslegs"}
+execute if score @s krc.henshin-stage matches 5 run advancement revoke @s only krc_snd:henshin/geats/gigant_buckle_seq
+execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_monster
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_beat1
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_beat2
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_beat3
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_fever
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_builder_warning
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_builder_creation
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:raising_sword_standby
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_command
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_laserboost
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:boost_markix_standby
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_geatsix
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_oneness
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_bujin
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_shinobi
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:desire_driver_standby_plosion
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=oneness_card] run function krc_snd:drop/common/return_item
 execute as @n[type=item,distance=..5,tag=gigant_buckle] run function krc_snd:drop/common/return_item

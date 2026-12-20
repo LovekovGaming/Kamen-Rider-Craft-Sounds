@@ -1,5 +1,5 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:boost_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:boost_mkiii_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:boost_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:boost_mkiii_raise_buckle run tag @s add valid
 
 execute if score @s krc.seq1 matches 0..89 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 48
 execute if score @s krc.seq1 matches 90..179 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 138

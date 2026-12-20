@@ -33,17 +33,17 @@ execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ktaros run title @s[scores={krc.configs.sound_subs=1}] actionbar "3 6 9 #"
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ktaros run advancement grant @s only krc_snd:henshin/den-o/climax_form_standby 1
 
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/den-o/root
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/den-o_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:den_ohead"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/den-o_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:den_otroso"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/den-o_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:den_olegs"}
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_sword
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_rod
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_ax
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_gun
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_wing
-execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_climax
+execute if score @s krc.henshin-stage matches 6 run advancement revoke @s from krc_snd:henshin/den-o/root
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/den-o_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:den_ohead"}
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/den-o_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:den_otroso"}
+execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/den-o_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:den_olegs"}
+execute if score @s krc.henshin-stage matches 6 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_sword
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_rod
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_ax
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_gun
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_wing
+execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:den-o_standby_climax
 execute if score @s krc.henshin-stage matches 6.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/den-o/root

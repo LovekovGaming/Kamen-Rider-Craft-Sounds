@@ -1,8 +1,7 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/vulcan run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:dire_wolf_zetsumerisekey run tag @s remove valid
-execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:assault_wolf_progrisekey run tag @s add specialrise
-execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:rampage_gatling_progrisekey run tag @s add specialrise
+execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:assault_wolf_progrisekey run tag @s add specialrise
+execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:rampage_gatling_progrisekey run tag @s add specialrise
 execute if score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shot_riser_gun run tag @s add valid
 execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #krc_snd:item_alias/assault_grip run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
@@ -56,18 +55,18 @@ execute if score @s krc.henshin-stage matches 9 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rampage_gatling_progrisekey run tag @s add allrise
 execute if score @s krc.henshin-stage matches 9 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:japanese_wolf_zetsumerisekey run tag @s add warning
 
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/zero-one/root
-execute if score @s krc.henshin-stage matches 10 unless predicate tokudata:rider/reiwa/zero-one_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zero_onehead"}
-execute if score @s krc.henshin-stage matches 10 unless predicate tokudata:rider/reiwa/zero-one_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zero_onetroso"}
-execute if score @s krc.henshin-stage matches 10 unless predicate tokudata:rider/reiwa/zero-one_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zero_onelegs"}
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove authorise
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove overrise
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove allrise
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove warning
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:shotriser_standby
-execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:serval_tiger_warning
+execute if score @s krc.henshin-stage matches 10 run advancement revoke @s from krc_snd:henshin/zero-one/root
+execute if score @s krc.henshin-stage matches 10 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zero_onehead"}
+execute if score @s krc.henshin-stage matches 10 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zero_onetroso"}
+execute if score @s krc.henshin-stage matches 10 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zero_onelegs"}
+execute if score @s krc.henshin-stage matches 10 run tag @s remove authorise
+execute if score @s krc.henshin-stage matches 10 run tag @s remove overrise
+execute if score @s krc.henshin-stage matches 10 run tag @s remove allrise
+execute if score @s krc.henshin-stage matches 10 run tag @s remove warning
+execute if score @s krc.henshin-stage matches 10 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 10 run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 10 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:shotriser_standby
+execute if score @s krc.henshin-stage matches 10 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:serval_tiger_warning
 execute if score @s krc.henshin-stage matches 10.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/zero-one/root

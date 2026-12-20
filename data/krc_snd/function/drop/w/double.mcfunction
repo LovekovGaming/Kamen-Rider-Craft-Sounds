@@ -1,20 +1,10 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:cyclone_memory run tag @s add l_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:heat_memory run tag @s add l_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:luna_memory run tag @s add l_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:fang_memory run tag @s add l_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:joker_joker_memory run tag @s add l_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:shippu_memory run tag @s add l_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:joker_memory run tag @s add r_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:metal_memory run tag @s add r_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:trigger_memory run tag @s add r_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:cyclone_cyclone_memory run tag @s add r_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:kirifuda_memory run tag @s add r_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:skull_memory run tag @s add r_memory
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:xtreme_memory run tag @s add xtreme
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:xtreme_gold_memory run tag @s add xtreme
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:xtreme_accel_memory run tag @s add xtreme
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/double run tag @s add valid
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/gaia_memories/soul run tag @s add l_memory
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/gaia_memories/body run tag @s add r_memory
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:xtreme_memory run tag @s add xtreme
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:xtreme_gold_memory run tag @s add xtreme
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:xtreme_accel_memory run tag @s add xtreme
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute unless predicate tokudata:rider/heisei/w_armor if score @s[tag=!fang_memory] krc.configs.w_mode matches 1 if entity @p[scores={krc.configs.w_mode=0,krc.henshin-stage=1},predicate=!tokudata:rider/heisei/w_armor,distance=..20] if score @s krc.henshin-stage matches 2 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:shippu_memory unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kirifuda_memory run function krc_snd:play_global {name:"kamenridercraft:memory_in",scope:"henshin_snd"}
@@ -93,14 +83,14 @@ execute if score @s krc.henshin-stage matches 3..4 if entity @n[type=item,distan
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=xtreme] run tag @s remove r_memory
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=xtreme] run tag @s remove l_memory
 
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/w/root
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/w_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:whead"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/w_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:wtroso"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/w_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:wlegs"}
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:double_standby
-execute if score @s krc.henshin-stage matches 5 unless score @s toku.form1 matches 0 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove shippu_in
-execute if score @s krc.henshin-stage matches 5 unless score @s toku.form2 matches 0 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove kirifuda_in
+execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/w/root
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/w_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:whead"}
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/w_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:wtroso"}
+execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/w_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:wlegs"}
+execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:double_standby
+execute if score @s krc.henshin-stage matches 5 unless score @s toku.form1 matches 0 run tag @s remove shippu_in
+execute if score @s krc.henshin-stage matches 5 unless score @s toku.form2 matches 0 run tag @s remove kirifuda_in
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/w/root

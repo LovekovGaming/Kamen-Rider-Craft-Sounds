@@ -11,13 +11,13 @@ execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking i
 execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_ability"}
 execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run scoreboard players set @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run advancement revoke @s from krc_snd:henshin/zero-one/root
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zero-one_armor if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zero_onehead"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zero-one_armor if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zero_onetroso"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zero-one_armor if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zero_onelegs"}
-execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run scoreboard players set @s krc.seq2 0
-execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,predicate=krc_snd:valid_item] contents kamenridercraft:ark_one_progrisekey run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ark-one_standby
+execute if score @s krc.henshin-stage matches 3 run advancement revoke @s from krc_snd:henshin/zero-one/root
+execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zero_onehead"}
+execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zero_onetroso"}
+execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zero-one_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zero_onelegs"}
+execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ark-one_standby
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ark_one_progrisekey run function krc_snd:drop/common/return_item
+execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/zero-one/root

@@ -41,12 +41,12 @@ execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=great_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.geats.set"}," ",{"translate":"sound.kamenridercraft.geats.upgrade","color":"light_purple"}]
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=great_buckle] run scoreboard players add @s krc.seq1 17
 
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/geats/root
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:geatshead"}
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:geatstroso"}
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:geatslegs"}
-execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:vision_driver_standby_upgrade
+execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor run advancement revoke @s from krc_snd:henshin/geats/root
+execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:geatshead"}
+execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:geatstroso"}
+execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/reiwa/geats_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:geatslegs"}
+execute if score @s krc.henshin-stage matches 2 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 2 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:vision_driver_standby_upgrade
 execute if score @s krc.henshin-stage matches 2.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=gigant_buckle] run function krc_snd:drop/common/return_item
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item

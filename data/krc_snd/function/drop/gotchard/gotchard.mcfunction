@@ -244,23 +244,23 @@ execute if score @s[advancements={krc_snd:flags/gotchard/temporary={rainbow_brea
 execute if score @s[advancements={krc_snd:flags/gotchard/temporary={rainbow_breath=false}}] krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid,tag=special_item] if items entity @n[type=item,distance=..5,tag=valid,tag=special_item] contents kamenridercraft:crosshopper_ride_chemy_card run function krc_snd:play_global {name:"kamenridercraft:gotcha_on",scope:"henshin_snd"}
 execute if score @s[advancements={krc_snd:flags/gotchard/temporary={rainbow_breath=false}}] krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid,tag=special_item] if items entity @n[type=item,distance=..5,tag=valid,tag=special_item] contents kamenridercraft:crosshopper_ride_chemy_card run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gotcha_on","color":"white"}
 
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_1
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_2
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:exgotchalibur_standby
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:x_assemble_standby
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotcharigniter_standby_2
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:tenliner_standby
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:tenliner_standby_crosshopper
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:crosshopper_standby
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nijigon_standby
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nijigon_standby_gotcharbrothers
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/gotchard/root
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s only krc_snd:flags/gotchard/temporary
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_1
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotchardriver_standby_2
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:exgotchalibur_standby
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:x_assemble_standby
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gotcharigniter_standby_2
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:tenliner_standby
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:tenliner_standby_crosshopper
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:crosshopper_standby
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nijigon_standby
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nijigon_standby_gotcharbrothers
+execute if score @s krc.henshin-stage matches 8 run advancement revoke @s from krc_snd:henshin/gotchard/root
+execute if score @s krc.henshin-stage matches 8 run advancement revoke @s only krc_snd:flags/gotchard/temporary
+execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
+execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
+execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
+execute if score @s krc.henshin-stage matches 8 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 8 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 8.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/gotchard/root

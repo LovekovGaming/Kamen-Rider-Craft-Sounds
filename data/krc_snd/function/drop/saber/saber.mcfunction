@@ -1,41 +1,18 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:brave_dragon_wonder_ride_book run tag @s add l_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:storm_eagle_wonder_ride_book run tag @s add m_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:saiyuu_journey_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:lion_senki_wonder_ride_book run tag @s add m_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:peter_fantasista_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:needle_hedgehog_wonder_ride_book run tag @s add m_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:lamp_do_alngina_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:jackun_to_domamenoki_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:sarutobi_ninjaden_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kobuta_3_kyoudai_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:hanselnuts_to_gretel_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:bremen_no_rock_band_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:king_of_arthur_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:televi_kun_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kirin_no_ongaeshi_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:sarukani_wars_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:bakusou_usagi_to_kame_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:houshin_kamen_engi_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:tsuki_no_hime_kaguyan_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:osha_jizou_san_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:issun_bushi_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:daishougun_momoichirou_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:daikengou_urashimajirou_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:daiyokozuna_kinzaburou_wonder_ride_book run tag @s add r_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ultimate_bahamut_wonder_ride_book run tag @s add l_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ghost_ijinroku_wonder_ride_book run tag @s add l_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:dragonic_knight_wonder_ride_book run tag @s add special_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:dragonic_knight_wonder_ride_book run tag @s add extra_stories
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:emotional_dragon_wonder_ride_book run tag @s add special_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:emotional_dragon_wonder_ride_book run tag @s add extra_stories
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:primitive_dragon_wonder_ride_book run tag @s add special_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:primitive_dragon_wonder_ride_book run tag @s add extra_stories
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:elemental_dragon_wonder_ride_book run tag @s add special_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:elemental_dragon_wonder_ride_book run tag @s add extra_stories
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:wonder_almighty_wonder_ride_book run tag @s add special_book
-execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:super_hero_senki_wonder_ride_book run tag @s add extra_stories
 execute unless score @s[advancements={krc_snd:flags/saber/temporary={primitive_dragon_active=false}}] krc.henshin-stage matches 10 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/saber run tag @s add valid
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/wonder_ride_books/god_beast run tag @s add l_book
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/wonder_ride_books/animal run tag @s add m_book
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/wonder_ride_books/story run tag @s add r_book
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:dragonic_knight_wonder_ride_book run tag @s add special_book
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:dragonic_knight_wonder_ride_book run tag @s add extra_stories
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:emotional_dragon_wonder_ride_book run tag @s add special_book
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:emotional_dragon_wonder_ride_book run tag @s add extra_stories
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:primitive_dragon_wonder_ride_book run tag @s add special_book
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:primitive_dragon_wonder_ride_book run tag @s add extra_stories
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:elemental_dragon_wonder_ride_book run tag @s add special_book
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:elemental_dragon_wonder_ride_book run tag @s add extra_stories
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:wonder_almighty_wonder_ride_book run tag @s add special_book
+execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:super_hero_senki_wonder_ride_book run tag @s add extra_stories
 execute if score @s krc.henshin-stage matches 10 if predicate tokudata:rider/reiwa/saber_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/saber run tag @s add valid
 execute if score @s[advancements={krc_snd:flags/saber/temporary={primitive_dragon_active=true}}] krc.henshin-stage matches 1..8 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:brave_dragon_wonder_ride_book run tag @s add valid
 execute if score @s[advancements={krc_snd:flags/saber/temporary={primitive_dragon_active=true}}] krc.henshin-stage matches 1..8 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:lion_senki_wonder_ride_book run tag @s add valid
@@ -330,18 +307,18 @@ execute if score @s[advancements={krc_snd:flags/saber/temporary={elemental_drago
 execute if score @s krc.henshin-stage matches 10 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:primitive_dragon_wonder_ride_book run function krc_snd:play_global {name:"kamenridercraft:primitive_dragon_insert",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 10 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:elemental_dragon_wonder_ride_book run function krc_snd:play_global {name:"kamenridercraft:primitive_dragon_insert",scope:"henshin_snd"}
 
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/saber/root
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s only krc_snd:flags/saber/temporary
-execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/saber_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:saberhead"}
-execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/saber_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:sabertroso"}
-execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/saber_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:saberlegs"}
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_rekka
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_primitive_2
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_elemental
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_xross_saber
-execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_almighty
+execute if score @s krc.henshin-stage matches 11 run advancement revoke @s from krc_snd:henshin/saber/root
+execute if score @s krc.henshin-stage matches 11 run advancement revoke @s only krc_snd:flags/saber/temporary
+execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/saber_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:saberhead"}
+execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/saber_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:sabertroso"}
+execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/saber_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:saberlegs"}
+execute if score @s krc.henshin-stage matches 11 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 11 run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 11 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_rekka
+execute if score @s krc.henshin-stage matches 11 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_primitive_2
+execute if score @s krc.henshin-stage matches 11 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_elemental
+execute if score @s krc.henshin-stage matches 11 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_xross_saber
+execute if score @s krc.henshin-stage matches 11 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:swordriver_standby_almighty
 execute if score @s krc.henshin-stage matches 11.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/saber/root

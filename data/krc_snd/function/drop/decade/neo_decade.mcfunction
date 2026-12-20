@@ -101,17 +101,17 @@ execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=final_form_ride] run tag @s add final_form_ride
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run scoreboard players set @s krc.henshin-stage 13
 
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/decade/root
-execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:decadehead"}
-execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:decadetroso"}
-execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:decadelegs"}
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove kamen_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove form_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove attack_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove final_form_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:decadriver_standby
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:k-touch_standby
+execute if score @s krc.henshin-stage matches 13 run advancement revoke @s from krc_snd:henshin/decade/root
+execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:decadehead"}
+execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:decadetroso"}
+execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:decadelegs"}
+execute if score @s krc.henshin-stage matches 13 run tag @s remove kamen_ride
+execute if score @s krc.henshin-stage matches 13 run tag @s remove form_ride
+execute if score @s krc.henshin-stage matches 13 run tag @s remove attack_ride
+execute if score @s krc.henshin-stage matches 13 run tag @s remove final_form_ride
+execute if score @s krc.henshin-stage matches 13 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 13 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:decadriver_standby
+execute if score @s krc.henshin-stage matches 13 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:k-touch_standby
 execute if score @s krc.henshin-stage matches 13.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/decade/root
