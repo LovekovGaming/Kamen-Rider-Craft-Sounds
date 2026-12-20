@@ -37,7 +37,7 @@
 			"condition": "minecraft:entity_scores",
 			"entity": "this",
 			"scores": {
-			  "krc.henshin-stage": 3
+			  "krc.henshin-stage": 4
 			}
 		  }
 		]
