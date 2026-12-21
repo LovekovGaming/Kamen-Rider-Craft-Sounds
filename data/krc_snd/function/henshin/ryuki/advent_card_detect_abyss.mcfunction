@@ -1,9 +1,9 @@
 advancement revoke @s only krc_snd:henshin/ryuki/advent_card_detect_abyss
-execute as @n[type=item,predicate=krc_snd:valid_item,distance=..2] if items entity @s contents kamenridercraft:abyss_saber unless score @s krc.seq1 matches 0.. store success score @s krc.seq1 run data get entity @s Thrower
-execute as @n[type=item,predicate=krc_snd:valid_item,distance=..2] if items entity @s contents kamenridercraft:abyss_claw unless score @s krc.seq1 matches 0.. store success score @s krc.seq1 run data get entity @s Thrower
-execute if score @n[type=item,predicate=krc_snd:valid_item,distance=..2] krc.seq1 matches 0 if score @s krc.configs.ryuki_type matches 0 run function krc_snd:play_global {name:"kamenridercraft:visor_close",scope:"henshin_snd"}
-execute if score @n[type=item,predicate=krc_snd:valid_item,distance=..2] krc.seq1 matches 0 if score @s krc.configs.ryuki_type matches 1 run function krc_snd:play_global {name:"kamenridercraft:visor_close_dragon_knight",scope:"henshin_snd"}
-execute if score @n[type=item,predicate=krc_snd:valid_item,distance=..2] krc.seq1 matches 0 run scoreboard players reset @s krc.henshin-stage
-execute if score @n[type=item,predicate=krc_snd:valid_item,distance=..2] krc.seq1 matches 0 run advancement grant @s only krc_snd:henshin/ryuki/advent_card_sound 1
-execute if entity @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={1=true}}] if items entity @n[type=item,predicate=krc_snd:valid_item,distance=..2] contents kamenridercraft:abyss_saber run advancement grant @s only krc_snd:henshin/ryuki/advent_card_sound sword_vent
-execute if entity @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={1=true}}] if items entity @n[type=item,predicate=krc_snd:valid_item,distance=..2] contents kamenridercraft:abyss_claw run advancement grant @s only krc_snd:henshin/ryuki/advent_card_sound strike_vent
+execute as @n[type=item,predicate=krc_snd:first_tick,distance=..2,tag=!advent] if items entity @s contents kamenridercraft:abyss_saber unless data entity @s Thrower run tag @s add advent
+execute as @n[type=item,predicate=krc_snd:first_tick,distance=..2,tag=!advent] if items entity @s contents kamenridercraft:abyss_claw unless data entity @s Thrower run tag @s add advent
+execute if entity @n[type=item,tag=advent,distance=..2] if score @s krc.configs.ryuki_type matches 0 run function krc_snd:play_global {name:"kamenridercraft:visor_close",scope:"henshin_snd"}
+execute if entity @n[type=item,tag=advent,distance=..2] if score @s krc.configs.ryuki_type matches 1 run function krc_snd:play_global {name:"kamenridercraft:visor_close_dragon_knight",scope:"henshin_snd"}
+execute if entity @n[type=item,tag=advent,distance=..2] run scoreboard players reset @s krc.henshin-stage
+execute if entity @n[type=item,tag=advent,distance=..2] run advancement grant @s only krc_snd:henshin/ryuki/advent_card_sound 1
+execute if entity @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={1=true}}] if items entity @n[type=item,tag=advent,distance=..2] contents kamenridercraft:abyss_saber run advancement grant @s only krc_snd:henshin/ryuki/advent_card_sound sword_vent
+execute if entity @s[advancements={krc_snd:henshin/ryuki/advent_card_sound={1=true}}] if items entity @n[type=item,tag=advent,distance=..2] contents kamenridercraft:abyss_claw run advancement grant @s only krc_snd:henshin/ryuki/advent_card_sound strike_vent
