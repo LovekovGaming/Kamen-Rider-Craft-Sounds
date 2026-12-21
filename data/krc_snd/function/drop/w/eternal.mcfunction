@@ -1,11 +1,11 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/eternal run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/eternal run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run function krc_snd:play_global {name:"kamenridercraft:eternal_memory",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.double.eternal","color":"yellow"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run function krc_snd:play_global {name:"kamenridercraft:zone_maximum",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.double.zone","color":"gray"}," ",{"translate":"sound.kamenridercraft.double.maximum_drive"}]
+execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.double.zone","color":"gray"}," ",{"translate":"sound.kamenridercraft.double.maximum_drive"}]
 execute if score @s krc.henshin-stage matches 2 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run function krc_snd:play_global {name:"kamenridercraft:memory_in",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run advancement grant @s only krc_snd:henshin/w/double_standby 1
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zone_t2_memory run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:zone_maximum

@@ -1,4 +1,4 @@
-execute if predicate tokudata:sneaking as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:arsenal/by_series/zero-one run tag @s add valid
+execute if predicate tokudata:sneaking as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:arsenal/by_series/zero-one run tag @s add valid
 
 execute if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:attache_calibur run function krc_snd:play_global {name:"kamenridercraft:blade_on_big_bang",scope:"henshin_snd"}
 execute if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:attache_calibur run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.blade_on_big_bang","color":"green"}

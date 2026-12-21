@@ -1,7 +1,7 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:faiz_phone run tag @s add valid
-execute if score @s toku.form1 matches 3..7 unless score @s toku.form1 matches 5 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:faiz_blaster run tag @s add blaster
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:faiz_blaster run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:faiz_phone run tag @s add valid
+execute if score @s toku.form1 matches 3..7 unless score @s toku.form1 matches 5 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:faiz_blaster run tag @s add blaster
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:faiz_blaster run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=blaster,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:faiz_key1",scope:"henshin_snd"}

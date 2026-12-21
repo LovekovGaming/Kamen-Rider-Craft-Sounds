@@ -1,8 +1,8 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s toku.form1 matches 1..3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kabuto_zecter run tag @s add valid
-execute unless score @s toku.form1 matches 1..3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kabuto_zecter run tag @s add kabuto_zecter
-execute if predicate tokudata:rider/heisei/kabuto_armor unless score @s toku.form1 matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:hyper_zecter run tag @s add valid
-execute if predicate tokudata:rider/heisei/kabuto_armor unless score @s toku.form1 matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:hyper_zecter run tag @s add hyper_zecter
+execute unless score @s toku.form1 matches 1..3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:kabuto_zecter run tag @s add valid
+execute unless score @s toku.form1 matches 1..3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:kabuto_zecter run tag @s add kabuto_zecter
+execute if predicate tokudata:rider/heisei/kabuto_armor unless score @s toku.form1 matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:hyper_zecter run tag @s add valid
+execute if predicate tokudata:rider/heisei/kabuto_armor unless score @s toku.form1 matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:hyper_zecter run tag @s add hyper_zecter
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:rider/heisei/kabuto_armor if entity @n[type=item,distance=..5,tag=kabuto_zecter] run function krc_snd:play_global {name:"kamenridercraft:kabuto_zecter_appear",scope:"henshin_snd"}

@@ -1,4 +1,4 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/revi run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/revi run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:giffard_rex_vistamp run tag @s add special_stamp
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:barid_rex_vistamp run tag @s add barivol
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:volcano_vistamp run tag @s add barivol

@@ -1,5 +1,5 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/bujin_gaim run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fake_donguri_lockseed run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/bujin_gaim run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:fake_donguri_lockseed run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:rider/heisei/gaim_armor if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 2
@@ -79,7 +79,7 @@ execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:fourze_lockseed run function krc_snd:play_global {name:"kamenridercraft:fourze_lockseed",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:fourze_lockseed run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.fourze"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ooo_lockseed run function krc_snd:play_global {name:"kamenridercraft:ooo_lockseed",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ooo_lockseed run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.general.ooo","color":"red"}]
+execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ooo_lockseed run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.general.ooo","color":"red"}]
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:w_lockseed run function krc_snd:play_global {name:"kamenridercraft:w_lockseed",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:w_lockseed run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.double","color":"green"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:decade_lockseed run function krc_snd:play_global {name:"kamenridercraft:decade_lockseed",scope:"henshin_snd"}

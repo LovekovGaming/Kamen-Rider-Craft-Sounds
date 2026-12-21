@@ -1,7 +1,7 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/valkyrie run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/valkyrie run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:fighting_jackal_progrisekey run tag @s remove valid
-execute if score @s krc.henshin-stage matches 4 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shot_riser_gun run tag @s add valid
+execute if score @s krc.henshin-stage matches 4 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:shot_riser_gun run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rushing_cheetah_progrisekey run function krc_snd:play_global {name:"kamenridercraft:rushing_cheetah_progrisekey",scope:"henshin_snd"}

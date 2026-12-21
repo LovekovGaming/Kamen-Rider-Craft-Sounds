@@ -1,6 +1,6 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/valen run tag @s add valid
-execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:valenbuster run tag @s add valid
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/valen run tag @s add valid
+execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:valenbuster run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:chocodon_gochizo run tag @s add choco
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:doumaru_gochizo run tag @s add doughnut
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:bushel_gochizo run tag @s add cake

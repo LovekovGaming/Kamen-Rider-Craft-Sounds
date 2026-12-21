@@ -1,18 +1,18 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:musashi_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:edison_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:robin_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:newton_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:billy_the_kid_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:beethoven_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:benkei_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:goemon_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ryoma_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:himiko_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:tutankhamun_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:nobunaga_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:houdini_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:grimm_ghost_eyecon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:sanzo_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:musashi_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:edison_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:robin_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:newton_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:billy_the_kid_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:beethoven_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:benkei_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:goemon_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:ryoma_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:himiko_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:tutankhamun_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:nobunaga_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:houdini_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:grimm_ghost_eyecon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:sanzo_ghost_eyecon run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:eyecon_driver_button",scope:"henshin_snd"}

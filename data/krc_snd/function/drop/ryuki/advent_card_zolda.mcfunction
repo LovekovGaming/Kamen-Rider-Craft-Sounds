@@ -1,10 +1,10 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:magna_visor run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:giga_cannon_vent run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:giga_tector_vent run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #krc_snd:item_alias/g3_x_legend_vent run tag @s add valid
-execute if items entity @s container.* kamenridercraft:magna_visor if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/ability_items/zolda run tag @s add valid
-execute if predicate tokudata:rider/heisei/ryuki_armor if entity @s[predicate=krc_snd:has_armor/gorider] if items entity @s container.* kamenridercraft:typhoon_midorider as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:midorider_card run tag @s add gorider_card
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:magna_visor run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:giga_cannon_vent run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:giga_tector_vent run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #krc_snd:item_alias/g3_x_legend_vent run tag @s add valid
+execute if items entity @s container.* kamenridercraft:magna_visor if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/ability_items/zolda run tag @s add valid
+execute if predicate tokudata:rider/heisei/ryuki_armor if entity @s[predicate=krc_snd:has_armor/gorider] if items entity @s container.* kamenridercraft:typhoon_midorider as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:midorider_card run tag @s add gorider_card
 execute if entity @n[type=item,distance=..5,tag=gorider_card] run advancement revoke @s only krc_snd:henshin/ryuki/v_buckle_off
 execute if entity @n[type=item,distance=..5,tag=gorider_card] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:akariderhead"}
 execute if entity @n[type=item,distance=..5,tag=gorider_card] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:akaridertroso"}

@@ -1,11 +1,11 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/espada run tag @s add valid
+execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/espada run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/wonder_ride_books/god_beast run tag @s add l_book
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/wonder_ride_books/animal run tag @s add m_book
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/wonder_ride_books/story run tag @s add r_book
-execute if score @s krc.henshin-stage matches 9 if predicate tokudata:rider/reiwa/saber_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/espada run tag @s add valid
-execute if score @s krc.henshin-stage matches 7..9 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raimeiken_ikazuchi run tag @s add valid
-execute if score @s krc.henshin-stage matches 7..9 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:gekkou_raimeiken_ikazuchi run tag @s add valid
+execute if score @s krc.henshin-stage matches 9 if predicate tokudata:rider/reiwa/saber_armor as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/espada run tag @s add valid
+execute if score @s krc.henshin-stage matches 7..9 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raimeiken_ikazuchi run tag @s add valid
+execute if score @s krc.henshin-stage matches 7..9 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:gekkou_raimeiken_ikazuchi run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s[tag=l_book] krc.henshin-stage matches 2..3 if entity @n[type=item,distance=..5,tag=valid,tag=l_book] run scoreboard players set @s krc.henshin-stage 4

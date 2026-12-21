@@ -1,9 +1,9 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/ooo run tag @s add medal
+execute unless score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/ooo run tag @s add medal
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:ptera_medal run tag @s remove medal
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:tricera_medal run tag @s remove medal
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:tyranno_medal run tag @s remove medal
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:o_scanner run tag @s add scanner
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:o_scanner run tag @s add scanner
 execute if entity @n[type=item,distance=..5,tag=scanner] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1..3 if entity @n[type=item,distance=..5,tag=scanner] run scoreboard players set @s krc.henshin-stage 4

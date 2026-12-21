@@ -1,9 +1,9 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/zero-one run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/zero-one run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:shining_assault_hopper_progrisekey run tag @s add specialrise
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:burning_falcon_progrisekey run tag @s add specialrise
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:amazing_caucasus_progrisekey run tag @s add specialrise
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #krc_snd:item_alias/assault_grip run tag @s add valid
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #krc_snd:item_alias/assault_grip run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/assault_grip run function krc_snd:play_global {name:"kamenridercraft:assault_grip_attach",scope:"henshin_snd"}

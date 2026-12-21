@@ -1,5 +1,5 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/mach run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/mach run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:signal_mach run tag @s add signal_bike
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:deadheatshift run tag @s add signal_bike_shift_car
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:signal_chaser run tag @s add signal_bike

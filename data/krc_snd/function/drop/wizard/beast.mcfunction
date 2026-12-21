@@ -1,6 +1,6 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless predicate tokudata:rider/heisei/wizard_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:beast_driver_on_ring run tag @s add driver_on_ring
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/beast unless items entity @s contents kamenridercraft:land_ring_dragon run tag @s add valid
+execute unless predicate tokudata:rider/heisei/wizard_armor as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:beast_driver_on_ring run tag @s add driver_on_ring
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/beast unless items entity @s contents kamenridercraft:land_ring_dragon run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute unless score @s krc.henshin-stage matches 1.. if entity @n[type=item,distance=..5,tag=driver_on_ring] run function krc_snd:play_global {name:"kamenridercraft:beast_driver_on",scope:"henshin_snd"}

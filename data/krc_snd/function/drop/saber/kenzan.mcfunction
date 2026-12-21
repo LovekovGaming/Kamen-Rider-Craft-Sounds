@@ -1,9 +1,9 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/kenzan run tag @s add valid
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fuusouken_hayate_ittouryu run tag @s add valid
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fuusouken_hayate_nitouryu run tag @s add valid
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fuusouken_hayate_nitouryu2 run tag @s add valid
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fuusouken_hayate_shuriken run tag @s add valid
+execute unless score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/kenzan run tag @s add valid
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:fuusouken_hayate_ittouryu run tag @s add valid
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:fuusouken_hayate_nitouryu run tag @s add valid
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:fuusouken_hayate_nitouryu2 run tag @s add valid
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:fuusouken_hayate_shuriken run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:sarutobi_ninjaden_wonder_ride_book run function krc_snd:play_global {name:"kamenridercraft:sarutobi_ninjaden_open",scope:"henshin_snd"}

@@ -1,11 +1,11 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:shocker_medal run tag @s add valid
-execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:gel_shocker_medal run tag @s add valid
-execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:destron_medal run tag @s add valid
-execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:god_medal run tag @s add valid
-execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:garanda_medal run tag @s add valid
-execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:delza_medal run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:o_scanner run tag @s add valid
+execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:shocker_medal run tag @s add valid
+execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:gel_shocker_medal run tag @s add valid
+execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:destron_medal run tag @s add valid
+execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:god_medal run tag @s add valid
+execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:garanda_medal run tag @s add valid
+execute unless score @s krc.henshin-stage matches 6.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:delza_medal run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:o_scanner run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=scanner] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1..6 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:o_scanner run scoreboard players set @s krc.henshin-stage 7

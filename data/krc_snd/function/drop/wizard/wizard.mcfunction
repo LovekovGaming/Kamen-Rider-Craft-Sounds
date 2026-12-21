@@ -1,5 +1,5 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/wizard run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/wizard run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:flame_ring run tag @s add change_ring
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:water_ring run tag @s add change_ring
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:hurricane_ring run tag @s add change_ring
@@ -18,15 +18,15 @@ execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kame
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:dress_up_ring run tag @s add magic_ring
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:garuda_ring_color_ver run tag @s add magic_ring
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:kraken_ring_color_ver run tag @s add magic_ring
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/ability_items/wizard run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/ability_items/wizard run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/ability_items/wizard run tag @s add magic_ring
-execute unless predicate tokudata:rider/heisei/wizard_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:driver_on_ring run tag @s add driver_on_ring
+execute unless predicate tokudata:rider/heisei/wizard_armor as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:driver_on_ring run tag @s add driver_on_ring
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=change_ring] run advancement grant @s only krc_snd:henshin/wizard/wizard_standby 1
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=magic_ring] run advancement grant @s only krc_snd:henshin/wizard/wizard_standby_magic 1
 execute unless score @s krc.henshin-stage matches 1.. if entity @n[type=item,distance=..5,tag=driver_on_ring] run function krc_snd:play_global {name:"kamenridercraft:wizardriver_on",scope:"henshin_snd"}
-execute unless score @s krc.henshin-stage matches 1.. if entity @n[type=item,distance=..5,tag=driver_on_ring] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.wizard.driver_on","color":"gold"}," ",{"translate":"sound.kamenridercraft.wizard.please","color":"black","obfuscated":true}]
+execute unless score @s krc.henshin-stage matches 1.. if entity @n[type=item,distance=..5,tag=driver_on_ring] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.wizard.driver_on","color":"gold"}," ",{"translate":"sound.kamenridercraft.wizard.please","color":"black","obfuscated":true}]
 execute unless score @s krc.henshin-stage matches 1.. if entity @n[type=item,distance=..5,tag=driver_on_ring] run advancement grant @s only krc_snd:henshin/wizard/driver_on_ring_seq 1
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=drago_timer] run function krc_snd:play_global {name:"kamenridercraft:drago_timer",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=drago_timer] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.wizard.drago_time","color":"gold"}

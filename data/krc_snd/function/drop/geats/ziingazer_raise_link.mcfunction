@@ -1,43 +1,43 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:magnum_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:boost_mkiii_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:x_geats_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:dooms_geats_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:bujin_sword_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:plosion_rage_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:zombie_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:ninja_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:beat_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:command_twin_buckle_jet run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:command_twin_buckle_cannon run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:arrow_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:water_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:hammer_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:shield_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:chain_array_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:claw_raise_buckle run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:propeller_raise_buckle run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:magnum_shooter_40x run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:magnum_shooter_40x_rifle run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:geats_buster_qb9 run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:geats_buster_x run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:dooms_geats_buster run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:zombie_breaker run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:zombie_breaker_poison_charge run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:beat_axe run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ninja_dueler_twin_blade_mode run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ninja_dueler_twin_blade_mode2 run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ninja_dueler run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raising_sword run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:x_raising_sword run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:bujin run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:plosion_rage_shield run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raise_arrow run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raise_water run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raise_hammer run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raise_shield run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raise_chain_array run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raise_claw run tag @s add valid
-execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:raise_propeller run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:magnum_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:boost_mkiii_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:x_geats_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:dooms_geats_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:bujin_sword_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:plosion_rage_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:zombie_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:ninja_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:beat_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:command_twin_buckle_jet run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:command_twin_buckle_cannon run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:arrow_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:water_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:hammer_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:shield_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:chain_array_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:claw_raise_buckle run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:propeller_raise_buckle run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:magnum_shooter_40x run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:magnum_shooter_40x_rifle run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:geats_buster_qb9 run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:geats_buster_x run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:dooms_geats_buster run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:zombie_breaker run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:zombie_breaker_poison_charge run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:beat_axe run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:ninja_dueler_twin_blade_mode run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:ninja_dueler_twin_blade_mode2 run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:ninja_dueler run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raising_sword run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:x_raising_sword run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:bujin run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:plosion_rage_shield run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raise_arrow run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raise_water run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raise_hammer run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raise_shield run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raise_chain_array run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raise_claw run tag @s add valid
+execute if score @s krc.henshin-stage matches 1 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:raise_propeller run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/geats/ziingazer_raise_link_standby 1

@@ -1,7 +1,7 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:steamliner_repli_chemy_card run tag @s add valid
-execute unless score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:gigantliner_repli_chemy_card run tag @s add valid
-execute if score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/dread run tag @s add valid
+execute unless score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:steamliner_repli_chemy_card run tag @s add valid
+execute unless score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:gigantliner_repli_chemy_card run tag @s add valid
+execute if score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/dread run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:steamliner_repli_chemy_card run tag @s add steamliner_card
 execute if score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:unicon_repli_chemy_card run tag @s add unicon_card
 execute if score @s krc.henshin-stage matches 2.. as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:daiohni_repli_chemy_card run tag @s add daiohni_card

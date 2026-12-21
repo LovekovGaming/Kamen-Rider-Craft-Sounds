@@ -1,6 +1,6 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:bat_full_bottle run tag @s add biotic_bottle
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:engine_full_bottle run tag @s add abiotic_bottle
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:bat_full_bottle run tag @s add biotic_bottle
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:engine_full_bottle run tag @s add abiotic_bottle
 execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,tag=biotic_bottle] run function krc_snd:drop/common/return_item
 execute if score @s krc.henshin-stage matches 2 as @n[type=item,distance=..5,tag=abiotic_bottle] run function krc_snd:drop/common/return_item
 execute as @n[type=item,distance=..5,tag=biotic_bottle] run tag @s add valid

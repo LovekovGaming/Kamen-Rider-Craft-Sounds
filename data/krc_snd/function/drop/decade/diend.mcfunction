@@ -1,18 +1,18 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:diend_card run tag @s add kamen_ride
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:diend_power_up_card run tag @s add kamen_ride
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:diend_chinomanako_card run tag @s add chinomanako_kamen_ride
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:decade_card run tag @s add kamen_ride
-execute if entity @s[advancements={tokudata:hooks/transform=true}] unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/ability_items/diend run tag @s add valid
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:diend_card run tag @s add kamen_ride
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:diend_power_up_card run tag @s add kamen_ride
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:diend_chinomanako_card run tag @s add chinomanako_kamen_ride
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:decade_card run tag @s add kamen_ride
+execute if entity @s[advancements={tokudata:hooks/transform=true}] unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/ability_items/diend run tag @s add valid
 execute if entity @s[advancements={tokudata:hooks/transform=true}] unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/rider_cards/attackride run tag @s add attack_ride
-execute if entity @s[advancements={tokudata:hooks/transform=true}] unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/rider_cards/kaijinride run tag @s add kaijin_ride
+execute if entity @s[advancements={tokudata:hooks/transform=true}] unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/rider_cards/kaijinride run tag @s add kaijin_ride
 execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,tag=kamen_ride] run tag @s add valid
 execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,tag=chinomanako_kamen_ride] run tag @s add valid
 execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,tag=kaijin_ride] run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:k_touch_diend run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:k_touch_diend run tag @s add k-touch
-execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:diendriver run tag @s add valid
-execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:neo_diendriver run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:k_touch_diend run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:k_touch_diend run tag @s add k-touch
+execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:diendriver run tag @s add valid
+execute if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:neo_diendriver run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch,tag=!chinomanako_kamen_ride,tag=!kaijin_ride] run function krc_snd:play_global {name:"kamenridercraft:decade_card_loaded",scope:"henshin_snd"}

@@ -1,4 +1,4 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/ghost_driver run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/ghost_driver run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:ore_ghost_eyecon run tag @s add ghost_eyecon
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:necrom_ghost_eyecon run tag @s add necrom_eyecon
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:dark_necrom_red_ghost_eyecon run tag @s add necrom_eyecon

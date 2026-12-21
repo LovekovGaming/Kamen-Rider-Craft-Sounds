@@ -1,12 +1,12 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/jeanne run tag @s add valid
-execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:kujaku_vistamp run tag @s add valid
-execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:turtle_vistamp run tag @s add valid
-execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:hashibiroko_vistamp run tag @s add valid
-execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:tricera_vistamp run tag @s add valid
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:lovekov_kujaku run tag @s add lovekov
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:lovekov_turtle run tag @s add lovekov
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:lovekov_hashibiroko run tag @s add lovekov
-execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:lovekov_tricera run tag @s add lovekov
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/jeanne run tag @s add valid
+execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:kujaku_vistamp run tag @s add valid
+execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:turtle_vistamp run tag @s add valid
+execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:hashibiroko_vistamp run tag @s add valid
+execute if predicate tokudata:rider/reiwa/revice_armor as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:tricera_vistamp run tag @s add valid
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:lovekov_kujaku run tag @s add lovekov
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:lovekov_turtle run tag @s add lovekov
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:lovekov_hashibiroko run tag @s add lovekov
+execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:lovekov_tricera run tag @s add lovekov
 execute if score @s krc.henshin-stage matches 3 as @n[type=item,distance=..5,tag=lovekov] run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
