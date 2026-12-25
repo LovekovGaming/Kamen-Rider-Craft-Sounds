@@ -35,7 +35,7 @@ execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={fourze=true
 execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={fourze=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.fourze"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={ooo=true,finish=false}}] run function krc_snd:play_global {name:"kamenridercraft:ooo_ridewatch",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={ooo=true,finish=true}}] run function krc_snd:play_global {name:"kamenridercraft:ooo_finish",scope:"henshin_snd"}
-execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={ooo=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.general.ooo","color":"red"}]
+execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={ooo=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.general.ooo","color":"red"}]
 execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={w=true,finish=false}}] run function krc_snd:play_global {name:"kamenridercraft:w_ridewatch",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={w=true,finish=true}}] run function krc_snd:play_global {name:"kamenridercraft:w_finish",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/ridewatches={w=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.w","color":"green"}

@@ -21,8 +21,8 @@ execute if entity @s[scores={toku.form1=0,krc.seq1=228}] run title @a[scores={kr
 execute if entity @s[scores={toku.form1=1,krc.seq1=105}] run function krc_snd:play_global {name:"kamenridercraft:knock_out_fighter_2",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=1,krc.seq1=105}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_1"}
 execute if entity @s[scores={toku.form1=1,krc.seq1=145}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_1"}
-execute if entity @s[scores={toku.form1=1,krc.seq1=185}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_2"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_title","color":"gold"}]
-execute if entity @s[scores={toku.form1=1,krc.seq1=225}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_2"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_title","color":"gold"}]
+execute if entity @s[scores={toku.form1=1,krc.seq1=185}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_2"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_title","color":"gold"}]
+execute if entity @s[scores={toku.form1=1,krc.seq1=225}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_2"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_title","color":"gold"}]
 execute if entity @s[scores={toku.form1=1,krc.seq1=225}] run scoreboard players set @s krc.seq1 228
 
 execute if score @s krc.seq1 matches ..227 run return 0

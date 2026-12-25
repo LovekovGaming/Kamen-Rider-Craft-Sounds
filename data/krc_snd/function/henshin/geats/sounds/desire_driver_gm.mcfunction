@@ -66,7 +66,7 @@ execute if entity @s[scores={toku.form2=52},tag=!hacking_on,tag=!prioritize_r_bu
 execute if entity @s[scores={toku.form2=53},tag=!hacking_on,tag=!prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:fourze_gm",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form2=53},tag=!hacking_on,tag=!prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.fourze","color":"gold"}
 execute if entity @s[scores={toku.form2=54},tag=!hacking_on,tag=!prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:ooo_gm",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form2=54},tag=!hacking_on,tag=!prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
+execute if entity @s[scores={toku.form2=54},tag=!hacking_on,tag=!prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
 execute if entity @s[scores={toku.form2=55},tag=!hacking_on,tag=!prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:double_gm",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form2=55},tag=!hacking_on,tag=!prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.double","color":"green"}
 execute if entity @s[scores={toku.form2=56},tag=!hacking_on,tag=!prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:decade_gm",scope:"henshin_snd"}
@@ -160,7 +160,7 @@ execute if entity @s[scores={toku.form3=51},tag=!hacking_on,tag=prioritize_r_buc
 execute if entity @s[scores={toku.form3=52},tag=!hacking_on,tag=prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:fourze_gm",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form3=52},tag=!hacking_on,tag=prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.fourze","color":"gold"}
 execute if entity @s[scores={toku.form3=53},tag=!hacking_on,tag=prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:ooo_gm",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form3=53},tag=!hacking_on,tag=prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
+execute if entity @s[scores={toku.form3=53},tag=!hacking_on,tag=prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
 execute if entity @s[scores={toku.form3=54},tag=!hacking_on,tag=prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:double_gm",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form3=54},tag=!hacking_on,tag=prioritize_r_buckle] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.double","color":"green"}
 execute if entity @s[scores={toku.form3=55},tag=!hacking_on,tag=prioritize_r_buckle] run function krc_snd:play_global {name:"kamenridercraft:decade_gm",scope:"henshin_snd"}

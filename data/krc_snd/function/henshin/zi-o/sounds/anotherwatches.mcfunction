@@ -19,7 +19,7 @@ execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={wizard=t
 execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={fourze=true}}] run function krc_snd:play_global {name:"kamenridercraft:another_fourze",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={fourze=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.fourze","color":"#935c27"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={ooo=true}}] run function krc_snd:play_global {name:"kamenridercraft:another_ooo",scope:"henshin_snd"}
-execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={ooo=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zi-o.another_ooo","color":"#9c9900"}]
+execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={ooo=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zi-o.another_ooo","color":"#9c9900"}]
 execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={w=true}}] run function krc_snd:play_global {name:"kamenridercraft:another_w",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={w=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.w","color":"dark_green"}
 execute if entity @s[advancements={krc_snd:henshin/zi-o/anotherwatches={decade=true}}] run function krc_snd:play_global {name:"kamenridercraft:another_decade",scope:"henshin_snd"}

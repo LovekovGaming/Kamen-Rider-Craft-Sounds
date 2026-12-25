@@ -13,7 +13,7 @@ execute if score @s krc.seq1 matches 53 run advancement revoke @s only krc_snd:h
 execute if score @s krc.seq1 matches 53 run advancement grant @s only krc_snd:henshin/build/nebulasteam_gun_standby 1
 execute if score @s krc.henshin-stage matches 1 if score @s krc.seq1 matches 53 run scoreboard players set @s krc.seq1 83
 execute if score @s krc.henshin-stage matches 3 if score @s krc.seq1 matches 53 run function krc_snd:play_global {name:"kamenridercraft:funky_match",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 3 if score @s krc.seq1 matches 53 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.build.funky","color":"light_purple"}," ",{"translate":"sound.kamenridercraft.build.match","color":"light_purple"}]
+execute if score @s krc.henshin-stage matches 3 if score @s krc.seq1 matches 53 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.build.funky","color":"light_purple"}," ",{"translate":"sound.kamenridercraft.build.match","color":"light_purple"}]
 execute if score @s krc.seq1 matches 83 run function krc_snd:play_global {name:"kamenridercraft:nebulasteam_gun_standby",scope:"henshin_snd"}
 
 execute if score @s krc.seq1 matches 148.. run scoreboard players set @s krc.seq1 82

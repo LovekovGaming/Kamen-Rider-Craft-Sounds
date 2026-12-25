@@ -65,7 +65,7 @@ execute if entity @s[scores={toku.form1=1,krc.seq1=88}] run title @a[scores={krc
 execute if entity @s[scores={toku.form1=1,krc.seq1=90}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gotchanko_fire","color":"dark_red","obfuscated":true}
 execute if entity @s[scores={toku.form1=1,krc.seq1=92}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gotchanko_fire","color":"black","obfuscated":true}
 execute if entity @s[scores={toku.form1=1,krc.seq1=72}] run function krc_snd:play_global {name:"kamenridercraft:fire_gotchard_steamhopper",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=1,krc.seq1=106}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.gotchard.steamhopper","color":"gold"}," ",{"translate":"sound.kamenridercraft.gotchard.achi","color":"red"}]
+execute if entity @s[scores={toku.form1=1,krc.seq1=106}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.gotchard.steamhopper","color":"gold"}," ",{"translate":"sound.kamenridercraft.gotchard.achi","color":"red"}]
 execute if entity @s[scores={toku.form1=1,krc.seq1=106}] run scoreboard players set @s krc.seq1 308
 execute if entity @s[scores={toku.form1=2,krc.seq1=72}] run function krc_snd:play_global {name:"kamenridercraft:shining_daybreak",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=2,krc.seq1=72}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gotchard.gotchanko","obfuscated":true}

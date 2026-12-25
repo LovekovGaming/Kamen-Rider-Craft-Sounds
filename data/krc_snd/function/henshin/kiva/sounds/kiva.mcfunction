@@ -14,8 +14,8 @@ execute if entity @s[scores={toku.form1=1..3,krc.seq1=20}] run scoreboard player
 execute if entity @s[scores={toku.form1=4,krc.seq1=5}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kiva.garulu_saber","color":"blue"}
 execute if entity @s[scores={toku.form1=4,krc.seq1=71}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kiva.and_basshaa_magnum"}
 execute if entity @s[scores={toku.form1=4,krc.seq1=131}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kiva.and_dogga_hammer"}
-execute if entity @s[scores={toku.form1=5,krc.seq1=48}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.general.henshin","color":"yellow"},{"text":"!","color":"yellow"}]
-execute if entity @s[scores={toku.form1=6,krc.seq1=48}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.general.henshin","color":"red"},{"text":"!","color":"red"}]
+execute if entity @s[scores={toku.form1=5,krc.seq1=48}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.general.henshin","color":"yellow"},{"text":"!","color":"yellow"}]
+execute if entity @s[scores={toku.form1=6,krc.seq1=48}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.general.henshin","color":"red"},{"text":"!","color":"red"}]
 execute if entity @s[scores={toku.form1=5..6,krc.seq1=70}] run function krc_snd:play_global {name:"kamenridercraft:kiva_emperor",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=5..6,krc.seq1=70}] run scoreboard players set @s krc.seq1 132
 execute if entity @s[scores={toku.form1=7,krc.seq1=20}] run function krc_snd:play_global {name:"kamenridercraft:dogabaki_emperor",scope:"henshin_snd"}

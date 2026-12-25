@@ -94,11 +94,11 @@ execute if score Form_Difference toku.form1 matches 1.. if entity @s[scores={tok
 execute if score Form_Difference toku.form1 matches 1.. if entity @s[scores={toku.form1=1,toku.form2=0},tag=no_gashat] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.gachan"}
 
 execute if entity @s[scores={toku.form1=5},tag=!no_gashat] run function krc_snd:play_global {name:"kamenridercraft:double_gashat",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=5},tag=!no_gashat] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.double_gashat"}," ",{"translate":"sound.kamenridercraft.ex-aid.gachan"}]
+execute if entity @s[scores={toku.form1=5},tag=!no_gashat] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.double_gashat"}," ",{"translate":"sound.kamenridercraft.ex-aid.gachan"}]
 execute if entity @s[scores={toku.form1=5},tag=no_gashat] run scoreboard players set @s krc.seq1 39
 execute if entity @s[scores={toku.form1=5},tag=no_gashat] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.gachan"}
 execute unless score Form_Difference toku.form1 matches -2..-1 if entity @s[scores={toku.form1=7},tag=!no_gashat] run function krc_snd:play_global {name:"kamenridercraft:double_gashat",scope:"henshin_snd"}
-execute unless score Form_Difference toku.form1 matches -2..-1 if entity @s[scores={toku.form1=7},tag=!no_gashat] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.double_gashat"}," ",{"translate":"sound.kamenridercraft.ex-aid.gachan"}]
+execute unless score Form_Difference toku.form1 matches -2..-1 if entity @s[scores={toku.form1=7},tag=!no_gashat] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.double_gashat"}," ",{"translate":"sound.kamenridercraft.ex-aid.gachan"}]
 execute unless score Form_Difference toku.form1 matches -2..-1 if entity @s[scores={toku.form1=7},tag=no_gashat] run scoreboard players set @s krc.seq1 39
 execute unless score Form_Difference toku.form1 matches -2..-1 if entity @s[scores={toku.form1=7},tag=no_gashat] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.gachan"}
 execute if score Form_Difference toku.form1 matches -2 if score @s toku.form1 matches 7 run scoreboard players set @s krc.seq1 39

@@ -10,8 +10,8 @@ execute if entity @s[scores={krc.seq1=59,krc.configs.gd_voice=2}] run function k
 execute if entity @s[scores={krc.seq1=59,krc.configs.gd_voice=3}] run function krc_snd:play_global {name:"kamenridercraft:level_up_build",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 59 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.level_up"}
 execute if score @s krc.seq1 matches 92 run function krc_snd:play_global {name:"kamenridercraft:hurricane_ninja",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 100 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja","color":"gold"}," ",{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja_title","color":"gold"}]
-execute if score @s krc.seq1 matches 140 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja","color":"gold"}," ",{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja_title","color":"gold"}]
+execute if score @s krc.seq1 matches 100 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja","color":"gold"}," ",{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja_title","color":"gold"}]
+execute if score @s krc.seq1 matches 140 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja","color":"gold"}," ",{"translate":"sound.kamenridercraft.ex-aid.hurricane_ninja_title","color":"gold"}]
 
 execute if score @s krc.seq1 matches ..139 run return 0
 scoreboard players set @s krc.seq1 0

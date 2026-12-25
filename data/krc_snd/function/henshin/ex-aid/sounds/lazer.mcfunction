@@ -25,8 +25,8 @@ execute if entity @s[scores={toku.form1=1..3,krc.seq1=59,krc.configs.gd_voice=2}
 execute if entity @s[scores={toku.form1=1..3,krc.seq1=59,krc.configs.gd_voice=3}] run function krc_snd:play_global {name:"kamenridercraft:level_up_build",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=1..3,krc.seq1=59}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.level_up"}
 execute if entity @s[scores={toku.form1=1..3,krc.seq1=92}] run function krc_snd:play_global {name:"kamenridercraft:bakusou_bike",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=1..3,krc.seq1=102}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike","color":"yellow"}," ",{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike_title","color":"yellow"}]
-execute if entity @s[scores={toku.form1=1..3,krc.seq1=142}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike","color":"yellow"}," ",{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike_title","color":"yellow"}]
+execute if entity @s[scores={toku.form1=1..3,krc.seq1=102}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike","color":"yellow"}," ",{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike_title","color":"yellow"}]
+execute if entity @s[scores={toku.form1=1..3,krc.seq1=142}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike","color":"yellow"}," ",{"translate":"sound.kamenridercraft.ex-aid.bakusou_bike_title","color":"yellow"}]
 execute if entity @s[scores={toku.form1=1..3,toku.form2=0,krc.seq1=142},tag=!build_gashat] run scoreboard players set @s krc.seq1 308
 
 execute if entity @s[scores={toku.form1=1..3,toku.form2=1..,krc.seq1=180,krc.configs.gd_voice=0}] run function krc_snd:play_global {name:"kamenridercraft:a_gacha",scope:"henshin_snd"}

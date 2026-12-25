@@ -6,7 +6,7 @@ execute if entity @s[scores={toku.form1=0..1,krc.seq1=10}] run function krc_snd:
 execute if entity @s[scores={toku.form1=0..1,krc.seq1=10}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.decade","color":"#ec008c"}
 execute if entity @s[scores={toku.form1=0..1,krc.seq1=26}] run function krc_snd:play_global {name:"kamenridercraft:decade_henshin",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=0..1,krc.seq1=26}] run scoreboard players set @s krc.seq1 44
-execute if entity @s[scores={toku.form1=2..3,krc.seq1=28}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.final","color":"#ec008c"},{"translate":"sound.kamenridercraft.decade.kamen_ride","color":"#ec008c"}," ",{"translate":"sound.kamenridercraft.decade.decade","color":"gray"}]
+execute if entity @s[scores={toku.form1=2..3,krc.seq1=28}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.decade.final","color":"#ec008c"},{"translate":"sound.kamenridercraft.decade.kamen_ride","color":"#ec008c"}," ",{"translate":"sound.kamenridercraft.decade.decade","color":"gray"}]
 execute if entity @s[scores={toku.form1=2..3,krc.seq1=28}] run scoreboard players set @s krc.seq1 44
 execute if entity @s[scores={toku.form1=4,krc.seq1=10}] run function krc_snd:play_global {name:"kamenridercraft:callout_decade",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=4,krc.seq1=10}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.decade","color":"#00bfff"}

@@ -10,7 +10,7 @@ execute if entity @s[scores={krc.seq1=42},tag=!hatsudoki,tag=!evol_trigger] run 
 execute if entity @s[scores={krc.seq1=42},tag=!hatsudoki,tag=evol_trigger] run function krc_snd:play_global {name:"kamenridercraft:evol_driver_revolution",scope:"henshin_snd"}
 execute if entity @s[scores={krc.seq1=42},tag=!hatsudoki,tag=evol_trigger] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.build.revolution"}
 execute if entity @s[scores={krc.seq1=42},tag=hatsudoki] run function krc_snd:play_global {name:"kamenridercraft:evol_match",scope:"henshin_snd"}
-execute if entity @s[scores={krc.seq1=42},tag=hatsudoki] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.build.evol","color":"dark_purple"}," ",{"translate":"sound.kamenridercraft.build.match","color":"red"}]
+execute if entity @s[scores={krc.seq1=42},tag=hatsudoki] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.build.evol","color":"dark_purple"}," ",{"translate":"sound.kamenridercraft.build.match","color":"red"}]
 execute if entity @s[scores={krc.seq1=42},tag=hatsudoki] run tag @s remove hatsudoki
 
 execute if score @s krc.seq1 matches ..41 run return 0

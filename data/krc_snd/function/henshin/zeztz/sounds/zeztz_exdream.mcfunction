@@ -1,7 +1,7 @@
 advancement revoke @s only krc_snd:henshin/zeztz/zeztz_exdream_seq 2
 scoreboard players add @s krc.seq1 1
 
-execute if entity @s[scores={toku.form1=0,krc.seq1=134}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zeztz.absolute","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"aqua"}]
+execute if entity @s[scores={toku.form1=0,krc.seq1=134}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zeztz.absolute","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"aqua"}]
 execute if entity @s[scores={toku.form1=0,krc.seq1=184}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.zeztz","color":"red"}
 execute if entity @s[scores={toku.form1=0,krc.seq1=206}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.zeztz_exdream_1","color":"yellow"}
 execute if entity @s[scores={toku.form1=0,krc.seq1=231}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.zeztz_exdream_2","color":"aqua"}
@@ -26,8 +26,8 @@ execute if entity @s[scores={toku.form1=1,krc.seq1=257}] run title @a[scores={kr
 execute if entity @s[scores={toku.form1=1,krc.seq1=302}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.agendream","color":"yellow"}
 execute if entity @s[scores={toku.form1=1,krc.seq1=302}] run scoreboard players set @s krc.seq1 320
 execute if entity @s[scores={toku.form1=2,krc.seq1=44}] run function krc_snd:play_global {name:"kamenridercraft:heart_of_impact",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=2,krc.seq1=51}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zeztz.good_morning","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"aqua"}]
-execute if entity @s[scores={toku.form1=2,krc.seq1=91}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zeztz.good_morning","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"aqua"}]
+execute if entity @s[scores={toku.form1=2,krc.seq1=51}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zeztz.good_morning","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"aqua"}]
+execute if entity @s[scores={toku.form1=2,krc.seq1=91}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zeztz.good_morning","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rider","color":"aqua"}]
 execute if entity @s[scores={toku.form1=2,krc.seq1=146}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.zeztz","color":"light_purple"}
 execute if entity @s[scores={toku.form1=2,krc.seq1=154}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zeztz.zeztz","color":"blue"}
 execute if entity @s[scores={toku.form1=2,krc.seq1=167}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.zeztz","color":"aqua"}

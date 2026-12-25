@@ -24,6 +24,6 @@ execute if entity @s[tag=!set_creation,tag=!gigant_almighty,tag=gigant_arms] run
 execute if entity @s[tag=gigant_almighty] run function krc_snd:play_global {name:"kamenridercraft:gigant_almighty",scope:"henshin_snd"}
 execute if entity @s[tag=gigant_almighty] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.geats.gigant_almighty","color":"gold"}
 execute if entity @s[tag=set_creation] run function krc_snd:play_global {name:"kamenridercraft:builder_rf",scope:"henshin_snd"}
-execute if entity @s[tag=set_creation] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.geats.ready","color":"gold"}," ",{"translate":"sound.kamenridercraft.geats.fight1","color":"gold"}]
+execute if entity @s[tag=set_creation] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.geats.ready","color":"gold"}," ",{"translate":"sound.kamenridercraft.geats.fight1","color":"gold"}]
 scoreboard players set @s krc.seq1 0
 advancement revoke @s only krc_snd:henshin/geats/gigant_weapon_seq

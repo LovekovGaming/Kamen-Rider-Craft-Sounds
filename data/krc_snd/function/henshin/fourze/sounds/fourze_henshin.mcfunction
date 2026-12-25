@@ -150,9 +150,9 @@ execute if entity @s[scores={toku.form4=16,krc.seq1=280}] run title @a[scores={k
 execute if entity @s[scores={toku.form4=17,krc.seq1=280}] run function krc_snd:play_global {name:"kamenridercraft:hibiki_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form4=17,krc.seq1=280}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.hibiki_on","color":"dark_purple"}
 execute if entity @s[scores={toku.form4=18,krc.seq1=280}] run function krc_snd:play_global {name:"kamenridercraft:double_switch_on",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form4=18,krc.seq1=280}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.double","color":"green"}," ",{"translate":"sound.kamenridercraft.fourze.on"}]
+execute if entity @s[scores={toku.form4=18,krc.seq1=280}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.decade.double","color":"green"}," ",{"translate":"sound.kamenridercraft.fourze.on"}]
 execute if entity @s[scores={toku.form4=19,krc.seq1=280}] run function krc_snd:play_global {name:"kamenridercraft:ooo_switch_on",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form4=19,krc.seq1=280}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}," ",{"translate":"sound.kamenridercraft.fourze.on"}]
+execute if entity @s[scores={toku.form4=19,krc.seq1=280}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}," ",{"translate":"sound.kamenridercraft.fourze.on"}]
 execute if entity @s[scores={toku.form4=0..8,krc.seq1=280}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form4=9,toku.form5=3,krc.seq1=280}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form4=10..,krc.seq1=280}] run scoreboard players add @s krc.seq1 60

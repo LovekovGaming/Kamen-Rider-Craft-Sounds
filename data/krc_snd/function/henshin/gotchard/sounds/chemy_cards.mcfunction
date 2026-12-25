@@ -205,7 +205,7 @@ execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={faiz=tr
 execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={double=true}}] run function krc_snd:play_global {name:"kamenridercraft:double_chemy_card",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={double=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.double","color":"green"}
 execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={ooo=true}}] run function krc_snd:play_global {name:"kamenridercraft:ooo_chemy_card",scope:"henshin_snd"}
-execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={ooo=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.general.ooo","color":"red"}]
+execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={ooo=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.general.ooo","color":"red"}]
 execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={fourze=true}}] run function krc_snd:play_global {name:"kamenridercraft:fourze_chemy_card",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={fourze=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.fourze"}
 execute if entity @s[advancements={krc_snd:henshin/gotchard/chemy_cards={build=true}}] run function krc_snd:play_global {name:"kamenridercraft:build_chemy_card",scope:"henshin_snd"}
