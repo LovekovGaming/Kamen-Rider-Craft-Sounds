@@ -129,8 +129,8 @@ execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] run advancement grant @s only krc_snd:henshin/gotchard/super_gotchard_standby 1
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] run advancement grant @s only krc_snd:henshin/gotchard/super_gotchard_cards 1
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] run function krc_snd:play_global {name:"kamenridercraft:chemy_card_in_exgotchalibur",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] if items entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] contents kamenridercraft:ufo_x_ride_chemy_card run tag @s add ufo_x
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] if items entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] contents kamenridercraft:x_rex_ride_chemy_card run tag @s add x_rex
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] contents kamenridercraft:ufo_x_ride_chemy_card run tag @s add ufo_x
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid,tag=number_10_item] contents kamenridercraft:x_rex_ride_chemy_card run tag @s add x_rex
 
 execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:exgotchalibur_standby
 execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nijigon_standby_gotcharbrothers

@@ -36,9 +36,9 @@ execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=evol-x_bottle] run scoreboard players set @s krc.henshin-stage 6
 execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=evol-x_bottle] run tag @s add no_best_match
 execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=evol-x_bottle] run advancement grant @s only krc_snd:henshin/build/evol-x_standby 1
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=biotic_bottle] if items entity @n[type=item,distance=..5,tag=biotic_bottle] contents kamenridercraft:cobra_evol_bottle run tag @s add cobra
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=biotic_bottle] if items entity @n[type=item,distance=..5,tag=biotic_bottle] contents kamenridercraft:dragon_evol_bottle run tag @s add dragon
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=biotic_bottle] if items entity @n[type=item,distance=..5,tag=biotic_bottle] contents kamenridercraft:rabbit_evol_bottle run tag @s add rabbit
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=biotic_bottle] contents kamenridercraft:cobra_evol_bottle run tag @s add cobra
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=biotic_bottle] contents kamenridercraft:dragon_evol_bottle run tag @s add dragon
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=biotic_bottle] contents kamenridercraft:rabbit_evol_bottle run tag @s add rabbit
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/build/standby_root
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:evol_driver_standby_1
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:evol-x_standby
