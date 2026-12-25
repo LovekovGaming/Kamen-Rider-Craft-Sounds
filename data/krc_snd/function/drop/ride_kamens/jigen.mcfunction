@@ -2,8 +2,8 @@ execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:chaos_ring_jigen run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 unless score @s krc.configs.ride_kamens matches 1 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:chaos_ring_on",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if score @s krc.configs.ride_kamens matches 1 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=1,krc.configs.ride_kamens=0}] if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:chaos_ring_on",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=1,krc.configs.ride_kamens=1}] if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 2 run advancement revoke @s from krc_snd:henshin/ride_kamens/root
 execute if score @s krc.henshin-stage matches 2 run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:ride_kamens_head"}

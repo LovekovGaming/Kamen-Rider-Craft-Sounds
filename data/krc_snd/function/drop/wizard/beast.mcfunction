@@ -26,13 +26,13 @@ execute if score @s krc.henshin-stage matches 2 run stopsound @a[scores={krc.con
 execute if score @s krc.henshin-stage matches 2 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:beast_standby_buffa
 execute if score @s krc.henshin-stage matches 2 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:beast_standby_dolphi
 execute if score @s krc.henshin-stage matches 2 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:beast_standby_hyper
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:beast_ring run function krc_snd:play_global {name:"kamenridercraft:beast_nooo",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:beast_ring run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.wizard.nooo","color":"yellow"}
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:beast_ring run scoreboard players set @s krc.seq1 0
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:beast_ring run function krc_snd:play_global {name:"kamenridercraft:beast_nooo",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:beast_ring run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.wizard.nooo","color":"yellow"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:beast_ring run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 2 run advancement revoke @s from krc_snd:henshin/wizard/root
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/heisei/wizard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:wizard_head"}
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/heisei/wizard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:wizard_troso"}
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/heisei/wizard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:wizard_legs"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=!tokudata:rider/heisei/wizard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:wizard_head"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=!tokudata:rider/heisei/wizard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:wizard_troso"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=!tokudata:rider/heisei/wizard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:wizard_legs"}
 execute if score @s krc.henshin-stage matches 2 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 2.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item

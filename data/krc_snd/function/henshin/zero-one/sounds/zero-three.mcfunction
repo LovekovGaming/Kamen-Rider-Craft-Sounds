@@ -1,8 +1,8 @@
 advancement revoke @s only krc_snd:henshin/zero-one/zero-three_seq 2
 scoreboard players add @s krc.seq1 1
 
-execute if score @s[tag=zero-three_short] krc.seq1 matches 90 run scoreboard players set @s krc.seq1 191
-execute if score @s[tag=zero-three_short] krc.seq1 matches 191 run tag @s remove zero-three_short
+execute if entity @s[scores={krc.seq1=90},tag=zero-three_short] run scoreboard players set @s krc.seq1 191
+execute if entity @s[scores={krc.seq1=191},tag=zero-three_short] run tag @s remove zero-three_short
 execute if score @s krc.seq1 matches 90 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.zero-three_1","color":"white"}
 execute if score @s krc.seq1 matches 96 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.zero-three_1","color":"#c7ffc7"}
 execute if score @s krc.seq1 matches 98 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.zero-three_1","color":"#8fff8f"}

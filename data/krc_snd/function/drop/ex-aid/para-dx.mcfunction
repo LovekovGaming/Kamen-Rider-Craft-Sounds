@@ -9,10 +9,10 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:gashat_gear_dual",scope:"henshin_snd"}
-execute if score @s[advancements={tokudata:hooks/transform=false},predicate=!tokudata:sneaking] krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/puzzle_standby 1
-execute if score @s[advancements={tokudata:hooks/transform=false},predicate=tokudata:sneaking] krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/fighter_standby 1
-execute if score @s krc.henshin-stage matches 3 if score @s toku.form1 matches 1 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/puzzle_standby 1
-execute if score @s krc.henshin-stage matches 3 if score @s toku.form1 matches 0 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/fighter_standby 1
+execute if entity @s[scores={krc.henshin-stage=3},advancements={tokudata:hooks/transform=false},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/puzzle_standby 1
+execute if entity @s[scores={krc.henshin-stage=3},advancements={tokudata:hooks/transform=false},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/fighter_standby 1
+execute if entity @s[scores={krc.henshin-stage=3,toku.form1=1}] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/puzzle_standby 1
+execute if entity @s[scores={krc.henshin-stage=3,toku.form1=0}] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/fighter_standby 1
 
 execute unless items entity @s armor.feet kamenridercraft:paradoxbelt if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:paradoxbelt"}
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/ex-aid/root

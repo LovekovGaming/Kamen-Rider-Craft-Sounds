@@ -1,7 +1,7 @@
 execute if entity @s[tag=sound_off] run return 0
 stopsound @a[scores={krc.configs.weapon_snd=1},distance=..50] player kamenridercraft:item.valenbuster.shot
 function krc_snd:henshin/reset_henshin {series:gavv}
-execute as @n[type=arrow,nbt={HasBeenShot:false},distance=..4] run tag @s add sound_invalid
+execute as @n[type=arrow,predicate=krc_snd:first_tick,distance=..4] run tag @s add sound_invalid
 advancement grant @s only krc_snd:henshin/gavv/valen_seq 1
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:set_choco
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:set_doughnut

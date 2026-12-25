@@ -11,10 +11,10 @@ execute if score @s krc.henshin-stage matches 5 as @n[type=item,distance=..5,tag
 execute if score @s krc.henshin-stage matches 4 as @n[type=item,distance=..5,tag=abiotic_bottle] run function krc_snd:drop/common/return_item
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 3 if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run function krc_snd:play_global {name:"kamenridercraft:over_over_the_revolution",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 3 if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.build.over-over_the_revolution"}
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 3 if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run advancement grant @s only krc_snd:henshin/build/evol_standby 1
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 3 if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run scoreboard players set @s krc.henshin-stage 6
+execute if entity @s[scores={krc.henshin-stage=1,toku.form1=3}] if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run function krc_snd:play_global {name:"kamenridercraft:over_over_the_revolution",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=1,toku.form1=3}] if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.build.over-over_the_revolution"}
+execute if entity @s[scores={krc.henshin-stage=1,toku.form1=3}] if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run advancement grant @s only krc_snd:henshin/build/evol_standby 1
+execute if entity @s[scores={krc.henshin-stage=1,toku.form1=3}] if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run scoreboard players set @s krc.henshin-stage 6
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run function krc_snd:play_global {name:"kamenridercraft:over_the_evolution",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.build.over_the_evolution","color":"dark_gray"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=evol_trigger] run tag @s add evol_trigger
@@ -43,16 +43,16 @@ execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:evol_driver_standby_1
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:evol-x_standby
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s[tag=!evol_trigger] krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid,tag=!evol_trigger] run function krc_snd:play_global {name:"kamenridercraft:evol_driver_standby_2_start",scope:"henshin_snd"}
+execute if entity @s[tag=!evol_trigger,scores={krc.henshin-stage=7}] if entity @n[type=item,distance=..5,tag=valid,tag=!evol_trigger] run function krc_snd:play_global {name:"kamenridercraft:evol_driver_standby_2_start",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s[tag=!evol_trigger] only krc_snd:henshin/build/evol_standby_2 1
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s[tag=evol_trigger] only krc_snd:henshin/build/black_hole_standby 1
 
 execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:evol_driver_standby_2
 execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:black_hole_standby
 execute if score @s krc.henshin-stage matches 8 run advancement revoke @s from krc_snd:henshin/build/root
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/heisei/build_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:buildhead"}
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/heisei/build_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:buildtroso"}
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/heisei/build_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:buildlegs"}
+execute if entity @s[scores={krc.henshin-stage=8},predicate=!tokudata:rider/heisei/build_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:buildhead"}
+execute if entity @s[scores={krc.henshin-stage=8},predicate=!tokudata:rider/heisei/build_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:buildtroso"}
+execute if entity @s[scores={krc.henshin-stage=8},predicate=!tokudata:rider/heisei/build_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:buildlegs"}
 execute if score @s krc.henshin-stage matches 8 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 8 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 8.. run scoreboard players reset @s krc.henshin-stage

@@ -4,10 +4,10 @@ execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players ad
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:crushing_buffalo_progrisekey",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.crushing_buffalo_progrisekey","color":"red"}
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.henshin-stage 3
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:crushing_buffalo_ability",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.crushing_buffalo_ability","color":"red"}
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=2},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.henshin-stage 3
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:crushing_buffalo_ability",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.crushing_buffalo_ability","color":"red"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:progrisekey_in_raidriser",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/zero-one/raider_standby 1
 

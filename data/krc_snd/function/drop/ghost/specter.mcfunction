@@ -14,7 +14,7 @@ execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kame
 execute as @n[type=item,distance=..5,tag=necrom_eyecon] run tag @s add special_eyecon
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 if score @s toku.form1 matches 1 if score @s toku.form2 matches 0 if items entity @n[type=item,distance=..5,tag=valid,tag=special_eyecon] contents kamenridercraft:deep_specter_ghost_eyecon run scoreboard players set @s krc.henshin-stage 5
+execute if score @s krc.henshin-stage matches 1 if entity @s[scores={toku.form1=1,toku.form2=0}] if items entity @n[type=item,distance=..5,tag=valid,tag=special_eyecon] contents kamenridercraft:deep_specter_ghost_eyecon run scoreboard players set @s krc.henshin-stage 5
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:ghost_driver_open",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ghost/ghost_driver_standby 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=!special_eyecon] run function krc_snd:play_global {name:"kamenridercraft:eyecon_press",scope:"henshin_snd"}
@@ -42,12 +42,12 @@ execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=necrom_eyecon] run advancement grant @s only krc_snd:henshin/ghost/necrom_ghost_standby 1
 execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ore_specter_ghost_eyecon run advancement grant @s only krc_snd:henshin/ghost/ore_specter_standby 1
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:ghost_driver_pull",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 5 if score @s toku.form1 matches 1 if score @s toku.form2 matches 0 if items entity @n[type=item,distance=..5,tag=valid,tag=special_eyecon] contents kamenridercraft:deep_specter_ghost_eyecon run advancement grant @s only krc_snd:henshin/ghost/gekikou_specter_standby 1
+execute if score @s krc.henshin-stage matches 5 if entity @s[scores={toku.form1=1,toku.form2=0}] if items entity @n[type=item,distance=..5,tag=valid,tag=special_eyecon] contents kamenridercraft:deep_specter_ghost_eyecon run advancement grant @s only krc_snd:henshin/ghost/gekikou_specter_standby 1
 
 execute if score @s krc.henshin-stage matches 6 run advancement revoke @s from krc_snd:henshin/ghost/root
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:ghost_head"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:ghost_troso"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:ghost_legs"}
+execute if entity @s[scores={krc.henshin-stage=6},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:ghost_head"}
+execute if entity @s[scores={krc.henshin-stage=6},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:ghost_troso"}
+execute if entity @s[scores={krc.henshin-stage=6},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:ghost_legs"}
 execute if score @s krc.henshin-stage matches 6 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ghost_driver_standby_specter
 execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ghost_driver_standby_deep_specter

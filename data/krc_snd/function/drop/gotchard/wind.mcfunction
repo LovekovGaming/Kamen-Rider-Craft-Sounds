@@ -14,9 +14,9 @@ execute if score @s krc.henshin-stage matches 3..4 if items entity @n[type=item,
 execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:alchemisdriver_standby
 execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:alchemisdriver_standby_wind
 execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/gotchard/root
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
 execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage

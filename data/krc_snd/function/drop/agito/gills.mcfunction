@@ -1,3 +1,3 @@
-execute if items entity @n[type=item,distance=..5,predicate=krc_snd:first_tick] contents #kamenridercraft:gear/form_items/gills unless items entity @s armor.feet * run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:meta_factor"}
+execute if items entity @n[type=item,distance=..5,predicate=krc_snd:first_tick] contents #kamenridercraft:gear/form_items/gills unless items entity @s armor.feet kamenridercraft:meta_factor run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:meta_factor"}
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/gills run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/agito/root

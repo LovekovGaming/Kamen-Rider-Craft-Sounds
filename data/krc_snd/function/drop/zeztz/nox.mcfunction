@@ -27,15 +27,15 @@ execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid,tag=!midnight] run advancement grant @s only krc_snd:henshin/zeztz/nox_standby_spin 1
 execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid,tag=midnight] run advancement grant @s only krc_snd:henshin/zeztz/nox_standby_midnight 1
 execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:nox_driver_tilt",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 9 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 2
+execute if entity @s[scores={krc.henshin-stage=9},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 2
 execute if score @s krc.henshin-stage matches 9 if entity @n[type=item,distance=..5,tag=valid,tag=!midnight] run scoreboard players add @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 9 if entity @n[type=item,distance=..5,tag=valid,tag=midnight] run function krc_snd:play_global {name:"kamenridercraft:nox_henshin_pose",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:nox_driver_rotate",scope:"henshin_snd"}
 
 execute if score @s krc.henshin-stage matches 11 run advancement revoke @s from krc_snd:henshin/zeztz/root
-execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/zeztz_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zeztz_head"}
-execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/zeztz_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zeztz_troso"}
-execute if score @s krc.henshin-stage matches 11 unless predicate tokudata:rider/reiwa/zeztz_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zeztz_legs"}
+execute if entity @s[scores={krc.henshin-stage=11},predicate=!tokudata:rider/reiwa/zeztz_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zeztz_head"}
+execute if entity @s[scores={krc.henshin-stage=11},predicate=!tokudata:rider/reiwa/zeztz_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zeztz_troso"}
+execute if entity @s[scores={krc.henshin-stage=11},predicate=!tokudata:rider/reiwa/zeztz_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zeztz_legs"}
 execute if score @s krc.henshin-stage matches 11 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 11 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 11 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nox_standby

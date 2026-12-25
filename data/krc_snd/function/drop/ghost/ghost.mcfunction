@@ -44,9 +44,9 @@ execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:ghost_driver_pull",scope:"henshin_snd"}
 
 execute if score @s krc.henshin-stage matches 6 run advancement revoke @s from krc_snd:henshin/ghost/root
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:ghost_head"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:ghost_troso"}
-execute if score @s krc.henshin-stage matches 6 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:ghost_legs"}
+execute if entity @s[scores={krc.henshin-stage=6},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:ghost_head"}
+execute if entity @s[scores={krc.henshin-stage=6},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:ghost_troso"}
+execute if entity @s[scores={krc.henshin-stage=6},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:ghost_legs"}
 execute if score @s krc.henshin-stage matches 6 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ghost_driver_standby_ghost
 execute if score @s krc.henshin-stage matches 6 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ghost_driver_standby_mugen

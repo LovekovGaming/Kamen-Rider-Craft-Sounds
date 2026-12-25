@@ -1,8 +1,8 @@
 advancement revoke @s only krc_snd:henshin/ryuki/advent_card_detect_raia
 execute as @n[type=item,predicate=krc_snd:first_tick,distance=..2,tag=!advent] if items entity @s contents kamenridercraft:evil_whip unless data entity @s Thrower run tag @s add advent
 execute as @n[type=item,predicate=krc_snd:first_tick,distance=..2,tag=!advent] if items entity @s contents kamenridercraft:evil_visor_zwei unless data entity @s Thrower run tag @s add advent
-execute if score @s toku.form1 matches 0 if entity @n[type=item,tag=advent,distance=..2] if score @s krc.configs.ryuki_type matches 0 run function krc_snd:play_global {name:"kamenridercraft:visor_close",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 1 if entity @n[type=item,tag=advent,distance=..2] if score @s krc.configs.ryuki_type matches 0 run function krc_snd:play_global {name:"kamenridercraft:visorzwei_close",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0,krc.configs.ryuki_type=0}] if entity @n[type=item,tag=advent,distance=..2] run function krc_snd:play_global {name:"kamenridercraft:visor_close",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,krc.configs.ryuki_type=0}] if entity @n[type=item,tag=advent,distance=..2] run function krc_snd:play_global {name:"kamenridercraft:visorzwei_close",scope:"henshin_snd"}
 execute if entity @n[type=item,tag=advent,distance=..2] if score @s krc.configs.ryuki_type matches 1 run function krc_snd:play_global {name:"kamenridercraft:visor_close_dragon_knight",scope:"henshin_snd"}
 execute if entity @n[type=item,tag=advent,distance=..2] run scoreboard players reset @s krc.henshin-stage
 execute if entity @n[type=item,tag=advent,distance=..2] run advancement grant @s only krc_snd:henshin/ryuki/advent_card_sound 1

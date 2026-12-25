@@ -25,9 +25,9 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:valvaradriver_standby_2
 execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:valvaradriver_standby_kurogane
 execute if score @s krc.henshin-stage matches 3 run advancement revoke @s from krc_snd:henshin/gotchard/root
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage

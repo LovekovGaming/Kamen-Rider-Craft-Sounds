@@ -10,12 +10,12 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_bite",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_open",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_bite_2",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:bakemagnum_standby
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/gavv/standby_root
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_baking",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 5 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/gavv/bake_baking_standby 1
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_bite_2",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:bakemagnum_standby
+execute if entity @s[scores={krc.henshin-stage=5},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/gavv/standby_root
+execute if entity @s[scores={krc.henshin-stage=5},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
+execute if entity @s[scores={krc.henshin-stage=5},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_baking",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/gavv/bake_baking_standby 1
 execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:bakemagnum_open",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:bakemagnum_standby
 execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:bakemagnum_standby_baking

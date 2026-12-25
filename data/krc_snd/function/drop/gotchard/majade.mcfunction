@@ -6,8 +6,8 @@ execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players ad
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=!twilight_card] run scoreboard players add @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=twilight_card] run function krc_snd:play_global {name:"kamenridercraft:brightness_link",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=!twilight_card] if score @s krc.configs.majade_link matches 0 run function krc_snd:play_global {name:"kamenridercraft:alchemis_link_majade",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=!twilight_card] if score @s krc.configs.majade_link matches 1 run function krc_snd:play_global {name:"kamenridercraft:majade_link",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=2,krc.configs.majade_link=0}] if entity @n[type=item,distance=..5,tag=valid,tag=!twilight_card] run function krc_snd:play_global {name:"kamenridercraft:alchemis_link_majade",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=2,krc.configs.majade_link=1}] if entity @n[type=item,distance=..5,tag=valid,tag=!twilight_card] run function krc_snd:play_global {name:"kamenridercraft:majade_link",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=twilight_card] run function krc_snd:play_global {name:"kamenridercraft:darkness_link",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=twilight_card] run advancement grant @s only krc_snd:henshin/gotchard/majade_standby 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/gotchard/majade_standby 1
@@ -28,9 +28,9 @@ execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.con
 execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:alchemisdriver_standby_majade
 execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:majestydriver_standby
 execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/gotchard/root
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
 execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage

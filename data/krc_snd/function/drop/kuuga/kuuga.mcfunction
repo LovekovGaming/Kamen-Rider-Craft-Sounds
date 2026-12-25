@@ -2,14 +2,14 @@ execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/kuuga run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1..4 if predicate tokudata:rider/heisei/kuuga_armor unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:amadam_change
-execute if score @s krc.henshin-stage matches 1..4 if predicate tokudata:rider/heisei/kuuga_armor unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run function krc_snd:play_global {name:"kamenridercraft:amadam_change",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1..4 if predicate tokudata:rider/heisei/kuuga_armor unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
+execute if entity @s[scores={krc.henshin-stage=1..4},predicate=tokudata:rider/heisei/kuuga_armor] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:amadam_change
+execute if entity @s[scores={krc.henshin-stage=1..4},predicate=tokudata:rider/heisei/kuuga_armor] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run function krc_snd:play_global {name:"kamenridercraft:amadam_change",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=1..4},predicate=tokudata:rider/heisei/kuuga_armor] unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
 execute if score @s krc.henshin-stage matches 1..4 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run scoreboard players set @s krc.henshin-stage 5
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run playsound kamenridercraft:decadriver player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run playsound kamenridercraft:decade_card_reveal player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run playsound kamenridercraft:decade_card_flip player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
-execute if score @s krc.henshin-stage matches 3 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run scoreboard players add @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run playsound kamenridercraft:decade_card_flip player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
+execute if entity @s[scores={krc.henshin-stage=3},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run scoreboard players add @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run playsound kamenridercraft:decade_card_loaded player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
 execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:arcle_standby
 execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run advancement revoke @s only krc_snd:henshin/kuuga/arcle_standby
@@ -18,9 +18,9 @@ execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:kuuga_ball run tag @s add final_form_ride
 
 execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/kuuga/root
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/kuuga_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:kuugahead"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/kuuga_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:kuugatroso"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/heisei/kuuga_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:kuugalegs"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/heisei/kuuga_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:kuugahead"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/heisei/kuuga_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:kuugatroso"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/heisei/kuuga_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:kuugalegs"}
 execute if score @s krc.henshin-stage matches 5 run advancement revoke @s only krc_snd:henshin/decade/decadriver_standby
 execute if score @s krc.henshin-stage matches 5 run tag @s remove final_form_ride
 execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0

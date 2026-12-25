@@ -4,7 +4,7 @@ execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players ad
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:crimson_vail_vistamp",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.crimson_vail","color":"dark_red"}
-execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/revice/crimson_vail_standby 1
+execute if entity @s[scores={krc.henshin-stage=1},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/revice/crimson_vail_standby 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/revice/crimson_vail_standby 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:crimson_vail_roller",scope:"henshin_snd"}
 

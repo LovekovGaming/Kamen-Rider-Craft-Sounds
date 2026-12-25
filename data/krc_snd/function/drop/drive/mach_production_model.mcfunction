@@ -10,9 +10,9 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:tokujoka_key",scope:"henshin_snd"}
 
 execute if score @s krc.henshin-stage matches 3 run advancement revoke @s from krc_snd:henshin/drive/root
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/drive_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:drive_head"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/drive_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:drive_troso"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/drive_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:drive_legs"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/drive_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:drive_head"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/drive_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:drive_troso"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/drive_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:drive_legs"}
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item

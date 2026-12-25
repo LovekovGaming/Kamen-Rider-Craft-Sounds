@@ -1,4 +1,4 @@
-execute if score @s krc.configs.grand_zio matches 1 if score @s krc.seq1 matches 72 run scoreboard players set @s krc.seq1 431
+execute if entity @s[scores={krc.configs.grand_zio=1,krc.seq1=72}] run scoreboard players set @s krc.seq1 431
 execute if score @s krc.seq1 matches 72 run function krc_snd:play_global {name:"kamenridercraft:grandzi-o_form",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 72 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["||",{"text":"###","color":"black"},{"text":"N","color":"red"},"||"]
 execute if score @s krc.seq1 matches 74 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["||",{"text":"##","color":"black"},{"text":"NE","color":"red"},"||"]
@@ -40,7 +40,7 @@ execute if score @s krc.seq1 matches 363 run title @a[scores={krc.configs.sound_
 execute if score @s krc.seq1 matches 377 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["","||",{"text":"2015","color":"gold"},"|| ",{"translate":"sound.kamenridercraft.general.ex-aid","color":"light_purple"}," ",{"translate":"sound.kamenridercraft.zi-o.build","color":"black","obfuscated":true}]
 execute if score @s krc.seq1 matches 397 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["","||",{"text":"2015","color":"gold"},"|| ||",{"text":"2016","color":"light_purple"},"|| ",{"translate":"sound.kamenridercraft.general.build","color":"red"}]
 execute if score @s krc.seq1 matches 416 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["","||",{"text":"2015","color":"gold"},"|| ||",{"text":"2016","color":"light_purple"},"|| ||",{"text":"2017","color":"red"},"||"]
-execute if score @s krc.configs.grand_zio matches 1 if score @s krc.seq1 matches 431 run function krc_snd:play_global {name:"kamenridercraft:grandzi-o_form_short",scope:"henshin_snd"}
+execute if entity @s[scores={krc.configs.grand_zio=1,krc.seq1=431}] run function krc_snd:play_global {name:"kamenridercraft:grandzi-o_form_short",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 431 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["","||",{"text":"IWAE","color":"green"},"|| ",{"translate":"sound.kamenridercraft.general.kamen_rider","color":"black","obfuscated":true}," ||",{"text":"IWAE","color":"green"},"||"]
 execute if score @s krc.seq1 matches 450 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["","||",{"text":"2000","color":"red"},"|| ",{"translate":"sound.kamenridercraft.general.kamen_rider","color":"red"}," ||",{"text":"2000","color":"red"},"||"]
 execute if score @s krc.seq1 matches 452 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["","||",{"text":"2001","color":"yellow"},"|| ",{"translate":"sound.kamenridercraft.general.kamen_rider","color":"yellow"}," ||",{"text":"2001","color":"yellow"},"||"]

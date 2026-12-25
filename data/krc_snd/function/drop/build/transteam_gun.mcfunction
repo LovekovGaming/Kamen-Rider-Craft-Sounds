@@ -13,7 +13,7 @@ execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:transteam_gun run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/build/root
-execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] unless items entity @s armor.feet * run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:transteam_gun_blood_stalk"}
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] unless items entity @s armor.feet kamenridercraft:transteam_gun_night_rogue run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:transteam_gun_blood_stalk"}
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove bat
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove cobra
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0

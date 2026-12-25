@@ -5,9 +5,9 @@ execute if predicate tokudata:rider/heisei/kabuto_armor unless score @s toku.for
 execute if predicate tokudata:rider/heisei/kabuto_armor unless score @s toku.form1 matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:hyper_zecter run tag @s add hyper_zecter
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:rider/heisei/kabuto_armor if entity @n[type=item,distance=..5,tag=kabuto_zecter] run function krc_snd:play_global {name:"kamenridercraft:kabuto_zecter_appear",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if predicate tokudata:rider/heisei/kabuto_armor if entity @n[type=item,distance=..5,tag=kabuto_zecter] run function krc_snd:play_global {name:"kamenridercraft:cast_off_start",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if predicate tokudata:rider/heisei/kabuto_armor if entity @n[type=item,distance=..5,tag=kabuto_zecter] run advancement grant @s only krc_snd:henshin/kabuto/kabuto_standby 1
+execute if entity @s[scores={krc.henshin-stage=1},predicate=!tokudata:rider/heisei/kabuto_armor] if entity @n[type=item,distance=..5,tag=kabuto_zecter] run function krc_snd:play_global {name:"kamenridercraft:kabuto_zecter_appear",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=1},predicate=tokudata:rider/heisei/kabuto_armor] if entity @n[type=item,distance=..5,tag=kabuto_zecter] run function krc_snd:play_global {name:"kamenridercraft:cast_off_start",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=1},predicate=tokudata:rider/heisei/kabuto_armor] if entity @n[type=item,distance=..5,tag=kabuto_zecter] run advancement grant @s only krc_snd:henshin/kabuto/kabuto_standby 1
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=hyper_zecter] run function krc_snd:play_global {name:"kamenridercraft:hyper_zecter_appear",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=kabuto_zecter] run scoreboard players add @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=hyper_zecter] run function krc_snd:play_global {name:"kamenridercraft:hyper_cast_off_start",scope:"henshin_snd"}
@@ -19,9 +19,9 @@ execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.con
 execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:hyper_cast_off_start
 execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:hyper_cast_off_standby
 execute if score @s krc.henshin-stage matches 3 run advancement revoke @s from krc_snd:henshin/kabuto/root
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/kabuto_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:kabutohead"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/kabuto_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:kabutotroso"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/kabuto_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:kabutolegs"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/kabuto_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:kabutohead"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/kabuto_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:kabutotroso"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/kabuto_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:kabutolegs"}
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 3 run tag @s remove hyper_zecter_active
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage

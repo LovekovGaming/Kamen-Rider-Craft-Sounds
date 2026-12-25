@@ -1,12 +1,12 @@
 advancement revoke @s only krc_snd:henshin/zero-one/ark-zero_seq 2
 scoreboard players add @s krc.seq1 1
 
-execute if score @s toku.form1 matches 2..3 if score @s krc.seq1 matches 62 run function krc_snd:play_global {name:"kamenridercraft:ark-one_henshin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 2..3 if score @s krc.seq1 matches 62 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_1","color":"red"}
-execute if score @s toku.form1 matches 2..3 if score @s krc.seq1 matches 97 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_2"}
-execute if score @s toku.form1 matches 2..3 if score @s krc.seq1 matches 123 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_3","color":"red"}
-execute if score @s toku.form1 matches 2..3 if score @s krc.seq1 matches 154 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_4"}
-execute if score @s toku.form1 matches 2..3 if score @s krc.seq1 matches 154 run scoreboard players add @s krc.seq1 39
+execute if entity @s[scores={toku.form1=2..3,krc.seq1=62}] run function krc_snd:play_global {name:"kamenridercraft:ark-one_henshin",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=2..3,krc.seq1=62}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_1","color":"red"}
+execute if entity @s[scores={toku.form1=2..3,krc.seq1=97}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_2"}
+execute if entity @s[scores={toku.form1=2..3,krc.seq1=123}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_3","color":"red"}
+execute if entity @s[scores={toku.form1=2..3,krc.seq1=154}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.ark-one_4"}
+execute if entity @s[scores={toku.form1=2..3,krc.seq1=154}] run scoreboard players add @s krc.seq1 39
 
 execute if score @s krc.seq1 matches ..262 run return 0
 execute if score @s toku.form1 matches 0..1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.all_zero","color":"dark_red"}

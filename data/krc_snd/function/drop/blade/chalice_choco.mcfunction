@@ -4,8 +4,8 @@ execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players ad
 
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run playsound kamenridercraft:decadriver player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run playsound kamenridercraft:decade_card_reveal player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run playsound kamenridercraft:decade_card_flip player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
-execute if score @s krc.henshin-stage matches 3 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run playsound kamenridercraft:decade_card_flip player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
+execute if entity @s[scores={krc.henshin-stage=3},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run playsound kamenridercraft:decade_card_loaded player @a[scores={krc.configs.henshin_snd=1}] ~2 ~1 ~
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/decade/decadriver_standby 1
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run tag @s add final_form_ride_chalice

@@ -19,9 +19,9 @@ execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ghost/ghost_grateful_standby 1
 
 execute if score @s krc.henshin-stage matches 2 run advancement revoke @s from krc_snd:henshin/ghost/root
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:ghost_head"}
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:ghost_troso"}
-execute if score @s krc.henshin-stage matches 2 unless predicate tokudata:rider/heisei/ghost_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:ghost_legs"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:ghost_head"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:ghost_troso"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=!tokudata:rider/heisei/ghost_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:ghost_legs"}
 execute if score @s krc.henshin-stage matches 2.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/ghost/root

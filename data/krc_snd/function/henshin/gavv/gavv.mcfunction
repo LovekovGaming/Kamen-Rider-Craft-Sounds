@@ -28,11 +28,11 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 execute unless score @s toku.form1 matches 14..16 unless score @s toku.form1 matches 18 run function krc_snd:play_global {name:"kamenridercraft:gochizo_pop_out",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 14 run function krc_snd:play_global {name:"kamenridercraft:blizzardsorbet_pop_out",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 15..16 run function krc_snd:play_global {name:"kamenridercraft:gochipod_pop_out",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 15 if score Form_Difference toku.form1 matches 1 unless predicate tokudata:sneaking run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_short
-execute if score @s toku.form1 matches 16 if score Form_Difference toku.form1 matches -1 unless predicate tokudata:sneaking run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_short
-execute if score @s[tag=!punchingummy,tag=!kickingummy] toku.form1 matches 3 unless entity @s[advancements={tokudata:hooks/transform=false}] if items entity @s weapon.mainhand kamenridercraft:punchingummy_gochizo run tag @s add punchingummy
-execute if score @s[tag=!punchingummy,tag=!kickingummy] toku.form1 matches 3 unless entity @s[advancements={tokudata:hooks/transform=false}] unless items entity @s weapon.offhand kamenridercraft:punchingummy_gochizo unless items entity @s weapon.mainhand #kamenridercraft:gear/form_items/gavv run tag @s add punchingummy
-execute if score @s toku.form1 matches 13 if predicate tokudata:sneaking run tag @s add caking_alt
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=15}] if score Form_Difference toku.form1 matches 1 run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_short
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=16}] if score Form_Difference toku.form1 matches -1 run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_short
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=3},tag=!punchingummy,tag=!kickingummy] if items entity @s weapon.mainhand kamenridercraft:punchingummy_gochizo run tag @s add punchingummy
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=3},tag=!punchingummy,tag=!kickingummy] unless items entity @s weapon.offhand kamenridercraft:punchingummy_gochizo unless items entity @s weapon.mainhand #kamenridercraft:gear/form_items/gavv run tag @s add punchingummy
+execute if entity @s[predicate=tokudata:sneaking,scores={toku.form1=13}] run tag @s add caking_alt
 execute if score @s toku.form1 matches 18 run function krc_snd:play_global {name:"kamenridercraft:hexenheim_pop_out",scope:"henshin_snd"}
 
 advancement grant @s only krc_snd:henshin/gavv/gavv_off 1

@@ -21,7 +21,7 @@ execute if entity @s[scores={toku.form1=0,krc.seq1=100}] run scoreboard players 
 execute if entity @s[scores={toku.form5=1..,krc.seq1=100}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form1=1,krc.seq1=100}] unless score @s toku.form5 matches 7 run function krc_snd:play_global {name:"kamenridercraft:rocket_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=1,krc.seq1=100}] unless score @s toku.form5 matches 7 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.rocket_on","color":"gold"}
-execute if entity @s[scores={toku.form1=1,krc.seq1=100}] if score @s toku.form5 matches 7 run scoreboard players add @s krc.seq1 60
+execute if entity @s[scores={toku.form1=1,toku.form5=7,krc.seq1=100}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form1=2,krc.seq1=100}] run function krc_snd:play_global {name:"kamenridercraft:magic_hand_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=2,krc.seq1=100}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.magic_hand_on","color":"red"}
 execute if entity @s[scores={toku.form1=4,krc.seq1=100}] run function krc_snd:play_global {name:"kamenridercraft:chain_array_switch_on",scope:"henshin_snd"}
@@ -33,7 +33,7 @@ execute if entity @s[scores={toku.form1=7,krc.seq1=100}] run title @a[scores={kr
 execute if entity @s[scores={toku.form1=8,krc.seq1=100}] unless score @s toku.form5 matches 3 run function krc_snd:play_global {name:"kamenridercraft:n_magnet_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=8,krc.seq1=100}] unless score @s toku.form5 matches 3 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.n_magnet_on","color":"red"}
 execute if entity @s[scores={toku.form1=8,krc.seq1=160}] unless score @s toku.form5 matches 3 run function krc_snd:play_global {name:"kamenridercraft:magnet_module",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=8,krc.seq1=100}] if score @s toku.form5 matches 3 run scoreboard players add @s krc.seq1 60
+execute if entity @s[scores={toku.form1=8,toku.form5=3,krc.seq1=100}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form1=9,krc.seq1=100}] run function krc_snd:play_global {name:"kamenridercraft:claw_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=9,krc.seq1=100}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.claw_on","color":"light_purple"}
 execute if entity @s[scores={toku.form1=12,krc.seq1=100}] run function krc_snd:play_global {name:"kamenridercraft:riderman_switch_on",scope:"henshin_snd"}
@@ -52,7 +52,7 @@ execute if entity @s[scores={toku.form1=17,krc.seq1=100}] run title @a[scores={k
 execute if entity @s[scores={toku.form2=0,krc.seq1=160}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form2=1,krc.seq1=160}] unless score @s toku.form5 matches 9 run function krc_snd:play_global {name:"kamenridercraft:launcher_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form2=1,krc.seq1=160}] unless score @s toku.form5 matches 9 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.launcher_on","color":"blue"}
-execute if entity @s[scores={toku.form2=1,krc.seq1=160}] if score @s toku.form5 matches 9 run scoreboard players add @s krc.seq1 60
+execute if entity @s[scores={toku.form2=1,toku.form5=9,krc.seq1=160}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form2=2,krc.seq1=160}] run function krc_snd:play_global {name:"kamenridercraft:chainsaw_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form2=2,krc.seq1=160}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.chainsaw_on","color":"aqua"}
 execute if entity @s[scores={toku.form2=3,krc.seq1=160}] run function krc_snd:play_global {name:"kamenridercraft:beat_switch_on",scope:"henshin_snd"}
@@ -154,7 +154,7 @@ execute if entity @s[scores={toku.form4=18,krc.seq1=280}] run title @a[scores={k
 execute if entity @s[scores={toku.form4=19,krc.seq1=280}] run function krc_snd:play_global {name:"kamenridercraft:ooo_switch_on",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form4=19,krc.seq1=280}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}," ",{"translate":"sound.kamenridercraft.fourze.on"}]
 execute if entity @s[scores={toku.form4=0..8,krc.seq1=280}] run scoreboard players add @s krc.seq1 60
-execute if entity @s[scores={toku.form4=9,krc.seq1=280}] if score @s toku.form5 matches 3 run scoreboard players add @s krc.seq1 60
+execute if entity @s[scores={toku.form4=9,toku.form5=3,krc.seq1=280}] run scoreboard players add @s krc.seq1 60
 execute if entity @s[scores={toku.form4=10..,krc.seq1=280}] run scoreboard players add @s krc.seq1 60
 
 execute if score @s krc.seq1 matches ..339 run return 0

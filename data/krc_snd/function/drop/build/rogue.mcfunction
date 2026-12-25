@@ -13,9 +13,9 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 
 execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:rogue_standby
 execute if score @s krc.henshin-stage matches 3 run advancement revoke @s from krc_snd:henshin/build/root
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/build_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:buildhead"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/build_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:buildtroso"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/heisei/build_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:buildlegs"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/build_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:buildhead"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/build_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:buildtroso"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/heisei/build_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:buildlegs"}
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage

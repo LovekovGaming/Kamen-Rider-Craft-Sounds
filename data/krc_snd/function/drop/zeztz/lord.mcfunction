@@ -13,9 +13,9 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/zeztz/capsems break
 
 execute if score @s krc.henshin-stage matches 3 run advancement revoke @s from krc_snd:henshin/zeztz/root
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zeztz_armor run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zeztz_head"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zeztz_armor run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zeztz_troso"}
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:rider/reiwa/zeztz_armor run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zeztz_legs"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/reiwa/zeztz_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:zeztz_head"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/reiwa/zeztz_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:zeztz_troso"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:rider/reiwa/zeztz_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:zeztz_legs"}
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq2 0
 execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:lord_standby

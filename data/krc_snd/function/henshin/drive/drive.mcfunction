@@ -19,8 +19,8 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 
 execute if score @s toku.form2 matches 0 run function krc_snd:play_global {name:"kamenridercraft:shift_brace",scope:"henshin_snd"}
 execute unless score @s toku.form2 matches 0 unless score @s toku.form1 matches 5 run function krc_snd:play_global {name:"kamenridercraft:tire_koukan",scope:"henshin_snd"}
-execute if score @s toku.form2 matches 19..21 if score @s toku.form1 matches 5 run function krc_snd:play_global {name:"kamenridercraft:tire_kakimazerl",scope:"henshin_snd"}
-execute if score @s toku.form2 matches 22 if score @s toku.form1 matches 5 run function krc_snd:play_global {name:"kamenridercraft:tire_all_kakimazerl",scope:"henshin_snd"}
-execute if score @s toku.form2 matches 22 if score @s toku.form1 matches 5 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_all_kakimazerl","color":"red"}
+execute if entity @s[scores={toku.form1=5,toku.form2=19..21}] run function krc_snd:play_global {name:"kamenridercraft:tire_kakimazerl",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=5,toku.form2=22}] run function krc_snd:play_global {name:"kamenridercraft:tire_all_kakimazerl",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=5,toku.form2=22}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_all_kakimazerl","color":"red"}
 
 advancement grant @s only krc_snd:henshin/drive/drive_driver_off 1

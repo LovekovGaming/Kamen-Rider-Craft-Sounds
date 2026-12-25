@@ -8,8 +8,8 @@ advancement revoke @s from krc_snd:henshin/common/detransform_root
 advancement revoke @s from krc_snd:henshin/zi-o/standby_root
 execute unless score @s toku.form1 matches 27 run tag @s remove solo_time
 execute unless score @s toku.form1 matches 27 run tag @s remove duo_time
-execute if score @s toku.form1 matches 27 if score @s krc.henshin-stage matches 7 run tag @s add solo_time
-execute if score @s toku.form1 matches 27 if score @s krc.henshin-stage matches 8 run tag @s add duo_time
+execute if entity @s[scores={toku.form1=27,krc.henshin-stage=7}] run tag @s add solo_time
+execute if entity @s[scores={toku.form1=27,krc.henshin-stage=8}] run tag @s add duo_time
 scoreboard players reset @s krc.henshin-stage
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:zi-o_standby
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:future_standby
@@ -21,9 +21,9 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:ridewatch_insert
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:final_form_time
 
-execute if score @s toku.form1 matches 0 if entity @s[advancements={tokudata:hooks/transform=false}] run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 0 unless entity @s[advancements={tokudata:hooks/transform=false}] run function krc_snd:play_global {name:"kamenridercraft:ridewatch_out",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 0 unless entity @s[advancements={tokudata:hooks/transform=false}] run advancement revoke @s only krc_snd:henshin/zi-o/zi-o_seq
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=0}] run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] run function krc_snd:play_global {name:"kamenridercraft:ridewatch_out",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] run advancement revoke @s only krc_snd:henshin/zi-o/zi-o_seq
 execute if score @s toku.form1 matches 1.. unless score @s toku.form1 matches 18..25 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 18..25 unless score @s toku.form1 matches 20..21 run function krc_snd:play_global {name:"kamenridercraft:ridewatch_insert",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 18..25 unless score @s toku.form1 matches 20..21 run function krc_snd:play_global {name:"kamenridercraft:final_form_time",scope:"henshin_snd"}
@@ -43,6 +43,6 @@ execute if score @s toku.form1 matches 22 run title @a[scores={krc.configs.sound
 execute if score @s toku.form1 matches 23 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zi-o.final_form_time","color":"#ec008c"}," ",{"translate":"sound.kamenridercraft.zi-o.decade_ooo","color":"red"}]
 execute if score @s toku.form1 matches 24 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zi-o.final_form_time","color":"#ec008c"}," ",{"translate":"sound.kamenridercraft.zi-o.decade_faiz","color":"white"}]
 execute if score @s toku.form1 matches 25 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zi-o.final_form_time","color":"#ec008c"}," ",{"translate":"sound.kamenridercraft.zi-o.decade_ryuki","color":"red"}]
-execute if score @s toku.form1 matches 0..17 if entity @s[advancements={tokudata:hooks/transform=false}] run scoreboard players set @s krc.seq1 15
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=0..17}] run scoreboard players set @s krc.seq1 15
 
 advancement grant @s only krc_snd:henshin/zi-o/ziku-driver_off 1
