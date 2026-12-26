@@ -1,52 +1,52 @@
 advancement revoke @s only krc_snd:henshin/drive/drive_seq 2
 scoreboard players add @s krc.seq1 1
 
-execute unless score @s toku.form1 matches 7 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run function krc_snd:play_global {name:"kamenridercraft:drive_type_change",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 7 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run function krc_snd:play_global {name:"kamenridercraft:type_high_speed",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 0 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_speed","color":"red"}
-execute if score @s toku.form1 matches 1 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_wild","color":"dark_gray"}
-execute if score @s toku.form1 matches 2 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_technic","color":"green"}
-execute if score @s toku.form1 matches 3 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_dead_heat","color":"red"}
-execute if score @s toku.form1 matches 4 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_formula","color":"blue"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_tridoron","color":"red"}
-execute if score @s toku.form1 matches 6 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_speed","color":"dark_gray"}
-execute if score @s toku.form1 matches 7 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_high_speed","color":"gray"}
-execute if score @s toku.form1 matches 8 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_special","color":"yellow"}
-execute if score @s toku.form1 matches 9 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_fruits","color":"gold"}
-execute if score @s toku.form1 matches 10 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_speed_wild_technic","color":"red"}
-execute if score @s toku.form1 matches 7 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run scoreboard players set @s krc.seq1 151
-execute if score @s toku.form1 matches 0 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_speed",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 1 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_wild",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 2 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_technic",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 3 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_dead_heat",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 4 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_formula",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_tridoron",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 6 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_speed",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 8 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_special",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 9 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_fruits",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 10 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run function krc_snd:play_global {name:"kamenridercraft:type_speed_wild_technic",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 0..10 unless score @s toku.form1 matches 9 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 41 run scoreboard players set @s krc.seq1 151
-execute if score @s toku.form1 matches 9 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 86 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.on_stage","color":"gold"}
-execute if score @s toku.form1 matches 9 if score @s toku.form2 matches 0 if score @s krc.seq1 matches 86 run scoreboard players set @s krc.seq1 151
+execute if entity @s[scores={toku.form2=0,krc.seq1=20}] unless score @s toku.form1 matches 7 run function krc_snd:play_global {name:"kamenridercraft:drive_type_change",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=7,toku.form2=0,krc.seq1=20}] run function krc_snd:play_global {name:"kamenridercraft:type_high_speed",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_speed","color":"red"}
+execute if entity @s[scores={toku.form1=1,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_wild","color":"dark_gray"}
+execute if entity @s[scores={toku.form1=2,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_technic","color":"green"}
+execute if entity @s[scores={toku.form1=3,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_dead_heat","color":"red"}
+execute if entity @s[scores={toku.form1=4,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_formula","color":"blue"}
+execute if entity @s[scores={toku.form1=5,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_tridoron","color":"red"}
+execute if entity @s[scores={toku.form1=6,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_speed","color":"dark_gray"}
+execute if entity @s[scores={toku.form1=7,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_high_speed","color":"gray"}
+execute if entity @s[scores={toku.form1=8,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_special","color":"yellow"}
+execute if entity @s[scores={toku.form1=9,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_fruits","color":"gold"}
+execute if entity @s[scores={toku.form1=10,toku.form2=0,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.type_speed_wild_technic","color":"red"}
+execute if entity @s[scores={toku.form1=7,toku.form2=0,krc.seq1=20}] run scoreboard players set @s krc.seq1 151
+execute if entity @s[scores={toku.form1=0,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_speed",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_wild",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=2,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_technic",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=3,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_dead_heat",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=4,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_formula",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=5,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_tridoron",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=6,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_speed",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=8,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_special",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=9,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_fruits",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=10,toku.form2=0,krc.seq1=41}] run function krc_snd:play_global {name:"kamenridercraft:type_speed_wild_technic",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0..10,toku.form2=0,krc.seq1=41}] unless score @s toku.form1 matches 9 run scoreboard players set @s krc.seq1 151
+execute if entity @s[scores={toku.form1=9,toku.form2=0,krc.seq1=86}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.on_stage","color":"gold"}
+execute if entity @s[scores={toku.form1=9,toku.form2=0,krc.seq1=86}] run scoreboard players set @s krc.seq1 151
 
-execute if score @s toku.form1 matches 0 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"red"}
-execute if score @s toku.form1 matches 1 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"dark_gray"}
-execute if score @s toku.form1 matches 2 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"green"}
-execute if score @s toku.form1 matches 3 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"red"}
-execute if score @s toku.form1 matches 4 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"blue"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 19..21 if score @s krc.seq1 matches 15 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"red"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 19..21 if score @s krc.seq1 matches 15 run scoreboard players add @s krc.seq1 53
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 22 if score @s krc.seq1 matches 73 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"red"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 22 if score @s krc.seq1 matches 108 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"yellow"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 22 if score @s krc.seq1 matches 122 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"green"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 22 if score @s krc.seq1 matches 136 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"aqua"}
-execute if score @s toku.form1 matches 5 if score @s toku.form2 matches 22 if score @s krc.seq1 matches 151 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.fire_all_engine","color":"white"}
-execute if score @s toku.form1 matches 6 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"dark_gray"}
-execute if score @s toku.form1 matches 7 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"gray"}
-execute if score @s toku.form1 matches 8 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"yellow"}
-execute if score @s toku.form1 matches 9 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"gold"}
-execute if score @s toku.form1 matches 10 unless score @s toku.form2 matches 0 if score @s krc.seq1 matches 20 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"red"}
-execute unless score @s toku.form1 matches 5 unless score @s toku.form2 matches 0 unless score @s toku.form2 matches 22 if score @s krc.seq1 matches 20 run scoreboard players add @s krc.seq1 41
+execute if entity @s[scores={toku.form1=0,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"red"}
+execute if entity @s[scores={toku.form1=1,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"dark_gray"}
+execute if entity @s[scores={toku.form1=2,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"green"}
+execute if entity @s[scores={toku.form1=3,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"red"}
+execute if entity @s[scores={toku.form1=4,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"blue"}
+execute if entity @s[scores={toku.form1=5,toku.form2=19..21,krc.seq1=15}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"red"}
+execute if entity @s[scores={toku.form1=5,toku.form2=19..21,krc.seq1=15}] run scoreboard players add @s krc.seq1 53
+execute if entity @s[scores={toku.form1=5,toku.form2=22,krc.seq1=73}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"red"}
+execute if entity @s[scores={toku.form1=5,toku.form2=22,krc.seq1=108}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"yellow"}
+execute if entity @s[scores={toku.form1=5,toku.form2=22,krc.seq1=122}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"green"}
+execute if entity @s[scores={toku.form1=5,toku.form2=22,krc.seq1=136}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_kakimazerl","color":"aqua"}
+execute if entity @s[scores={toku.form1=5,toku.form2=22,krc.seq1=151}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.fire_all_engine","color":"white"}
+execute if entity @s[scores={toku.form1=6,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"dark_gray"}
+execute if entity @s[scores={toku.form1=7,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"gray"}
+execute if entity @s[scores={toku.form1=8,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"yellow"}
+execute if entity @s[scores={toku.form1=9,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"gold"}
+execute if entity @s[scores={toku.form1=10,toku.form2=1..,krc.seq1=20}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.drive.tire_koukan","color":"red"}
+execute if entity @s[scores={toku.form2=1..,krc.seq1=20}] unless score @s toku.form1 matches 5 unless score @s toku.form2 matches 22 run scoreboard players add @s krc.seq1 41
 
 execute if score @s krc.seq1 matches ..150 run return 0
 execute if score @s toku.form2 matches 1 run function krc_snd:play_global {name:"kamenridercraft:max_flare",scope:"henshin_snd"}

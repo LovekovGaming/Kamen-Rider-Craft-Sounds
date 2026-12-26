@@ -1,7 +1,7 @@
 advancement revoke @s only krc_snd:henshin/ex-aid/kof2_standby 2
 scoreboard players add @s krc.seq1 1
 execute if score @s krc.seq1 matches 40 run function krc_snd:play_global {name:"kamenridercraft:knock_out_fighter_2_standby",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 40 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_1","color":"red"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_standby"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_3","color":"red"}]
-execute if score @s krc.seq1 matches 80 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_1","color":"red"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_standby"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_3","color":"red"}]
+execute if score @s krc.seq1 matches 40 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_1","color":"red"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_standby"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_3","color":"red"}]
+execute if score @s krc.seq1 matches 80 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_1","color":"red"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_2_standby"}," ",{"translate":"sound.kamenridercraft.ex-aid.knock_out_fighter_standby_3","color":"red"}]
 
 execute if score @s krc.seq1 matches 126.. run scoreboard players set @s krc.seq1 39

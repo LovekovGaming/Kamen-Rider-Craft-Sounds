@@ -10,6 +10,6 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 
 function krc_snd:play_global {name:"kamenridercraft:nagare_battou",scope:"henshin_snd"}
 execute unless score @s toku.form1 matches 8 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.saber.nagare_battou","color":"blue"}
-execute if score @s toku.form1 matches 8 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.saber.nagare_battou","color":"blue"}," ",{"translate":"sound.kamenridercraft.saber.tategami_tenkai","color":"aqua"}]
+execute if score @s toku.form1 matches 8 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.saber.nagare_battou","color":"blue"}," ",{"translate":"sound.kamenridercraft.saber.tategami_tenkai","color":"aqua"}]
 
 advancement grant @s only krc_snd:henshin/saber/seiken_swordriver_off 1

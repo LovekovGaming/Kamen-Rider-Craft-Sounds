@@ -37,15 +37,6 @@
 			"entity": "this",
 			"predicate": {
 			  "equipment": {
-				"head": {
-				  "items": "minecraft:air"
-				},
-				"chest": {
-				  "items": "minecraft:air"
-				},
-				"legs": {
-				  "items": "minecraft:air"
-				},
 				"feet": {
 				  "items": "kamenridercraft:neo_amazons_driver_neo"
 				}

@@ -3,7 +3,7 @@ scoreboard players add @s krc.seq1 1
 
 execute if score @s krc.seq1 matches 19 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.dessert_on","color":"gold"}
 execute if score @s krc.seq1 matches 52 run function krc_snd:play_global {name:"kamenridercraft:drop_me",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 52 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [""," ",{"translate":"sound.kamenridercraft.gavv.drop_me","color":"gray"}]
-execute if score @s krc.seq1 matches 80 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.gavv.drop_me","color":"gray"}," "]
+execute if score @s krc.seq1 matches 52 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [" ",{"translate":"sound.kamenridercraft.gavv.drop_me","color":"gray"}]
+execute if score @s krc.seq1 matches 80 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.gavv.drop_me","color":"gray"}," "]
 
 execute if score @s krc.seq1 matches 105.. run scoreboard players set @s krc.seq1 51

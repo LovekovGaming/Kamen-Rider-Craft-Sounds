@@ -1,9 +1,9 @@
 advancement revoke @s only krc_snd:henshin/ex-aid/another_para-dx_seq 2
 scoreboard players add @s krc.seq1 1
-execute if score @s krc.seq1 matches 48 if score @s krc.configs.gd_voice matches 0 run function krc_snd:play_global {name:"kamenridercraft:gachan",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 48 if score @s krc.configs.gd_voice matches 1 run function krc_snd:play_global {name:"kamenridercraft:gachan_poppy",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 48 if score @s krc.configs.gd_voice matches 2 run function krc_snd:play_global {name:"kamenridercraft:gachan_vrx",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 48 if score @s krc.configs.gd_voice matches 3 run function krc_snd:play_global {name:"kamenridercraft:gachan_build",scope:"henshin_snd"}
+execute if entity @s[scores={krc.seq1=48,krc.configs.gd_voice=0}] run function krc_snd:play_global {name:"kamenridercraft:gachan",scope:"henshin_snd"}
+execute if entity @s[scores={krc.seq1=48,krc.configs.gd_voice=1}] run function krc_snd:play_global {name:"kamenridercraft:gachan_poppy",scope:"henshin_snd"}
+execute if entity @s[scores={krc.seq1=48,krc.configs.gd_voice=2}] run function krc_snd:play_global {name:"kamenridercraft:gachan_vrx",scope:"henshin_snd"}
+execute if entity @s[scores={krc.seq1=48,krc.configs.gd_voice=3}] run function krc_snd:play_global {name:"kamenridercraft:gachan_build",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 77 run function krc_snd:play_global {name:"kamenridercraft:mazaru_up",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 77 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.mazaru_up"}
 

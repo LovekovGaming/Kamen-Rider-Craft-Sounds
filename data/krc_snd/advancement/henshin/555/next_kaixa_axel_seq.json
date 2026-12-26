@@ -15,7 +15,7 @@
               "type_specific": {
 			"type": "minecraft:player",
 			"advancements": {
-			  "krc_snd:henshin/555/next_kaixa_seq": {
+			  "krc_snd:henshin/555/next_kaixa_axel_seq": {
 				"1": true
                   }
                 }
@@ -44,6 +44,6 @@
     }
   },
   "rewards": {
-	"function": "krc_snd:henshin/555/sounds/next_kaixa"
+	"function": "krc_snd:henshin/555/sounds/next_kaixa_axel"
   }
 }

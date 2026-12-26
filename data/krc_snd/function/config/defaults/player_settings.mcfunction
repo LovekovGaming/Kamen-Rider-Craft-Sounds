@@ -30,6 +30,6 @@ scoreboard players set @s krc.configs.ouja_gm 0
 scoreboard players set @s krc.configs.majade_link 0
 scoreboard players set @s krc.configs.dread_standby 0
 scoreboard players set @s krc.configs.legend_type 0
-tellraw @s ["",{"text":"Player settings reset to default!","color":"green"}]
+tellraw @s [{"text":"Player settings reset to default!","color":"green"}]
 scoreboard players reset @s krc.configs.sounds
 scoreboard players enable @s krc.configs.sounds

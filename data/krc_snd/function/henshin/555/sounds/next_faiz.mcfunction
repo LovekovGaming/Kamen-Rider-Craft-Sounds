@@ -1,35 +1,35 @@
 advancement revoke @s only krc_snd:henshin/555/next_faiz_seq 2
 scoreboard players add @s krc.seq1 1
 
-execute if score @s krc.seq1 matches 14 if score @s toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:next_faiz_henshin",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 14 if score @s toku.form1 matches 0 run scoreboard players set @s krc.seq1 183
-execute if score @s krc.seq1 matches 4 if score @s toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:next_faiz_axel_start_up",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 23 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
-execute if score @s krc.seq1 matches 28 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"red"}
-execute if score @s krc.seq1 matches 30 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
-execute if score @s krc.seq1 matches 34 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"red"}
-execute if score @s krc.seq1 matches 36 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
-execute if score @s krc.seq1 matches 40 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"red"}
-execute if score @s krc.seq1 matches 42 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
-execute if score @s krc.seq1 matches 121 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"red"}
-execute if score @s krc.seq1 matches 123 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ff7b74"}
-execute if score @s krc.seq1 matches 125 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ff9e95"}
-execute if score @s krc.seq1 matches 127 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ffbfb7"}
-execute if score @s krc.seq1 matches 129 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ffdfdb"}
-execute if score @s krc.seq1 matches 131 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"white"}
-execute if score @s krc.seq1 matches 141 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"red"}
-execute if score @s krc.seq1 matches 143 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ff7b74"}
-execute if score @s krc.seq1 matches 145 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ff9e95"}
-execute if score @s krc.seq1 matches 147 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ffbfb7"}
-execute if score @s krc.seq1 matches 149 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ffdfdb"}
-execute if score @s krc.seq1 matches 151 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"white"}
-execute if score @s krc.seq1 matches 161 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"red"}
-execute if score @s krc.seq1 matches 163 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ff7b74"}
-execute if score @s krc.seq1 matches 165 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ff9e95"}
-execute if score @s krc.seq1 matches 167 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ffbfb7"}
-execute if score @s krc.seq1 matches 169 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ffdfdb"}
-execute if score @s krc.seq1 matches 171 if score @s toku.form1 matches 1 run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"white"}
-execute if score @s krc.seq1 matches 183 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.time_out","color":"white"}
+execute if entity @s[scores={toku.form1=0,krc.seq1=14}] run function krc_snd:play_global {name:"kamenridercraft:next_faiz_henshin",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0,krc.seq1=14}] run scoreboard players set @s krc.seq1 183
+execute if entity @s[scores={toku.form1=1,krc.seq1=4}] run function krc_snd:play_global {name:"kamenridercraft:next_faiz_axel_start_up",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=23}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=28}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"red"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=30}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=34}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"red"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=36}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=40}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"red"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=42}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.start_up","color":"white"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=121}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"red"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=123}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ff7b74"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=125}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ff9e95"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=127}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ffbfb7"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=129}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"#ffdfdb"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=131}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_3","color":"white"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=141}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"red"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=143}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ff7b74"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=145}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ff9e95"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=147}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ffbfb7"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=149}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"#ffdfdb"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=151}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one_2","color":"white"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=161}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"red"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=163}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ff7b74"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=165}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ff9e95"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=167}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ffbfb7"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=169}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"#ffdfdb"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=171}] run title @s[scores={krc.configs.sound_subs=1}] actionbar {"translate":"sound.kamenridercraft.faiz.three_two_one","color":"white"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=183}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.time_out","color":"white"}
 
 execute if score @s krc.seq1 matches ..182 run return 0
 advancement revoke @s only krc_snd:henshin/555/next_faiz_seq

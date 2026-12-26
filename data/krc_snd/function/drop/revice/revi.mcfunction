@@ -1,17 +1,17 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/revi run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:giffard_rex_vistamp run tag @s add special_stamp
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:barid_rex_vistamp run tag @s add barivol
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:volcano_vistamp run tag @s add barivol
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:rolling_vistamp run tag @s add special_stamp
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:thunder_gale_vistamp run tag @s add gale_vistamp
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:fifty_gale_vistamp run tag @s add gale_vistamp
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:gold_spino_vistamp run tag @s add barivol
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/revi run tag @s add valid
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:giffard_rex_vistamp run tag @s add special_stamp
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:barid_rex_vistamp run tag @s add barivol
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:volcano_vistamp run tag @s add barivol
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:rolling_vistamp run tag @s add special_stamp
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:thunder_gale_vistamp run tag @s add gale_vistamp
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:fifty_gale_vistamp run tag @s add gale_vistamp
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:gold_spino_vistamp run tag @s add barivol
 execute as @n[type=item,distance=..5,tag=barivol] run tag @s add special_stamp
 execute as @n[type=item,distance=..5,tag=gale_vistamp] run tag @s add special_stamp
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:giffard_rex_vistamp run function krc_snd:play_global {name:"kamenridercraft:giffard_rex_separate",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:giffard_rex_vistamp run scoreboard players remove @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=1},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:giffard_rex_vistamp run function krc_snd:play_global {name:"kamenridercraft:giffard_rex_separate",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=1},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:giffard_rex_vistamp run scoreboard players remove @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rex_vistamp run function krc_snd:play_global {name:"kamenridercraft:rex_vistamp",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rex_vistamp run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.rex","color":"light_purple"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:eagle_vistamp run function krc_snd:play_global {name:"kamenridercraft:eagle_vistamp",scope:"henshin_snd"}
@@ -66,10 +66,10 @@ execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:gold_spino_vistamp run scoreboard players add @s krc.henshin-stage 2
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:true_rex_vistamp run function krc_snd:play_global {name:"kamenridercraft:true_rex_vistamp",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:true_rex_vistamp run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.true_rex","color":"aqua"}
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rolling_vistamp run function krc_snd:play_global {name:"kamenridercraft:rolling_vistamp_roller",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rolling_vistamp run scoreboard players remove @s krc.henshin-stage 1
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:vistamp_breathe",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players remove @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rolling_vistamp run function krc_snd:play_global {name:"kamenridercraft:rolling_vistamp_roller",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:rolling_vistamp run scoreboard players remove @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:vistamp_breathe",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=2},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run scoreboard players remove @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=!barivol] run scoreboard players set @s krc.henshin-stage 5
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:volcano_vistamp run function krc_snd:play_global {name:"kamenridercraft:vistamp_down_volcano",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:barid_rex_vistamp run scoreboard players remove @s krc.henshin-stage 1
@@ -124,35 +124,35 @@ execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 7 if items entity @n[type=item,distance=..5,tag=valid,tag=gale_vistamp] contents kamenridercraft:thunder_gale_vistamp run function krc_snd:play_global {name:"kamenridercraft:thunder_gale_press",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 7 if items entity @n[type=item,distance=..5,tag=valid,tag=gale_vistamp] contents kamenridercraft:fifty_gale_vistamp run function krc_snd:play_global {name:"kamenridercraft:fifty_gale_press",scope:"henshin_snd"}
 
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/revice/root
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/revice_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:revice_head"}
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/revice_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:revice_troso"}
-execute if score @s krc.henshin-stage matches 8 unless predicate tokudata:rider/reiwa/revice_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:revice_legs"}
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_rex
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_barid_rex
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_volcano
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_rolling
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_thunder_gale
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_giffard_rex
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_fifty_gale
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_true_rex
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_gold_spino
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_megalodon
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_eagle
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_mammoth
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_ptera
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_lion
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_jackal
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kong
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kamakiri
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_brachio
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_neo_batta
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kangaroo
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_condor
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_white_leo
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_quetzalcoatlus
-execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kirin_niwatori_funkorogashi
+execute if score @s krc.henshin-stage matches 8 run advancement revoke @s from krc_snd:henshin/revice/root
+execute if entity @s[scores={krc.henshin-stage=8},predicate=!tokudata:rider/reiwa/revice_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:revice_head"}
+execute if entity @s[scores={krc.henshin-stage=8},predicate=!tokudata:rider/reiwa/revice_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:revice_troso"}
+execute if entity @s[scores={krc.henshin-stage=8},predicate=!tokudata:rider/reiwa/revice_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:revice_legs"}
+execute if score @s krc.henshin-stage matches 8 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_rex
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_barid_rex
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_volcano
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_rolling
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_thunder_gale
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_giffard_rex
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_fifty_gale
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_true_rex
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_gold_spino
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_megalodon
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_eagle
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_mammoth
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_ptera
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_lion
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_jackal
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kong
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kamakiri
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_brachio
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_neo_batta
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kangaroo
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_condor
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_white_leo
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_quetzalcoatlus
+execute if score @s krc.henshin-stage matches 8 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:revice_standby_kirin_niwatori_funkorogashi
 execute if score @s krc.henshin-stage matches 8.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/revice/root

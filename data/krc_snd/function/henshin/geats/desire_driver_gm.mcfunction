@@ -5,8 +5,8 @@ tag @s remove prioritize_r_buckle
 advancement grant @s only krc_snd:henshin/geats/desire_driver_gm_seq 1
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:hacking_on
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:remote_control
-execute unless entity @s[advancements={tokudata:hooks/transform=false}] if score @s toku.form2 matches 0 if score Form_Difference toku.form2 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:buckle_out",scope:"henshin_snd"}
-execute if score Form_Difference toku.form2 matches ..0 unless entity @s[advancements={tokudata:hooks/transform=false}] if score @s toku.form3 matches 0 if score Form_Difference toku.form3 matches 1.. unless score Form_Difference toku.form2 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:buckle_out",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form2=0}] if score Form_Difference toku.form2 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:buckle_out",scope:"henshin_snd"}
+execute if score Form_Difference toku.form2 matches ..0 if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form3=0}] if score Form_Difference toku.form3 matches 1.. unless score Form_Difference toku.form2 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:buckle_out",scope:"henshin_snd"}
 execute if score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:hacking_on",scope:"henshin_snd"}
 execute if score Form_Difference toku.form1 matches -1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.geats.hacking_on","color":"light_purple"}
 execute if score Form_Difference toku.form1 matches -1 run tag @s add hacking_on

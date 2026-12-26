@@ -1,4 +1,4 @@
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/kiva run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/kiva run tag @s add valid
 
 execute unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:tatsulot run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:fuestle_set
 execute unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:tatsulot run function krc_snd:play_global {name:"kamenridercraft:fuestle_set",scope:"henshin_snd"}

@@ -3,7 +3,7 @@ stopsound @a[scores={krc.configs.weapon_snd=1},distance=..50] player kamenriderc
 function krc_snd:henshin/reset_henshin {series:build}
 execute if items entity @s armor.feet kamenridercraft:nebula_steam_gun_hell_bros run advancement grant @s only krc_snd:henshin/build/bros_seq 1
 execute if items entity @s armor.feet kamenridercraft:nebula_steam_gun_kaiser run advancement grant @s only krc_snd:henshin/build/kaiser_seq 1
-execute as @n[type=arrow,nbt={HasBeenShot:false}] run tag @s add sound_invalid
+execute as @n[type=arrow,predicate=krc_snd:first_tick] run tag @s add sound_invalid
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:nebulasteam_gun_standby
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:kaiser_funky
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:kaiser_fusion

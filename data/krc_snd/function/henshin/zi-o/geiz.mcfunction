@@ -8,20 +8,20 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:powered_time
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:speed_time
 
-execute if score @s toku.form1 matches 0 if entity @s[advancements={tokudata:hooks/transform=false}] run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 0 unless entity @s[advancements={tokudata:hooks/transform=false}] run function krc_snd:play_global {name:"kamenridercraft:ridewatch_out",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 0 unless entity @s[advancements={tokudata:hooks/transform=false}] run advancement revoke @s only krc_snd:henshin/zi-o/geiz_seq
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=0}] run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] run function krc_snd:play_global {name:"kamenridercraft:ridewatch_out",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] run advancement revoke @s only krc_snd:henshin/zi-o/geiz_seq
 execute if score @s toku.form1 matches 1..11 unless score @s toku.form1 matches 9..10 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 9 unless score Form_Difference toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 9 if predicate tokudata:sneaking if score Form_Difference toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 9 unless predicate tokudata:sneaking if score Form_Difference toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:powered_time",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 9 unless predicate tokudata:sneaking if score Form_Difference toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.powered_time","color":"gold"}
+execute if entity @s[predicate=tokudata:sneaking,scores={toku.form1=9}] if score Form_Difference toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=9}] if score Form_Difference toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:powered_time",scope:"henshin_snd"}
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=9}] if score Form_Difference toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.powered_time","color":"gold"}
 execute if score @s toku.form1 matches 10 unless score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 10 if predicate tokudata:sneaking if score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 10 unless predicate tokudata:sneaking if score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:speed_time",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 10 unless predicate tokudata:sneaking if score Form_Difference toku.form1 matches -1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.speed_time","color":"blue"}
-execute if score @s toku.form1 matches 0..8 if entity @s[advancements={tokudata:hooks/transform=false}] run scoreboard players set @s krc.seq1 15
-execute if score @s toku.form1 matches 9 unless predicate tokudata:sneaking if score Form_Difference toku.form1 matches 1 run scoreboard players set @s krc.seq1 15
-execute if score @s toku.form1 matches 10 unless predicate tokudata:sneaking if score Form_Difference toku.form1 matches -1 run scoreboard players set @s krc.seq1 15
+execute if entity @s[predicate=tokudata:sneaking,scores={toku.form1=10}] if score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:ziku-driver_spin",scope:"henshin_snd"}
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=10}] if score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:speed_time",scope:"henshin_snd"}
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=10}] if score Form_Difference toku.form1 matches -1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.speed_time","color":"blue"}
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=0..8}] run scoreboard players set @s krc.seq1 15
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=9}] if score Form_Difference toku.form1 matches 1 run scoreboard players set @s krc.seq1 15
+execute if entity @s[predicate=!tokudata:sneaking,scores={toku.form1=10}] if score Form_Difference toku.form1 matches -1 run scoreboard players set @s krc.seq1 15
 
 advancement grant @s only krc_snd:henshin/zi-o/ziku-driver_off 1

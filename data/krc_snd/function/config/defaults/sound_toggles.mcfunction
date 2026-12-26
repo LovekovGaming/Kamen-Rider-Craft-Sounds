@@ -5,6 +5,6 @@ scoreboard players set @s krc.configs.equip_snd 1
 scoreboard players set @s krc.configs.detransform_snd 1
 scoreboard players set @s krc.configs.weapon_snd 1
 scoreboard players set @s krc.configs.mob_snd 1
-tellraw @s ["",{"text":"Sound toggles reset to default!","color":"green"}]
+tellraw @s [{"text":"Sound toggles reset to default!","color":"green"}]
 scoreboard players reset @s krc.configs.sounds
 scoreboard players enable @s krc.configs.sounds
