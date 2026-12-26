@@ -19,6 +19,7 @@ scoreboard objectives add krc-blocks.goda minecraft.mined:kamenridercraft.goda_b
 scoreboard objectives add krc-blocks.gingaoh minecraft.mined:kamenridercraft.super_gingaoh_boss_block
 scoreboard objectives add krc-blocks.wiseman minecraft.mined:kamenridercraft.wiseman_boss_block
 scoreboard objectives add krc-blocks.baron minecraft.mined:kamenridercraft.lord_baron_boss_block
+scoreboard objectives add krc-blocks.bujin minecraft.mined:kamenridercraft.bujin_gaim_boss_block
 scoreboard objectives add krc-blocks.gold_drive minecraft.mined:kamenridercraft.gord_drive_boss_block
 scoreboard objectives add krc-blocks.cronus minecraft.mined:kamenridercraft.cronus_boss_block
 scoreboard objectives add krc-blocks.night_rogue minecraft.mined:kamenridercraft.night_rogue_boss_block
@@ -136,4 +137,4 @@ function krc_snd:attempt/boss_blocks
 execute unless score Delta_Chat_Message toku.configs matches 0.. run scoreboard players set Delta_Chat_Message toku.configs 1
 execute unless score Armed_Hibiki_Chat_Message toku.configs matches 0.. run scoreboard players set Armed_Hibiki_Chat_Message toku.configs 1
 execute unless score Drago_Knight_Hunter_Voice toku.configs matches 0.. run scoreboard players set Drago_Knight_Hunter_Voice toku.configs 1
-tellraw @a [{"text":"[KRC Sounds]: ","color":"blue","bold":true},{"text":"v2026.12.18 ","color":"white","bold":false},{"translate":"ERROR.Missing_KRC_Resources","color":"red","bold":false}]
+tellraw @a [{"text":"[KRC Sounds]: ","color":"blue","bold":true},{"text":"v2026.12.26 ","color":"white","bold":false},{"translate":"ERROR.Missing_KRC_Resources","color":"red","bold":false}]
