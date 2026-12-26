@@ -1,6 +1,8 @@
 execute if entity @s[tag=sound_off] run return 0
 function krc_snd:henshin/reset_henshin {series:gavv}
 advancement grant @s only krc_snd:henshin/gavv/gavv_seq 1
+execute if score @s toku.form1 matches 0 if score Form_Difference toku.form1 matches 33..34 run advancement revoke @s only krc_snd:henshin/gavv/gavv_seq
+execute if score @s toku.form1 matches 6 if score Form_Difference toku.form1 matches 29 run advancement revoke @s only krc_snd:henshin/gavv/gavv_seq
 tag @s remove caking_alt
 execute unless score @s toku.form1 matches 3 run tag @s remove punchingummy
 execute unless score @s toku.form1 matches 3 run tag @s remove kickingummy
@@ -25,7 +27,9 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:gochipod_pop_out
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:hexenheim_pop_out
 
-execute unless score @s toku.form1 matches 14..16 unless score @s toku.form1 matches 18 run function krc_snd:play_global {name:"kamenridercraft:gochizo_pop_out",scope:"henshin_snd"}
+execute unless score @s toku.form1 matches 0 unless score @s toku.form1 matches 6 unless score @s toku.form1 matches 14..16 unless score @s toku.form1 matches 18 run function krc_snd:play_global {name:"kamenridercraft:gochizo_pop_out",scope:"henshin_snd"}
+execute if score @s toku.form1 matches 0 unless score Form_Difference toku.form1 matches 33..34 run function krc_snd:play_global {name:"kamenridercraft:gochizo_pop_out",scope:"henshin_snd"}
+execute if score @s toku.form1 matches 6 unless score Form_Difference toku.form1 matches 29 run function krc_snd:play_global {name:"kamenridercraft:gochizo_pop_out",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 14 run function krc_snd:play_global {name:"kamenridercraft:blizzardsorbet_pop_out",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 15..16 run function krc_snd:play_global {name:"kamenridercraft:gochipod_pop_out",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 15 if score Form_Difference toku.form1 matches 1 unless predicate tokudata:sneaking run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_short

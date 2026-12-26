@@ -10,6 +10,8 @@ execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if 
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:caking_gochizo run tag @s add caking
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:blizzardsorbei_gochizo run tag @s add ice
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:gochipod run tag @s add gochipod
+execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:popburn_gochizo run tag @s add popcorn
+execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:caramelmel_gochizo run tag @s add caramel
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:partea_gochizo run tag @s add scone
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:kinchoco_gochizo run tag @s add special
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item,tag=valid] if items entity @s contents kamenridercraft:uirou_gochizo run tag @s add special
@@ -50,6 +52,8 @@ execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking u
 execute if score @s krc.henshin-stage matches 2 if predicate tokudata:sneaking unless items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:gochipod_master"}] if entity @n[type=item,distance=..5,tag=gochipod] run advancement grant @s only krc_snd:flags/gavv/temporary gochipod_master
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=ice] run advancement grant @s only krc_snd:henshin/gavv/gochizo ice
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=sweets] run advancement grant @s only krc_snd:henshin/gavv/gochizo sweets
+execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=popcorn] run advancement grant @s only krc_snd:henshin/gavv/gochizo popcorn
+execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=caramel] run advancement grant @s only krc_snd:henshin/gavv/gochizo caramel
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=scone] run advancement grant @s only krc_snd:henshin/gavv/gochizo scone
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=special] run advancement grant @s only krc_snd:henshin/gavv/gochizo special
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=hero] run advancement grant @s only krc_snd:henshin/gavv/gochizo hero
@@ -70,6 +74,8 @@ execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=cake] run advancement grant @s only krc_snd:henshin/gavv/gavv_cake_standby 1
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=caking] run advancement grant @s only krc_snd:henshin/gavv/gavv_cake_standby_2 1
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=ice] run advancement grant @s only krc_snd:henshin/gavv/gavv_ice_standby 1
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=popcorn] run advancement grant @s only krc_snd:henshin/gavv/gavv_popcorn_standby 1
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=caramel] run advancement grant @s only krc_snd:henshin/gavv/gavv_caramel_standby 1
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=scone] run advancement grant @s only krc_snd:henshin/gavv/gavv_scone_standby 1
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=special] run advancement grant @s only krc_snd:henshin/gavv/gavv_special_standby 1
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=hero] run advancement grant @s only krc_snd:henshin/gavv/gavv_hero_standby 1
