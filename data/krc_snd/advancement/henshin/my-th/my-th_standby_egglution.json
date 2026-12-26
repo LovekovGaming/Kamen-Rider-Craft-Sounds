@@ -4,6 +4,9 @@
 	"1": {
 	  "trigger": "minecraft:impossible"
 	},
+	"red": {
+	  "trigger": "minecraft:impossible"
+	},
 	"gold": {
 	  "trigger": "minecraft:impossible"
 	},
@@ -68,6 +71,7 @@
   "requirements": [
 	[
 		"1",
+		"red",
 		"gold",
 		"yellow",
 		"aqua",
