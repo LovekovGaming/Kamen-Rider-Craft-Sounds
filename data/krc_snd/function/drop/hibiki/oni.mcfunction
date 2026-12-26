@@ -21,7 +21,7 @@ execute if items entity @s container.* kamenridercraft:shukidriver as @n[type=it
 execute if items entity @s container.* kamenridercraft:bankidriver as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:henshin_kigen_banki run tag @s add valid
 execute if items entity @s container.* kamenridercraft:sabakidriver as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:henshin_kigen_sabaki run tag @s add valid
 execute if items entity @s container.* kamenridercraft:akiradriver as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:henshin_onibue_akira run tag @s add valid
-execute if items entity @s container.* kamenridercraft:jakidriver as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:/henshin_onsa_jaki run tag @s add valid
+execute if items entity @s container.* kamenridercraft:jakidriver as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:henshin_onsa_jaki run tag @s add valid
 execute if items entity @s container.* kamenridercraft:mujakidriver as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:henshin_kigen_mujaki run tag @s add valid
 execute if items entity @s container.* kamenridercraft:kagayakidriver as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:henshin_onibue_kagayaki run tag @s add valid
 execute if entity @s[gamemode=creative] as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/henshin_onsa run tag @s add valid
