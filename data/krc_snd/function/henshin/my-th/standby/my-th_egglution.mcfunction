@@ -1,6 +1,7 @@
 advancement revoke @s only krc_snd:henshin/my-th/my-th_standby_egglution 2
 scoreboard players add @s krc.seq1 1
 
+execute if entity @s[advancements={krc_snd:henshin/my-th/my-th_standby_egglution={red=true}},scores={krc.seq1=18}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.egglution","color":"red"}
 execute if entity @s[advancements={krc_snd:henshin/my-th/my-th_standby_egglution={gold=true}},scores={krc.seq1=18}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.egglution","color":"gold"}
 execute if entity @s[advancements={krc_snd:henshin/my-th/my-th_standby_egglution={yellow=true}},scores={krc.seq1=18}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.egglution","color":"yellow"}
 execute if entity @s[advancements={krc_snd:henshin/my-th/my-th_standby_egglution={aqua=true}},scores={krc.seq1=18}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.egglution","color":"aqua"}

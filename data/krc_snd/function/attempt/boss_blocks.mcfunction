@@ -1,1 +1,0 @@
-scoreboard objectives add krc-blocks.bujin minecraft.mined:kamenridercraft.bujin_gaim_boss_block

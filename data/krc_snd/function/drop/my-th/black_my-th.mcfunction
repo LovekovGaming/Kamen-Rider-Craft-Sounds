@@ -1,10 +1,10 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #krc_snd:item_alias/hammer_born_buckle run tag @s add valid
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:hammer_born_buckle run tag @s add valid
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:ride_x_eggs_1_origin run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/hammer_born_buckle run scoreboard players add @s krc.henshin-stage 1
-execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/hammer_born_buckle run function krc_snd:play_global {name:"kamenridercraft:born_buckle_on",scope:"henshin_snd"}
+execute if score @s krc.henshin-stage matches 1 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:hammer_born_buckle run scoreboard players add @s krc.henshin-stage 1
+execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:hammer_born_buckle run function krc_snd:play_global {name:"kamenridercraft:born_buckle_on",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_1_origin run advancement grant @s only krc_snd:henshin/my-th/hammer_born_standby 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:x-eggs_in_zodiac",scope:"henshin_snd"}
 

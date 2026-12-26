@@ -34,6 +34,12 @@
 	"sweets": {
 	  "trigger": "minecraft:impossible"
 	},
+	"popcorn": {
+	  "trigger": "minecraft:impossible"
+	},
+	"caramel": {
+	  "trigger": "minecraft:impossible"
+	},
 	"scone": {
 	  "trigger": "minecraft:impossible"
 	},
@@ -94,6 +100,8 @@
 	  "over",
 	  "master",
 	  "sweets",
+	  "popcorn",
+	  "caramel",
 	  "scone",
 	  "special",
 	  "hero"

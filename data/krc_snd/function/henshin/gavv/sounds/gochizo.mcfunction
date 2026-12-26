@@ -24,6 +24,10 @@ execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={master=true}}] 
 execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={master=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.master","color":"#9522ff"}
 execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={sweets=true}}] run function krc_snd:play_global {name:"kamenridercraft:sweets_gochizo",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={sweets=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.sweets","color":"dark_aqua"}
+execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={popcorn=true}}] run function krc_snd:play_global {name:"kamenridercraft:popcorn_gochizo",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={popcorn=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.popcorn","color":"red"}
+execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={caramel=true}}] run function krc_snd:play_global {name:"kamenridercraft:caramel_gochizo",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={caramel=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.caramel","color":"red"}
 execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={scone=true}}] run function krc_snd:play_global {name:"kamenridercraft:scone_gochizo",scope:"henshin_snd"}
 execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={scone=true}}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.scone","color":"red"}
 execute if entity @s[advancements={krc_snd:henshin/gavv/gochizo={special=true}}] run function krc_snd:play_global {name:"kamenridercraft:special_gochizo",scope:"henshin_snd"}

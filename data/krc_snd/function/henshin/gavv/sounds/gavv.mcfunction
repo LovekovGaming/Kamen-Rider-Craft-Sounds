@@ -111,6 +111,12 @@ execute if entity @s[scores={toku.form1=31,krc.seq1=38}] run scoreboard players 
 execute if entity @s[scores={toku.form1=32,krc.seq1=38}] run function krc_snd:play_global {name:"kamenridercraft:boonboomger_gavv",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=32,krc.seq1=108}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.boonboomger_1","color":"aqua"}
 execute if entity @s[scores={toku.form1=32,krc.seq1=108}] run scoreboard players add @s krc.seq1 39
+execute if entity @s[scores={toku.form1=33,krc.seq1=38}] run function krc_snd:play_global {name:"kamenridercraft:popburn",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=33,krc.seq1=38}] run scoreboard players add @s krc.seq1 109
+execute if entity @s[scores={toku.form1=34,krc.seq1=38}] run function krc_snd:play_global {name:"kamenridercraft:caramelmel",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=34,krc.seq1=38}] run scoreboard players add @s krc.seq1 122
+execute if entity @s[scores={toku.form1=35,krc.seq1=38}] run function krc_snd:play_global {name:"kamenridercraft:mofupachi",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=35,krc.seq1=38}] run scoreboard players add @s krc.seq1 97
 
 execute if score @s krc.seq1 matches ..225 run return 0
 execute if score @s toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.poppingummy","color":"#9522ff"}
@@ -145,6 +151,9 @@ execute if score @s toku.form1 matches 29 run title @a[scores={krc.configs.sound
 execute if score @s toku.form1 matches 30 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.okashi","color":"#935c27"}
 execute if score @s toku.form1 matches 31 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.shot_snack","color":"white"}
 execute if score @s toku.form1 matches 32 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.boonboomger_2","color":"red"}
+execute if score @s toku.form1 matches 33 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.popburn","color":"blue"}
+execute if score @s toku.form1 matches 34 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.caramelmel","color":"gold"}
+execute if score @s toku.form1 matches 35 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.gavv.mofupachi","color":"dark_purple"}
 scoreboard players set @s krc.seq1 0
 advancement revoke @s only krc_snd:henshin/gavv/gavv_seq
 tag @s remove punchingummy

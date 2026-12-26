@@ -3,11 +3,11 @@ execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entit
 execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:assault_wolf_progrisekey run tag @s add specialrise
 execute unless score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:rampage_gatling_progrisekey run tag @s add specialrise
 execute if score @s krc.henshin-stage matches 9 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:shot_riser_gun run tag @s add valid
-execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #krc_snd:item_alias/assault_grip run tag @s add valid
+execute unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:assault_grip run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/assault_grip run function krc_snd:play_global {name:"kamenridercraft:assault_grip_attach",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/assault_grip run scoreboard players reset @s krc.henshin-stage
+execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:assault_grip run function krc_snd:play_global {name:"kamenridercraft:assault_grip_attach",scope:"henshin_snd"}
+execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:assault_grip run scoreboard players reset @s krc.henshin-stage
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:shooting_wolf_progrisekey run function krc_snd:play_global {name:"kamenridercraft:shooting_wolf_progrisekey",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:shooting_wolf_progrisekey run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shooting_wolf_progrisekey","color":"blue"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:punching_kong_progrisekey run function krc_snd:play_global {name:"kamenridercraft:punching_kong_progrisekey",scope:"henshin_snd"}
