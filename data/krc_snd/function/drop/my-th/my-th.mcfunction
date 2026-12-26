@@ -1,13 +1,13 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
 execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/form_items/my-th run tag @s add valid
-execute if score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents #krc_snd:item_alias/x_rise_thrasher run tag @s remove valid
+execute if score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:x_rise_thrasher run tag @s remove valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute if score @s[advancements={tokudata:hooks/transform=false}] krc.henshin-stage matches 1 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:become_a_mouse",scope:"henshin_snd"}
 execute if score @s[advancements={tokudata:hooks/transform=false}] krc.henshin-stage matches 1 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.become_a_mouse"}
 execute if score @s[advancements={tokudata:hooks/transform=false}] krc.henshin-stage matches 1 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid] run scoreboard players reset @s krc.henshin-stage
-execute if score @s krc.henshin-stage matches 1..3 if score @s toku.form1 matches 15..17 unless predicate tokudata:sneaking unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/x_rise_thrasher run advancement grant @s only krc_snd:flags/my-th/temporary x_rise_buckle
-execute if score @s krc.henshin-stage matches 1..3 unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/x_rise_thrasher run scoreboard players set @s krc.henshin-stage 4
+execute if score @s krc.henshin-stage matches 1..3 if score @s toku.form1 matches 15..17 unless predicate tokudata:sneaking unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:x_rise_thrasher run advancement grant @s only krc_snd:flags/my-th/temporary x_rise_buckle
+execute if score @s krc.henshin-stage matches 1..3 unless items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:x_rise_thrasher run scoreboard players set @s krc.henshin-stage 4
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:x_rise_thrasher_mega",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.my-th.mega","color":"blue"}
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:x_rise_buckle_detach",scope:"henshin_snd"}
@@ -24,13 +24,13 @@ execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_1 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution light_purple
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_3 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution yellow
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_4 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution aqua
-execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/ride_x_eggs_5 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution blue
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_5 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution blue
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_8 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution white
-execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/ride_x_eggs_9 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution aqua
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_9 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution aqua
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_11 run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution dark_purple
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ride_x_eggs_1_maou run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution light_purple
 execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:harinezumi_seed_x_egg run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution gold
-execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:item_alias/zou_seed_x_eggs run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution blue
+execute if score @s krc.henshin-stage matches 5 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:zou_seed_x_eggs run advancement grant @s only krc_snd:henshin/my-th/my-th_standby_egglution blue
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:egglution",scope:"henshin_snd"}
 
 execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/my-th/root
