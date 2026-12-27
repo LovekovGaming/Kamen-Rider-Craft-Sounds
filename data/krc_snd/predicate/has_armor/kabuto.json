@@ -35,6 +35,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:kabutohead"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:kabutohead"
                     }
@@ -62,6 +73,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:kabutotroso"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:kabutotroso"
                     }
@@ -79,6 +101,17 @@
                 "predicate": {
                   "slots": {
                     "armor.legs": {
+                      "items": "kamenridercraft:kabutolegs"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.offhand": {
                       "items": "kamenridercraft:kabutolegs"
                     }
                   }

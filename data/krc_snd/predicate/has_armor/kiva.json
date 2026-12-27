@@ -35,6 +35,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:kivahead"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:kivahead"
                     }
@@ -62,6 +73,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:kivatroso"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:kivatroso"
                     }
@@ -79,6 +101,17 @@
                 "predicate": {
                   "slots": {
                     "armor.legs": {
+                      "items": "kamenridercraft:kivalegs"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.offhand": {
                       "items": "kamenridercraft:kivalegs"
                     }
                   }

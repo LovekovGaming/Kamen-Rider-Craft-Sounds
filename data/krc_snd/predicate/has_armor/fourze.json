@@ -35,6 +35,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:fourze_head"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:fourze_head"
                     }
@@ -62,6 +73,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:fourze_troso"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:fourze_troso"
                     }
@@ -79,6 +101,17 @@
                 "predicate": {
                   "slots": {
                     "armor.legs": {
+                      "items": "kamenridercraft:fourze_legs"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.offhand": {
                       "items": "kamenridercraft:fourze_legs"
                     }
                   }

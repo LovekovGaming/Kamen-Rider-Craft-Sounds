@@ -35,6 +35,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:v3head"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:v3head"
                     }
@@ -62,6 +73,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:v3troso"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:v3troso"
                     }
@@ -79,6 +101,17 @@
                 "predicate": {
                   "slots": {
                     "armor.legs": {
+                      "items": "kamenridercraft:v3legs"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.offhand": {
                       "items": "kamenridercraft:v3legs"
                     }
                   }
