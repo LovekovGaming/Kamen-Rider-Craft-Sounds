@@ -82,21 +82,8 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:hibikihead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:hibikitroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:hibikilegs"
-				}
-              }
-			}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/hibiki_armor"
 		  },
           {
             "condition": "minecraft:inverted",

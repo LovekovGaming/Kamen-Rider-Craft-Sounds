@@ -16,11 +16,7 @@ execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kame
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:knock_out_fighter_2_gashat run tag @s add knock_out_fighter_2
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:maximum_mighty_x_gashat run tag @s add special_gashat
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:maximum_mighty_x_gashat run tag @s add maximum_mighty_x
-execute unless score @s toku.form1 matches 9..10 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s remove valid
-execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s add special_gashat
-execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s add hyper_muteki
-execute if score @s toku.form1 matches 9..10 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s remove valid
-execute unless score @s toku.form1 matches 9..10 if score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s remove valid
+execute unless score @s toku.form1 matches 9..10 unless score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s remove valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s add special_gashat
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:hyper_muteki_gashat run tag @s add hyper_muteki
 execute if entity @s[predicate=tokudata:rider/heisei/ex-aid_armor,predicate=krc_snd:has_armor/gorider] if items entity @s container.* kamenridercraft:typhoon_akarider as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:akarider_card run tag @s add gorider_card

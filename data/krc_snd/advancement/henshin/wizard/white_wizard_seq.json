@@ -7,35 +7,41 @@
 	"2": {
 	  "trigger": "minecraft:tick",
 	  "conditions": {
-		"player": {
-		  "type_specific": {
-			"type": "minecraft:player",
-			"advancements": {
+		"player": [
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "type_specific": {
+				"type": "minecraft:player",
+				"advancements": {
 			  "krc_snd:henshin/wizard/white_wizard_seq": {
-				"1": true
+					"1": true
+				  }
+				}
 			  }
 			}
 		  },
-			"equipment": {
-			  "head": {
-				"items": "kamenridercraft:wizard_head"
-			  },
-			  "chest": {
-				"items": "kamenridercraft:wizard_troso"
-			  },
-			  "legs": {
-				"items": "kamenridercraft:wizard_legs"
-			  },
-			  "feet": {
-				"items": "#krc_snd:white_wizardriver"
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/wizard_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
+				  "items": "#krc_snd:wizardriver"
+				}
 			  }
 			}
 		  }
-		}
+		]
 	  }
-	},
+	}
+  },
 	"rewards": {
 	  "function": "krc_snd:henshin/wizard/sounds/white_wizard"
 	}
-  }
-  
+}  

@@ -3,22 +3,23 @@
 	"1": {
 	  "trigger": "minecraft:effects_changed",
 	  "conditions": {
-		"player": {
-		  "equipment": {
-			"head": {
-			  "items": "kamenridercraft:kabutohead"
-			},
-			"chest": {
-			  "items": "kamenridercraft:kabutotroso"
-			},
-			"legs": {
-			  "items": "kamenridercraft:kabutolegs"
-			},
-			"feet": {
-			  "items": "#kamenridercraft:belts/kabuto_armor"
+		"player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/kabuto_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
+				  "items": "#kamenridercraft:belts/kabuto_armor"
+				}
+			  }
 			}
 		  }
-		},
+		],
 		"effects": {
 		  "minecraft:speed": {
 			"amplifier": 40,

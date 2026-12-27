@@ -63,8 +63,8 @@ execute if entity @s[scores={toku.form1=15,krc.seq1=60}] run function krc_snd:pl
 execute if entity @s[scores={toku.form1=15,krc.seq1=74}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.revice.white_leo_1","color":"dark_gray"}," ",{"translate":"sound.kamenridercraft.revice.white_leo"}]
 execute if entity @s[scores={toku.form1=15,krc.seq1=135}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.white_leo_2","color":"dark_gray"}
 execute if entity @s[scores={toku.form1=15,krc.seq1=135}] run scoreboard players set @s krc.seq1 440
-execute if entity @s[scores={toku.form1=18,krc.seq1=65,krc.configs.barid_type=0}] run function krc_snd:play_global {name:"kamenridercraft:barid_rex_genome",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=18,krc.seq1=65,krc.configs.barid_type=1}] run function krc_snd:play_global {name:"kamenridercraft:barid_rex_genome_2",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=16,krc.seq1=65,krc.configs.barid_type=0}] run function krc_snd:play_global {name:"kamenridercraft:barid_rex_genome",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=16,krc.seq1=65,krc.configs.barid_type=1}] run function krc_snd:play_global {name:"kamenridercraft:barid_rex_genome_2",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=16,krc.seq1=78}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.barid_rex_1","color":"aqua"}
 execute if entity @s[scores={toku.form1=16,krc.seq1=122}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.rex_2","color":"black","obfuscated":true}
 execute if entity @s[scores={toku.form1=16,krc.seq1=162}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.rex_2","color":"black","obfuscated":true}
@@ -79,9 +79,9 @@ execute if entity @s[scores={toku.form1=16,krc.seq1=241}] run title @a[scores={k
 execute if entity @s[scores={toku.form1=16,krc.seq1=247}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.rex_2","color":"aqua"}
 execute if entity @s[scores={toku.form1=16,krc.seq1=252}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.rex_2","color":"dark_purple"}
 execute if entity @s[scores={toku.form1=16,krc.seq1=258}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.rex_2","color":"aqua"}
-execute if entity @s[scores={toku.form1=18,krc.seq1=258,krc.configs.barid_type=0}] run scoreboard players set @s krc.seq1 440
-execute if entity @s[scores={toku.form1=18,krc.seq1=300,krc.configs.barid_type=1}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.barid_rex_2","color":"aqua"}
-execute if entity @s[scores={toku.form1=18,krc.seq1=300,krc.configs.barid_type=1}] run scoreboard players set @s krc.seq1 440
+execute if entity @s[scores={toku.form1=16,krc.seq1=258,krc.configs.barid_type=0}] run scoreboard players set @s krc.seq1 440
+execute if entity @s[scores={toku.form1=16,krc.seq1=300,krc.configs.barid_type=1}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.barid_rex_2","color":"aqua"}
+execute if entity @s[scores={toku.form1=16,krc.seq1=300,krc.configs.barid_type=1}] run scoreboard players set @s krc.seq1 440
 execute if entity @s[scores={toku.form1=17,krc.seq1=68}] run function krc_snd:play_global {name:"kamenridercraft:volcano_rex",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=17,krc.seq1=90}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.volcano_1"}
 execute if entity @s[scores={toku.form1=17,krc.seq1=130}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.volcano_1"}

@@ -19,20 +19,13 @@
 					  "1": true
 					}
 				  }
-				},
-				"equipment": {
-				  "head": {
-					"items": "kamenridercraft:revice_head"
-				  },
-				  "chest": {
-					"items": "kamenridercraft:revice_troso"
-				  },
-				  "legs": {
-					"items": "kamenridercraft:revice_legs"
-				  }
 				}
 			  }
 			},
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/revice_armor"
+		  },
 			{
 			  "condition": "minecraft:entity_scores",
 			  "entity": "this",

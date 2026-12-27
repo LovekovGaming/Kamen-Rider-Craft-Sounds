@@ -61,21 +61,8 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:agitohead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:agitotroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:agitolegs"
-				}
-			  }
-			}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/agito_armor"
 		  },
 		  {
 			"condition": "minecraft:inverted",
@@ -85,7 +72,7 @@
 			  "predicate": {
 				"equipment": {
 			  	  "feet": {
-			  		"items": "kamenridercraft:meta_factor"
+			  		"items": "#kamenridercraft:belts/agito_armor"
 			  	  }
 				}
 			  }

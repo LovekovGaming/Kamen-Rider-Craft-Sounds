@@ -60,23 +60,10 @@
 				}
 			  ]
 			},
-			{
-			  "condition": "minecraft:entity_properties",
-			  "entity": "this",
-			  "predicate": {
-				"equipment": {
-				  "head": {
-					"items": "kamenridercraft:faizhead"
-				  },
-				  "chest": {
-					"items": "kamenridercraft:faiztroso"
-				  },
-				  "legs": {
-					"items": "kamenridercraft:faizlegs"
-				  }
-				}
-			  }
-			},
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/faiz_armor"
+		  },
 			{
 			  "condition": "minecraft:inverted",
 			  "term": {

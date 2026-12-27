@@ -247,22 +247,23 @@
     "1": {
       "trigger": "minecraft:item_durability_changed",
       "conditions": {
-        "player": {
-          "equipment": {
-            "head": {
-              "items": "kamenridercraft:zero_onehead"
-            },
-            "chest": {
-              "items": "kamenridercraft:zero_onetroso"
-            },
-            "legs": {
-              "items": "kamenridercraft:zero_onelegs"
-            },
-            "feet": {
-              "items": "kamenridercraft:zein_driver"
-            }
-          }
-        },
+        "player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/zero-one_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
+				  "items": "kamenridercraft:zein_driver"
+				}
+			  }
+			}
+		  }
+		],
         "durability": 0,
         "item": {
           "items": "#kamenridercraft:gear/zein_cards"

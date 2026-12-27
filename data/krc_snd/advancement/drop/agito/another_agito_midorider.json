@@ -32,20 +32,15 @@
 				}
 			  ]
 			},
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/agito_armor"
+		  },
 			{
 			  "condition": "minecraft:entity_properties",
 			  "entity": "this",
 			  "predicate": {
 				"equipment": {
-				  "head": {
-					"items": "kamenridercraft:agitohead"
-				  },
-				  "chest": {
-					"items": "kamenridercraft:agitotroso"
-				  },
-				  "legs": {
-					"items": "kamenridercraft:agitolegs"
-				  },
 				  "feet": {
 					"items": "kamenridercraft:ank_point"
 				  }

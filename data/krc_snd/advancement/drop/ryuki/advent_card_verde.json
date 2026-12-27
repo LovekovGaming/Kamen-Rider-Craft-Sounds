@@ -33,6 +33,10 @@
 			]
 		  },
 		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/ryuki_armor"
+		  },
+		  {
 			"condition": "minecraft:entity_properties",
 			"entity": "this",
 			"predicate": {
@@ -42,15 +46,6 @@
                 }
               },
 			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:ryukihead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:ryukitroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:ryukilegs"
-				},
 				"feet": {
 				  "items": "kamenridercraft:v_buckle_verde"
 				}

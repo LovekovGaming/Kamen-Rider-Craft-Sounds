@@ -33,21 +33,8 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:decadehead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:decadetroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:decadelegs"
-				}
-			  }
-			}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/decade_armor"
 		  }
 		]
 	  }

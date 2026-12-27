@@ -4,7 +4,20 @@
 	  "1": {
 		"trigger": "minecraft:tick",
 		"conditions": {
-		  "player": {
+		  "player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/zero-one_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
+				  "items": "kamenridercraft:zein_driver"
+				}
+			  },
 			"slots": {
       "container.*": {
         "items": [
@@ -13,27 +26,15 @@
 				]
 	  }
 	},
-			"equipment": {
-			  "head": {
-				"items": "kamenridercraft:zero_onehead"
-			  },
-			  "chest": {
-				"items": "kamenridercraft:zero_onetroso"
-			  },
-			  "legs": {
-				"items": "kamenridercraft:zero_onelegs"
-			  },
-			  "feet": {
-				"items": "kamenridercraft:zaia_thousandriver"
-			  }
-			},
 			"effects": {
 			  "kamenridercraft:bug": {}
 			}
+			}
 		  }
-		}
+		]
 	  }
-	},
+	}
+},
 	"rewards": {
 	  "function": "krc_snd:henshin/zero-one/president_dan_kuroto"
 	}

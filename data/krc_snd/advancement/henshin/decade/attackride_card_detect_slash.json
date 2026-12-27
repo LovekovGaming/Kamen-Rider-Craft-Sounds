@@ -3,22 +3,23 @@
 	"1": {
 	  "trigger": "minecraft:effects_changed",
 	  "conditions": {
-		"player": {
-		  "equipment": {
-			"head": {
-			  "items": "kamenridercraft:decadehead"
-			},
-			"chest": {
-			  "items": "kamenridercraft:decadetroso"
-			},
-			"legs": {
-			  "items": "kamenridercraft:decadelegs"
-			},
-			"feet": {
-			  "items": "#kamenridercraft:belts/decade_armor"
+		"player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/decade_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
+				  "items": "#kamenridercraft:belts/decade_armor"
+				}
+			  }
 			}
 		  }
-		},
+		],
 		"effects": {
 		  "kamenridercraft:slash": {
 			"amplifier": 2,
