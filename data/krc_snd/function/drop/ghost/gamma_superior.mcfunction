@@ -8,8 +8,8 @@ execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:onpu_gamma_eyecon run function krc_snd:play_global {name:"kamenridercraft:onpu_eyecon",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:onpu_gamma_eyecon run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ghost.onpu","color":"red"}
 
-execute if score @s krc.henshin-stage matches 2 run advancement revoke @s from krc_snd:henshin/ghost/root
-execute if score @s krc.henshin-stage matches 2 unless items entity @s armor.feet kamenridercraft:proto_mega_ulorder_gamma_superior run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:proto_mega_ulorder_gamma_superior"}
-execute if score @s krc.henshin-stage matches 2.. run scoreboard players reset @s krc.henshin-stage
+execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/ghost/root
+execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] unless items entity @s armor.feet kamenridercraft:proto_mega_ulorder_gamma_superior run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:proto_mega_ulorder_gamma_superior"}
+execute if score @s krc.henshin-stage matches 2.. if entity @n[type=item,distance=..5,tag=valid] run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/ghost/root

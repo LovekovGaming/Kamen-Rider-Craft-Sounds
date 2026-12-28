@@ -62,6 +62,6 @@ execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:henshin_kigen_banki run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:bankidriver"}
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:henshin_kigen_sabaki run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:sabakidriver"}
 execute if score @s krc.henshin-stage matches 2 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:henshin_kigen_mujaki run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:mujakidriver"}
-execute if score @s krc.henshin-stage matches 2.. run scoreboard players reset @s krc.henshin-stage
+execute if score @s krc.henshin-stage matches 2.. if entity @n[type=item,distance=..5,tag=valid] run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s only krc_snd:drop/hibiki/oni

@@ -133,17 +133,17 @@ execute if score @s krc.henshin-stage matches 8 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 9 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.skull"}
 execute if score @s krc.henshin-stage matches 9 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run advancement grant @s only krc_snd:henshin/decade/diend_k-touch_standby 1
 
-execute if score @s krc.henshin-stage matches 10 run advancement revoke @s from krc_snd:henshin/decade/root
-execute unless items entity @s armor.feet kamenridercraft:diend_belt if score @s krc.henshin-stage matches 10 run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:diend_belt"}
-execute if score @s krc.henshin-stage matches 10 run tag @s remove kamen_ride
-execute if score @s krc.henshin-stage matches 10 run tag @s remove attack_ride
-execute if score @s krc.henshin-stage matches 10 run tag @s remove chinomanako_kamen_ride
-execute if score @s krc.henshin-stage matches 10 run tag @s remove kaijin_ride
-execute if score @s krc.henshin-stage matches 10 run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 10 run scoreboard players set @s krc.seq2 0
-execute if score @s krc.henshin-stage matches 10 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:diend_standby
-execute if score @s krc.henshin-stage matches 10 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:k-touch_standby
-execute if score @s krc.henshin-stage matches 10 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:chinomanako_diend_standby
-execute if score @s krc.henshin-stage matches 10.. run scoreboard players reset @s krc.henshin-stage
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/decade/root
+execute unless items entity @s armor.feet kamenridercraft:diend_belt if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:diend_belt"}
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove kamen_ride
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove attack_ride
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove chinomanako_kamen_ride
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove kaijin_ride
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq2 0
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:diend_standby
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:k-touch_standby
+execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:chinomanako_diend_standby
+execute if score @s krc.henshin-stage matches 10.. if entity @n[type=item,distance=..5,tag=valid] run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/decade/root

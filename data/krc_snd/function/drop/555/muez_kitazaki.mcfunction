@@ -18,8 +18,8 @@ execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.faiz.complete","color":"blue"}
 execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:flags/555/temporary muez_kitazaki
 
-execute if score @s krc.henshin-stage matches 7 run advancement revoke @s from krc_snd:henshin/555/root
-execute if score @s krc.henshin-stage matches 7 run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:muez_driver"}
-execute if score @s krc.henshin-stage matches 7.. run scoreboard players reset @s krc.henshin-stage
+execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/555/root
+execute if score @s krc.henshin-stage matches 7 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:muez_driver"}
+execute if score @s krc.henshin-stage matches 7.. if entity @n[type=item,distance=..5,tag=valid] run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/555/root

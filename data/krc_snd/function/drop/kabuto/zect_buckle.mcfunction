@@ -36,13 +36,13 @@ execute if score @s krc.henshin-stage matches 2 unless items entity @s armor.fee
 execute if score @s krc.henshin-stage matches 2 unless items entity @s armor.feet #krc_snd:zect_buckle if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:sasword_zecter run advancement revoke @s only krc_snd:henshin/kabuto/sasword_standby
 execute if score @s krc.henshin-stage matches 2 if items entity @s armor.feet #krc_snd:zect_buckle if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
-execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:drake_zecter_appear
-execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:drake_zecter_standby
-execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:sasword_zecter_appear
-execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:sasword_zecter_standby
-execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:rider_brace_start
-execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:rider_brace_standby
-execute if score @s krc.henshin-stage matches 3 run advancement revoke @s from krc_snd:henshin/kabuto/root
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:drake_zecter_appear
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:drake_zecter_standby
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:sasword_zecter_appear
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:sasword_zecter_standby
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:rider_brace_start
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:rider_brace_standby
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/kabuto/root
 execute if score @s krc.henshin-stage matches 3 unless items entity @s armor.feet #krc_snd:zect_buckle if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:thebee_zecter run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:thebee_rider_belt"}
 execute if score @s krc.henshin-stage matches 3 unless items entity @s armor.feet #krc_snd:zect_buckle if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:drake_grip run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:drake_rider_belt"}
 execute if score @s krc.henshin-stage matches 3 unless items entity @s armor.feet #krc_snd:zect_buckle if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:sasword_zecter run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:sasword_rider_belt"}
@@ -50,7 +50,7 @@ execute if score @s krc.henshin-stage matches 3 unless items entity @s armor.fee
 execute if score @s krc.henshin-stage matches 3 unless items entity @s armor.feet #krc_snd:zect_buckle if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:hercus_zecter run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:hercus_rider_belt"}
 execute if score @s krc.henshin-stage matches 3 unless items entity @s armor.feet #krc_snd:zect_buckle if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:ketaros_zecter run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:ketaros_rider_belt"}
 execute if score @s krc.henshin-stage matches 3 unless items entity @s armor.feet #krc_snd:zect_buckle if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:lady_zecter run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:lady_rider_belt"}
-execute if score @s krc.henshin-stage matches 3 run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 3.. if entity @n[type=item,distance=..5,tag=valid] run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/kabuto/root
