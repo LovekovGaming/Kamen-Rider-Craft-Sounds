@@ -39,13 +39,24 @@
 			  "equipment": {
 				"offhand": {
 				  "items": "kamenridercraft:garren_buckle"
-				},
-				"feet": {
-				  "items": "minecraft:air"
 				}
 			  }
 			}
 		  },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+			  "condition": "minecraft:entity_properties",
+			  "entity": "this",
+			  "predicate": {
+			    "equipment": {
+			      "feet": {
+			        "items": "#kamenridercraft:belts/blade_armor"
+			      }
+			    }
+			  }
+            }
+          },
 		  {
 			"condition": "minecraft:reference",
 			"name": "krc_snd:has_armor/blade"

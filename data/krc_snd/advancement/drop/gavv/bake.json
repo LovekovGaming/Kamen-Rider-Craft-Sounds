@@ -10,14 +10,17 @@
 			"name": "tokudata:rider/reiwa/gavv_armor"
 		  },
           {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "equipment": {
-                "feet": {
-                  "items": "minecraft:air"
-                }
-              }
+            "condition": "minecraft:inverted",
+            "term": {
+			  "condition": "minecraft:entity_properties",
+			  "entity": "this",
+			  "predicate": {
+			    "equipment": {
+			      "feet": {
+			        "items": "#kamenridercraft:belts/gavv_armor"
+			      }
+			    }
+			  }
             }
           }
         ]

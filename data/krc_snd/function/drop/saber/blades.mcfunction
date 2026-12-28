@@ -7,6 +7,9 @@ execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kame
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:king_lion_daisenki_wonder_ride_book run tag @s add extra_stories
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:tategami_hyoujuu_senki_wonder_ride_book run tag @s add special_book
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:tategami_hyoujuu_senki_wonder_ride_book run tag @s add extra_stories
+execute as @n[type=item,distance=..5,tag=extra_stories] run tag @s remove l_book
+execute as @n[type=item,distance=..5,tag=extra_stories] run tag @s remove m_book
+execute as @n[type=item,distance=..5,tag=extra_stories] run tag @s remove r_book
 execute if entity @s[scores={krc.henshin-stage=10},predicate=tokudata:rider/reiwa/saber_armor] as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/blades run tag @s add valid
 execute if score @s krc.henshin-stage matches 8..10 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:suiseiken_nagare run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1

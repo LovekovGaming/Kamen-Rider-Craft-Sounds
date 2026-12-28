@@ -13,6 +13,9 @@ execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..
 execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:elemental_dragon_wonder_ride_book run tag @s add extra_stories
 execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:wonder_almighty_wonder_ride_book run tag @s add special_book
 execute unless score @s krc.henshin-stage matches 10 as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:super_hero_senki_wonder_ride_book run tag @s add extra_stories
+execute as @n[type=item,distance=..5,tag=extra_stories] run tag @s remove l_book
+execute as @n[type=item,distance=..5,tag=extra_stories] run tag @s remove m_book
+execute as @n[type=item,distance=..5,tag=extra_stories] run tag @s remove r_book
 execute if entity @s[scores={krc.henshin-stage=10},predicate=tokudata:rider/reiwa/saber_armor] as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/saber run tag @s add valid
 execute if entity @s[scores={krc.henshin-stage=1..8},advancements={krc_snd:flags/saber/temporary={primitive_dragon_active=true}}] as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:brave_dragon_wonder_ride_book run tag @s add valid
 execute if entity @s[scores={krc.henshin-stage=1..8},advancements={krc_snd:flags/saber/temporary={primitive_dragon_active=true}}] as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:lion_senki_wonder_ride_book run tag @s add valid

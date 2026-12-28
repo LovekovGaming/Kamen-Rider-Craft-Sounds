@@ -18,15 +18,15 @@ execute if entity @s[scores={toku.form1=2,krc.seq1=50}] run title @a[scores={krc
 execute if entity @s[scores={toku.form1=2,krc.seq1=90}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.lets_game"}
 execute if entity @s[scores={toku.form1=2,krc.seq1=153}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.ex-aid.im_a_kamen_rider","color":"gray"}
 execute if entity @s[scores={toku.form1=2,krc.seq1=153}] run scoreboard players set @s krc.seq1 340
-execute if entity @s[scores={toku.form1=1,krc.seq1=30,krc.configs.gd_voice=3}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:gachan",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=1,krc.seq1=30,krc.configs.gd_voice=3}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:gachan_poppy",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=1,krc.seq1=30,krc.configs.gd_voice=3}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:gachan_vrx",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=30,krc.configs.gd_voice=0}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:gachan",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=30,krc.configs.gd_voice=1}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:gachan_poppy",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=30,krc.configs.gd_voice=2}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:gachan_vrx",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=1,krc.seq1=30,krc.configs.gd_voice=3}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:gachan_build",scope:"henshin_snd"}
 execute if entity @s[scores={krc.seq1=30},tag=build_gashat] unless score @s krc.configs.gd_voice matches 3 run function krc_snd:play_global {name:"kamenridercraft:gachan_build",scope:"henshin_snd"}
 execute if entity @s[scores={krc.seq1=59},tag=build_gashat] unless score @s krc.configs.gd_voice matches 3 run function krc_snd:play_global {name:"kamenridercraft:level_up_build",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=1,toku.form2=21..22,krc.seq1=48,krc.configs.gd_voice=3}] run function krc_snd:play_global {name:"kamenridercraft:gachan",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=1,toku.form2=21..22,krc.seq1=48,krc.configs.gd_voice=3}] run function krc_snd:play_global {name:"kamenridercraft:gachan_poppy",scope:"henshin_snd"}
-execute if entity @s[scores={toku.form1=1,toku.form2=21..22,krc.seq1=48,krc.configs.gd_voice=3}] run function krc_snd:play_global {name:"kamenridercraft:gachan_vrx",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,toku.form2=21..22,krc.seq1=48,krc.configs.gd_voice=0}] run function krc_snd:play_global {name:"kamenridercraft:gachan",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,toku.form2=21..22,krc.seq1=48,krc.configs.gd_voice=1}] run function krc_snd:play_global {name:"kamenridercraft:gachan_poppy",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,toku.form2=21..22,krc.seq1=48,krc.configs.gd_voice=2}] run function krc_snd:play_global {name:"kamenridercraft:gachan_vrx",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=1,toku.form2=21..22,krc.seq1=48,krc.configs.gd_voice=3}] run function krc_snd:play_global {name:"kamenridercraft:gachan_build",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=1,krc.seq1=59,krc.configs.gd_voice=0}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:level_up",scope:"henshin_snd"}
 execute if entity @s[scores={toku.form1=1,krc.seq1=59,krc.configs.gd_voice=1}] unless score @s toku.form2 matches 21..22 run function krc_snd:play_global {name:"kamenridercraft:level_up_poppy",scope:"henshin_snd"}

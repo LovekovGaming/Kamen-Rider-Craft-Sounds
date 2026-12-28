@@ -1,2 +1,4 @@
 execute if items entity @n[type=item,distance=..5,predicate=krc_snd:first_tick] contents kamenridercraft:ixariser run function krc_snd:play_global {name:"kamenridercraft:ixariser_gun_mode",scope:"henshin_snd"}
+execute unless entity @n[type=item,distance=..5,predicate=krc_snd:first_tick] run advancement revoke @s only krc_snd:drop/kiva/ixariser_gun_mode
+execute unless items entity @n[type=item,distance=..5,predicate=krc_snd:first_tick] contents kamenridercraft:ixariser run advancement revoke @s only krc_snd:drop/kiva/ixariser_gun_mode
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:ixariser run function krc_snd:drop/common/return_item

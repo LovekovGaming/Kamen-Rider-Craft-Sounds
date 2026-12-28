@@ -6,22 +6,6 @@
 	  "conditions": {
 		"player": [
 		  {
-			"condition": "minecraft:any_of",
-			"terms": [
-			  {
-				"condition": "minecraft:entity_properties",
-				"entity": "this",
-				"predicate": {
-				  "equipment": {
-					"mainhand": {
-					  "items": "minecraft:air"
-					}
-				  }
-				}
-			  }
-			]
-		  },
-		  {
 			"condition": "minecraft:all_of",
 			"terms": [
 		  {
@@ -35,6 +19,9 @@
 				  "equipment": {
 					"feet": {
 					  "items": "kamenridercraft:ixa_belt"
+					},
+					"mainhand": {
+					  "items": "minecraft:air"
 					}
 				  }
 				}
