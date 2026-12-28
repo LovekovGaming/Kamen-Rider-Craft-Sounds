@@ -33,16 +33,15 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:reference",
-			"name": "tokudata:rider/heisei/ryuki_armor"
-		  },
-		  {
 			"condition": "minecraft:entity_properties",
 			"entity": "this",
 			"predicate": {
 			  "equipment": {
 				"feet": {
-				  "items": "kamenridercraft:v_buckle_ryuki"
+				  "items": "kamenridercraft:v_buckle_ryuki",
+				  "predicates": {
+					"custom_data": { "Update_form": false }
+				  }
 				}
 			  }
 			}
