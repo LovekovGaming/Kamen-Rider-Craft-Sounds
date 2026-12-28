@@ -1,6 +1,7 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/raise_buckles/large run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:monster_raise_buckle run tag @s add special_buckle
+execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents kamenridercraft:beat_raise_buckle run tag @s add beat_buckle
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents #kamenridercraft:gear/raise_buckles/armed run tag @s add valid
 execute as @n[type=item,distance=..5,tag=valid] if items entity @s contents #kamenridercraft:gear/raise_buckles/armed run tag @s add armed_buckle
 execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:fever_slot_raise_buckle run tag @s add special_buckle
