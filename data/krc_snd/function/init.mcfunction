@@ -137,4 +137,7 @@ function krc_snd:attempt/boss_blocks
 execute unless score Delta_Chat_Message toku.configs matches 0.. run scoreboard players set Delta_Chat_Message toku.configs 1
 execute unless score Armed_Hibiki_Chat_Message toku.configs matches 0.. run scoreboard players set Armed_Hibiki_Chat_Message toku.configs 1
 execute unless score Drago_Knight_Hunter_Voice toku.configs matches 0.. run scoreboard players set Drago_Knight_Hunter_Voice toku.configs 1
-tellraw @a [{"text":"[KRC Sounds]: ","color":"blue","bold":true},{"text":"v2026.12.26 ","color":"white","bold":false},{"translate":"ERROR.Missing_KRC_Resources","color":"red","bold":false}]
+
+execute unless data storage tokudata:mods tokudatacore run tellraw @a [{"text":"[KRC Sounds]: ","color":"blue","bold":true},{"text":"ERROR: TokuDataCore is not installed! Please install it and reload","color":"red","bold":false}]
+execute unless data storage tokudata:mods {"tokudatacore":"1.1.5"} run tellraw @a [{"text":"[KRC Sounds]: ","color":"blue","bold":true},{"text":"ERROR: Mismatched TokuDataCore version! Please use version 1.1.5","color":"red","bold":false}]
+execute if data storage tokudata:mods {"tokudatacore":"1.1.5"} run tellraw @a [{"text":"[KRC Sounds]: ","color":"blue","bold":true},{"text":"v2026.12.28 ","color":"white","bold":false},{"translate":"ERROR.Missing_KRC_Resources","color":"red","bold":false}]
