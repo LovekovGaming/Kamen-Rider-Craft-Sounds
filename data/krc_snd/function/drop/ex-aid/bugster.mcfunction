@@ -7,8 +7,6 @@ execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=
 
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/ex-aid/root
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:gashacon_bugvisor_bugster"}
-# remove this line when KRC 1.1.7 releases
-execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] unless items entity @s armor.feet #tokudata:item_alias/gashacon_bugvisor_bugster run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:gashacon_bugvisor_graphite"}
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:bugvisor_standby
 execute if score @s krc.henshin-stage matches 2.. if entity @n[type=item,distance=..5,tag=valid] run scoreboard players reset @s krc.henshin-stage
