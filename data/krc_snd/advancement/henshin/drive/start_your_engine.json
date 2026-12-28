@@ -17,19 +17,17 @@
 			  }
 			},
 			{
+			  "condition": "minecraft:inverted",
+			  "term": {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/drive_armor"
+			  }
+			},
+			{
 			  "condition": "minecraft:entity_properties",
 			  "entity": "this",
 			  "predicate": {
 				"equipment": {
-				  "head": {
-					"items": "minecraft:air"
-				  },
-				  "chest": {
-					"items": "minecraft:air"
-				  },
-				  "legs": {
-					"items": "minecraft:air"
-				  },
 				  "feet": {
 					"items": "kamenridercraft:drivedriver"
 				  },

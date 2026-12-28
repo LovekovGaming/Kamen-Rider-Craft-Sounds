@@ -35,6 +35,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:decadehead"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:decadehead"
                     }
@@ -62,6 +73,17 @@
                 "entity": "this",
                 "predicate": {
                   "slots": {
+                    "weapon.offhand": {
+                      "items": "kamenridercraft:decadetroso"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
                     "container.*": {
                       "items": "kamenridercraft:decadetroso"
                     }
@@ -79,6 +101,17 @@
                 "predicate": {
                   "slots": {
                     "armor.legs": {
+                      "items": "kamenridercraft:decadelegs"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.offhand": {
                       "items": "kamenridercraft:decadelegs"
                     }
                   }

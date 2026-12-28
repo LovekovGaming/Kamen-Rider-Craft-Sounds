@@ -4,6 +4,6 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 advancement grant @s only krc_snd:henshin/zero-one/ark_scorpion_seq 1
 
 function krc_snd:play_global {name:"kamenridercraft:progrise",scope:"henshin_snd"}
-title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zero-one.progrise","color":"green"}," ",{"translate":"sound.kamenridercraft.zero-one.ark","color":"red"}]
+title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zero-one.progrise","color":"green"}," ",{"translate":"sound.kamenridercraft.zero-one.ark","color":"red"}]
 
 advancement grant @s only krc_snd:henshin/zero-one/zero-one_driver_off 1

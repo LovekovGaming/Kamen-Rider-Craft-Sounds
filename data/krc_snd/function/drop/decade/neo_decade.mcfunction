@@ -1,15 +1,15 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:k_touch_21 run tag @s add valid
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:k_touch_21 run tag @s add k-touch
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/rider_cards/kamenride if items entity @s contents #kamenridercraft:gear/form_items/neo_decade run tag @s add kamen_ride
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] unless data entity @s Thrower if items entity @s contents kamenridercraft:decade_card run tag @s remove kamen_ride
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] unless data entity @s Thrower if items entity @s contents kamenridercraft:diend_card run tag @s remove kamen_ride
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/rider_cards/formride run tag @s add form_ride
-execute if entity @s[advancements={tokudata:hooks/transform=true}] as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/rider_cards/attackride if items entity @s contents #kamenridercraft:gear/ability_items/decade run tag @s add attack_ride
-execute if score @s toku.form1 matches 3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/rider_cards/final_kamenride if items entity @s contents #kamenridercraft:gear/ability_items/decade run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 2..3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:den_o_chou_climax_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 2..3 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kuuga_rising_ultimate_card run tag @s add final_kamen_ride
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:decade_ooo_armor_card run tag @s add final_form_ride
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:k_touch_21 run tag @s add valid
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:k_touch_21 run tag @s add k-touch
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/rider_cards/kamenride if items entity @s contents #kamenridercraft:gear/form_items/neo_decade run tag @s add kamen_ride
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] unless data entity @s Thrower if items entity @s contents kamenridercraft:decade_card run tag @s remove kamen_ride
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] unless data entity @s Thrower if items entity @s contents kamenridercraft:diend_card run tag @s remove kamen_ride
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/rider_cards/formride run tag @s add form_ride
+execute if entity @s[advancements={tokudata:hooks/transform=true}] as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/rider_cards/attackride if items entity @s contents #kamenridercraft:gear/ability_items/decade run tag @s add attack_ride
+execute if score @s toku.form1 matches 3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/rider_cards/final_kamenride if items entity @s contents #kamenridercraft:gear/ability_items/decade run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 2..3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:den_o_chou_climax_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 2..3 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:kuuga_rising_ultimate_card run tag @s add final_kamen_ride
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:decade_ooo_armor_card run tag @s add final_form_ride
 execute as @n[type=item,distance=..5,tag=final_kamen_ride] run tag @s add valid
 execute as @n[type=item,distance=..5,tag=kamen_ride] run tag @s add valid
 execute as @n[type=item,distance=..5,tag=form_ride] run tag @s add valid
@@ -43,7 +43,7 @@ execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:w_xtreme_card run function krc_snd:play_global {name:"kamenridercraft:k-touch_double",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:w_xtreme_card run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.double","color":"green"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:ooo_putotyra_card run function krc_snd:play_global {name:"kamenridercraft:k-touch_ooo",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:ooo_putotyra_card run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
+execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:ooo_putotyra_card run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:fourze_cosmic_card run function krc_snd:play_global {name:"kamenridercraft:k-touch_fourze",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:fourze_cosmic_card run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.fourze","color":"gold"}
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:wizard_infinity_card run function krc_snd:play_global {name:"kamenridercraft:k-touch_wizard",scope:"henshin_snd"}
@@ -64,12 +64,12 @@ execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 1 if items entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] contents kamenridercraft:zero_two_card run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.zero-one","color":"green"}
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=final_kamen_ride] run scoreboard players set @s krc.henshin-stage 13
 execute if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run function krc_snd:play_global {name:"kamenridercraft:decadriver",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run function krc_snd:play_global {name:"kamenridercraft:k-touch_21_start",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 1 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.k-touch_21","color":"#ec008c"}
-execute if score @s krc.henshin-stage matches 1 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run scoreboard players add @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=1},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run function krc_snd:play_global {name:"kamenridercraft:k-touch_21_start",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=1},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.k-touch_21","color":"#ec008c"}
+execute if entity @s[scores={krc.henshin-stage=1},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run scoreboard players add @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run function krc_snd:play_global {name:"kamenridercraft:decade_card_reveal",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.double","color":"green"}
-execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
+execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.fourze","color":"gold"}
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.wizard","color":"red"}
 execute if score @s krc.henshin-stage matches 6 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.decade.gaim","color":"gold"}
@@ -91,8 +91,8 @@ execute if score @s krc.henshin-stage matches 10 if entity @n[type=item,distance
 execute if score @s krc.henshin-stage matches 11 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run function krc_snd:play_global {name:"kamenridercraft:k-touch_zi-o",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 12 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run function krc_snd:play_global {name:"kamenridercraft:k-touch_zero-one",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 12 if entity @n[type=item,distance=..5,tag=valid,tag=k-touch] run advancement grant @s only krc_snd:henshin/decade/k-touch_standby 1
-execute if score @s krc.henshin-stage matches 3 unless predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run function krc_snd:play_global {name:"kamenridercraft:decade_card_flip",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 3 if predicate tokudata:sneaking if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run scoreboard players add @s krc.henshin-stage 1
+execute if entity @s[scores={krc.henshin-stage=3},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run function krc_snd:play_global {name:"kamenridercraft:decade_card_flip",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=3},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run scoreboard players add @s krc.henshin-stage 1
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run function krc_snd:play_global {name:"kamenridercraft:decade_card_loaded",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run advancement grant @s only krc_snd:henshin/decade/decadriver_standby 1
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=kamen_ride] run tag @s add kamen_ride
@@ -101,17 +101,17 @@ execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid,tag=final_form_ride] run tag @s add final_form_ride
 execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid,tag=!k-touch] run scoreboard players set @s krc.henshin-stage 13
 
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/decade/root
-execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:decadehead"}
-execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:decadetroso"}
-execute if score @s krc.henshin-stage matches 13 unless predicate tokudata:rider/heisei/decade_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:decadelegs"}
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove kamen_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove form_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove attack_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run tag @s remove final_form_ride
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:decadriver_standby
-execute if score @s krc.henshin-stage matches 13 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:k-touch_standby
+execute if score @s krc.henshin-stage matches 13 run advancement revoke @s from krc_snd:henshin/decade/root
+execute if entity @s[scores={krc.henshin-stage=13},predicate=!tokudata:rider/heisei/decade_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:decadehead"}
+execute if entity @s[scores={krc.henshin-stage=13},predicate=!tokudata:rider/heisei/decade_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:decadetroso"}
+execute if entity @s[scores={krc.henshin-stage=13},predicate=!tokudata:rider/heisei/decade_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:decadelegs"}
+execute if score @s krc.henshin-stage matches 13 run tag @s remove kamen_ride
+execute if score @s krc.henshin-stage matches 13 run tag @s remove form_ride
+execute if score @s krc.henshin-stage matches 13 run tag @s remove attack_ride
+execute if score @s krc.henshin-stage matches 13 run tag @s remove final_form_ride
+execute if score @s krc.henshin-stage matches 13 run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 13 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:decadriver_standby
+execute if score @s krc.henshin-stage matches 13 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:k-touch_standby
 execute if score @s krc.henshin-stage matches 13.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/decade/root

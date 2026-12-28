@@ -1,17 +1,17 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/form_items/legend run tag @s add valid
-execute if items entity @s weapon.offhand kamenridercraft:legend_ride_magnum as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #kamenridercraft:gear/ride_chemy_cards/legend_ride_magnum run tag @s add ride_magnum_card
-execute if score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents #krc_snd:legendary_legend_cards run tag @s remove valid
-execute if score @s krc.henshin-stage matches 3..4 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:legend_kamen_riser run tag @s add valid
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kiva_emperor_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:den_o_liner_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kabuto_hyper_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:armed_hibiki_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:blade_king_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:faiz_blaster_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:ryuki_survive_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:agito_shining_card run tag @s add final_kamen_ride
-execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:kuuga_ultimate_card run tag @s add final_kamen_ride
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/form_items/legend run tag @s add valid
+execute if items entity @s weapon.offhand kamenridercraft:legend_ride_magnum as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #kamenridercraft:gear/ride_chemy_cards/legend_ride_magnum run tag @s add ride_magnum_card
+execute if score @s krc.henshin-stage matches 3.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents #krc_snd:legendary_legend_cards run tag @s remove valid
+execute if score @s krc.henshin-stage matches 3..4 as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:legend_kamen_riser run tag @s add valid
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:kiva_emperor_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:den_o_liner_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:kabuto_hyper_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:armed_hibiki_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:blade_king_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:faiz_blaster_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:ryuki_survive_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:agito_shining_card run tag @s add final_kamen_ride
+execute if score @s toku.form1 matches 37 unless score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:kuuga_ultimate_card run tag @s add final_kamen_ride
 execute as @n[type=item,distance=..5,tag=ride_magnum_card] run tag @s add valid
 execute as @n[type=item,distance=..5,tag=final_kamen_ride] run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
@@ -100,8 +100,8 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=!ride_magnum_card] run function krc_snd:play_global {name:"kamenridercraft:decade_card_flip",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=valid,tag=ride_magnum_card] run function krc_snd:play_global {name:"kamenridercraft:legend_ride_magnum_card_out",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 2..4 if entity @n[type=item,distance=..5,tag=valid,tag=ride_magnum_card] run scoreboard players set @s krc.henshin-stage 5
-execute if score @s krc.henshin-stage matches 3 if score @s krc.configs.legend_type matches 0 unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:legendary_legend_cards run function krc_snd:play_global {name:"kamenridercraft:chemy_ride",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 3 if score @s krc.configs.legend_type matches 1 unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:legendary_legend_cards run function krc_snd:play_global {name:"kamenridercraft:legend_ride_kotodaman",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=3,krc.configs.legend_type=0}] unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:legendary_legend_cards run function krc_snd:play_global {name:"kamenridercraft:chemy_ride",scope:"henshin_snd"}
+execute if entity @s[scores={krc.henshin-stage=3,krc.configs.legend_type=1}] unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:legendary_legend_cards run function krc_snd:play_global {name:"kamenridercraft:legend_ride_kotodaman",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 3 unless items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:legendary_legend_cards run advancement grant @s only krc_snd:henshin/gotchard/legend_standby 1
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:legendary_legend_cards run function krc_snd:play_global {name:"kamenridercraft:final_chemy_ride",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 3 if items entity @n[type=item,distance=..5,tag=valid] contents #krc_snd:legendary_legend_cards run advancement grant @s only krc_snd:henshin/gotchard/legend_kamen_riser_standby 1
@@ -112,15 +112,15 @@ execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,dis
 execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:legend_kamen_riser run function krc_snd:play_global {name:"kamenridercraft:legend_kamen_riser_henshin_fire",scope:"henshin_snd"}
 execute if score @s krc.henshin-stage matches 4 if items entity @n[type=item,distance=..5,tag=valid] contents kamenridercraft:legend_kamen_riser run advancement grant @s only krc_snd:henshin/gotchard/legendary_legend_standby 1
 
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legendriver_standby
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legend_ride_magnum_standby
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legend_kamen_riser_standby_1
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legend_kamen_riser_standby_2
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/gotchard/root
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
-execute if score @s krc.henshin-stage matches 5 unless predicate tokudata:rider/reiwa/gotchard_armor if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
-execute if score @s krc.henshin-stage matches 5 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legendriver_standby
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legend_ride_magnum_standby
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legend_kamen_riser_standby_1
+execute if score @s krc.henshin-stage matches 5 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:legend_kamen_riser_standby_2
+execute if score @s krc.henshin-stage matches 5 run advancement revoke @s from krc_snd:henshin/gotchard/root
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:gotchard_head"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:gotchard_torso"}
+execute if entity @s[scores={krc.henshin-stage=5},predicate=!tokudata:rider/reiwa/gotchard_armor] run function krc_snd:drop/common/equip_armor {slot: "armor.legs", item: "kamenridercraft:gotchard_legs"}
+execute if score @s krc.henshin-stage matches 5 run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 5.. run scoreboard players reset @s krc.henshin-stage
 execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/gotchard/root

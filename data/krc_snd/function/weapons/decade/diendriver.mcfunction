@@ -1,5 +1,5 @@
-execute if data entity @n[type=arrow,distance=..2] {HasBeenShot:false,weapon:{id:"kamenridercraft:diendriver"}} run stopsound @a[scores={krc.configs.weapon_snd=1},distance=..50] player minecraft:entity.blaze.shoot
-execute if data entity @n[type=arrow,distance=..2] {HasBeenShot:false,weapon:{id:"kamenridercraft:diendriver"}} run playsound kamenridercraft:diendriver player @a[scores={krc.configs.weapon_snd=1}] ~ ~1 ~ 0.6
+execute if data entity @n[type=arrow,distance=..2,predicate=krc_snd:first_tick] {weapon:{id:"kamenridercraft:diendriver"}} run stopsound @a[scores={krc.configs.weapon_snd=1},distance=..50] player minecraft:entity.blaze.shoot
+execute if data entity @n[type=arrow,distance=..2,predicate=krc_snd:first_tick] {weapon:{id:"kamenridercraft:diendriver"}} run playsound kamenridercraft:diendriver player @a[scores={krc.configs.weapon_snd=1}] ~ ~1 ~ 0.6
 execute unless entity @n[type=arrow,distance=..2] if entity @n[type=kamenridercraft:rider_summon,tag=!sounded,distance=..2] run advancement revoke @s from krc_snd:henshin/decade/standby_root
 execute unless entity @n[type=arrow,distance=..2] if entity @n[type=kamenridercraft:rider_summon,tag=!sounded,distance=..2] run scoreboard players reset @s krc.henshin-stage
 execute unless entity @n[type=arrow,distance=..2] if entity @n[type=kamenridercraft:rider_summon,tag=!sounded,distance=..2] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:k-touch_standby

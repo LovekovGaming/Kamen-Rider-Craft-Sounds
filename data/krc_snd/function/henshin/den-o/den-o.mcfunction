@@ -45,6 +45,6 @@ execute if score @s toku.form1 matches 8 if score Form_Difference toku.form1 mat
 execute if score @s toku.form1 matches 9 run function krc_snd:play_global {name:"kamenridercraft:liner_form",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 9 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.den-o.liner_form"}
 execute if score @s toku.form1 matches 10 run function krc_snd:play_global {name:"kamenridercraft:pudding_form",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 10 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.den-o.pudding_1"}," "]
+execute if score @s toku.form1 matches 10 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.den-o.pudding_1"}," "]
 
 advancement grant @s only krc_snd:henshin/den-o/den-o_belt_off 1

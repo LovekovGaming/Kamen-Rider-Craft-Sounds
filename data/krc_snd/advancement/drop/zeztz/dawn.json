@@ -8,17 +8,20 @@
 		  {
 			"condition": "minecraft:any_of",
 			"terms": [
-			  {
-				"condition": "minecraft:entity_properties",
-				"entity": "this",
-				"predicate": {
-				  "equipment": {
-					"feet": {
-					  "items": "minecraft:air"
-					}
-				  }
-				}
-			  },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+			  "condition": "minecraft:entity_properties",
+			  "entity": "this",
+			  "predicate": {
+			    "equipment": {
+			      "feet": {
+			        "items": "#kamenridercraft:belts/zeztz_armor"
+			      }
+			    }
+			  }
+            }
+          },
 			  {
 				"condition": "minecraft:entity_properties",
 				"entity": "this",
@@ -33,21 +36,8 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:zeztz_head"
-				},
-				"chest": {
-				  "items": "kamenridercraft:zeztz_troso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:zeztz_legs"
-				}
-			  }
-			}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/zeztz_armor"
 		  }
 		]
 	  }

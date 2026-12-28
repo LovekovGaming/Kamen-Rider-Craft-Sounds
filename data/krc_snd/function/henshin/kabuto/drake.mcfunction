@@ -7,15 +7,15 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:zecter_flip
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:put_on
 
-execute if score @s[advancements={tokudata:hooks/transform=false}] toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:zecter_set",scope:"henshin_snd"}
-execute if score @s[advancements={tokudata:hooks/transform=false}] toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.henshin","color":"#0099FF"}
-execute if score @s[advancements={tokudata:hooks/transform=true}] toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:put_on",scope:"henshin_snd"}
-execute if score @s[advancements={tokudata:hooks/transform=true}] toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.put_on","color":"#0099FF"}
-execute if score @s[advancements={tokudata:hooks/transform=true}] toku.form1 matches 0 run advancement revoke @s only krc_snd:henshin/kabuto/drake_seq
-execute if score @s[advancements={tokudata:hooks/transform=false}] toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:zecter_set",scope:"henshin_snd"}
-execute if score @s[advancements={tokudata:hooks/transform=false}] toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.henshin","color":"#0099FF"}
-execute if score @s[advancements={tokudata:hooks/transform=false}] toku.form1 matches 1 run scoreboard players set @s krc.seq1 8
-execute if score @s[advancements={tokudata:hooks/transform=true}] toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:zecter_flip",scope:"henshin_snd"}
-execute if score @s[advancements={tokudata:hooks/transform=true}] toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.cast_off","color":"#0099FF"}
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=0}] run function krc_snd:play_global {name:"kamenridercraft:zecter_set",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=0}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.henshin","color":"#0099FF"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] run function krc_snd:play_global {name:"kamenridercraft:put_on",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.put_on","color":"#0099FF"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=0}] run advancement revoke @s only krc_snd:henshin/kabuto/drake_seq
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=1}] run function krc_snd:play_global {name:"kamenridercraft:zecter_set",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=1}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.henshin","color":"#0099FF"}
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=1}] run scoreboard players set @s krc.seq1 8
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=1}] run function krc_snd:play_global {name:"kamenridercraft:zecter_flip",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=1}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.kabuto.cast_off","color":"#0099FF"}
 
 # advancement grant @s only krc_snd:henshin/kabuto/thebee_zecter_off 1

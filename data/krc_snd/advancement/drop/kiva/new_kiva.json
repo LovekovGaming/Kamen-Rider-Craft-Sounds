@@ -33,25 +33,23 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:kivahead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:kivatroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:kivalegs"
-				},
-				"feet": {
-				  "items": "minecraft:air"
-				}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/kiva_armor"
+		  },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+			  "condition": "minecraft:entity_properties",
+			  "entity": "this",
+			  "predicate": {
+			    "equipment": {
+			      "feet": {
+			        "items": "#kamenridercraft:belts/kiva_armor"
+			      }
+			    }
 			  }
-			}
-		  }
+            }
+          }
 		]
 	  }
 	}

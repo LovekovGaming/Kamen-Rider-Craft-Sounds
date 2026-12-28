@@ -47,23 +47,10 @@
 				}
 			  }
 			},
-			{
-			  "condition": "minecraft:entity_properties",
-			  "entity": "this",
-			  "predicate": {
-				"equipment": {
-				  "head": {
-					"items": "kamenridercraft:saberhead"
-				  },
-				  "chest": {
-					"items": "kamenridercraft:sabertroso"
-				  },
-				  "legs": {
-					"items": "kamenridercraft:saberlegs"
-				  }
-				}
-			  }
-			}
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/saber_armor"
+		  }
 		  ]
 		}
 	  }

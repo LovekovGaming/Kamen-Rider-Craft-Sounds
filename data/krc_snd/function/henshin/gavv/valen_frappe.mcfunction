@@ -18,9 +18,9 @@ execute if score @s toku.form1 matches 0 unless score Form_Difference toku.form1
 execute if score @s toku.form1 matches 0 if score Form_Difference toku.form1 matches 1..4 run advancement revoke @s only krc_snd:henshin/gavv/valen_frappe_seq
 execute if score @s toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:punchingummy_valen",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 2 run function krc_snd:play_global {name:"kamenridercraft:kickingummy_valen",scope:"henshin_snd"}
-execute if score @s[advancements={krc_snd:flags/gavv/temporary={punchin_kickin=false}}] toku.form1 matches 3 if score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:punchingummy_valen",scope:"henshin_snd"}
-execute if score @s[advancements={krc_snd:flags/gavv/temporary={punchin_kickin=false}}] toku.form1 matches 3 if score Form_Difference toku.form1 matches -2 run function krc_snd:play_global {name:"kamenridercraft:kickingummy_valen",scope:"henshin_snd"}
-execute if score @s[advancements={krc_snd:flags/gavv/temporary={punchin_kickin=true}}] toku.form1 matches 3 run function krc_snd:play_global {name:"kamenridercraft:punchingummy_kickingummy_valen",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:flags/gavv/temporary={punchin_kickin=false}},scores={toku.form1=3}] if score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:punchingummy_valen",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:flags/gavv/temporary={punchin_kickin=false}},scores={toku.form1=3}] if score Form_Difference toku.form1 matches -2 run function krc_snd:play_global {name:"kamenridercraft:kickingummy_valen",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:flags/gavv/temporary={punchin_kickin=true}},scores={toku.form1=3}] run function krc_snd:play_global {name:"kamenridercraft:punchingummy_kickingummy_valen",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 4 run function krc_snd:play_global {name:"kamenridercraft:gurucan_valen",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 5 run function krc_snd:play_global {name:"kamenridercraft:parfait_mode",scope:"henshin_snd"}
 

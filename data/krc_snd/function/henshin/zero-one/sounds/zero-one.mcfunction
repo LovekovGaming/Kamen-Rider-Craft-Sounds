@@ -1,137 +1,137 @@
 advancement revoke @s only krc_snd:henshin/zero-one/zero-one_seq 2
 scoreboard players add @s krc.seq1 1
 
-execute if score @s toku.form1 matches 0..1 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:rising_hopper",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 0 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_1","color":"green"}
-execute if score @s toku.form1 matches 0 if score @s krc.seq1 matches 118 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_name","color":"green"}
-execute if score @s toku.form1 matches 1 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_1","color":"red"}
-execute if score @s toku.form1 matches 1 if score @s krc.seq1 matches 118 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_name","color":"red"}
-execute if score @s toku.form1 matches 0..1 if score @s krc.seq1 matches 118 run scoreboard players add @s krc.seq1 160
-execute if score @s toku.form1 matches 2 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:shining_hopper",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 2 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_hopper_1","color":"yellow"}
-execute if score @s toku.form1 matches 2 if score @s krc.seq1 matches 105 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_hopper_1","color":"yellow"}
-execute if score @s toku.form1 matches 2 if score @s krc.seq1 matches 147 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_hopper_name","color":"green"}
-execute if score @s toku.form1 matches 2 if score @s krc.seq1 matches 147 run scoreboard players add @s krc.seq1 132
-execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:shining_assault_hopper",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_1","color":"red"}
-execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 105 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_1","color":"red"}
-execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 145 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_1","color":"red"}
-execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 177 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_name","color":"green"}
-execute if score @s toku.form1 matches 3 if score @s krc.seq1 matches 182 run scoreboard players add @s krc.seq1 65
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 66 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.metalcluster_hopper_1","color":"green"}
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 106 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.metalcluster_hopper_1","color":"green"}
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 169 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.metalcluster_hopper_name"}
-execute if score @s toku.form1 matches 4 if score @s krc.seq1 matches 169 run scoreboard players add @s krc.seq1 70
+execute if entity @s[scores={toku.form1=0..1,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:rising_hopper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_1","color":"green"}
+execute if entity @s[scores={toku.form1=0,krc.seq1=118}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_name","color":"green"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_1","color":"red"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=118}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_name","color":"red"}
+execute if entity @s[scores={toku.form1=0..1,krc.seq1=118}] run scoreboard players add @s krc.seq1 160
+execute if entity @s[scores={toku.form1=2,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:shining_hopper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=2,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_hopper_1","color":"yellow"}
+execute if entity @s[scores={toku.form1=2,krc.seq1=105}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_hopper_1","color":"yellow"}
+execute if entity @s[scores={toku.form1=2,krc.seq1=147}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_hopper_name","color":"green"}
+execute if entity @s[scores={toku.form1=2,krc.seq1=147}] run scoreboard players add @s krc.seq1 132
+execute if entity @s[scores={toku.form1=3,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:shining_assault_hopper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=3,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_1","color":"red"}
+execute if entity @s[scores={toku.form1=3,krc.seq1=105}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_1","color":"red"}
+execute if entity @s[scores={toku.form1=3,krc.seq1=145}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_1","color":"red"}
+execute if entity @s[scores={toku.form1=3,krc.seq1=177}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shining_assault_hopper_name","color":"green"}
+execute if entity @s[scores={toku.form1=3,krc.seq1=182}] run scoreboard players add @s krc.seq1 65
+execute if entity @s[scores={toku.form1=4,krc.seq1=66}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.metalcluster_hopper_1","color":"green"}
+execute if entity @s[scores={toku.form1=4,krc.seq1=106}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.metalcluster_hopper_1","color":"green"}
+execute if entity @s[scores={toku.form1=4,krc.seq1=169}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.metalcluster_hopper_name"}
+execute if entity @s[scores={toku.form1=4,krc.seq1=169}] run scoreboard players add @s krc.seq1 70
 
-execute if score @s toku.form1 matches 5 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:realizing_hopper",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 5 if score @s krc.seq1 matches 89 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.realizing_hopper_1","color":"green"}
-execute if score @s toku.form1 matches 5 if score @s krc.seq1 matches 136 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.realizing_hopper_name","color":"yellow"}
-execute if score @s toku.form1 matches 5 if score @s krc.seq1 matches 136 run scoreboard players add @s krc.seq1 129
-execute if score @s toku.form1 matches 6 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:hellrising_hopper",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 6 if score @s krc.seq1 matches 91 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hellrise_1","color":"dark_red"}
-execute if score @s toku.form1 matches 6 if score @s krc.seq1 matches 192 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hellrise_name","color":"dark_red"}
-execute if score @s toku.form1 matches 6 if score @s krc.seq1 matches 192 run scoreboard players add @s krc.seq1 45
+execute if entity @s[scores={toku.form1=5,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:realizing_hopper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=5,krc.seq1=89}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.realizing_hopper_1","color":"green"}
+execute if entity @s[scores={toku.form1=5,krc.seq1=136}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.realizing_hopper_name","color":"yellow"}
+execute if entity @s[scores={toku.form1=5,krc.seq1=136}] run scoreboard players add @s krc.seq1 129
+execute if entity @s[scores={toku.form1=6,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:hellrising_hopper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=6,krc.seq1=91}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hellrise_1","color":"dark_red"}
+execute if entity @s[scores={toku.form1=6,krc.seq1=192}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hellrise_name","color":"dark_red"}
+execute if entity @s[scores={toku.form1=6,krc.seq1=192}] run scoreboard players add @s krc.seq1 45
 
-execute if score @s toku.form1 matches 7 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:biting_shark",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 7 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.biting_shark_1","color":"aqua"}
-execute if score @s toku.form1 matches 7 if score @s krc.seq1 matches 118 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.biting_shark_name","color":"aqua"}
-execute if score @s toku.form1 matches 7 if score @s krc.seq1 matches 118 run scoreboard players add @s krc.seq1 158
-execute if score @s toku.form1 matches 8 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:flaming_tiger",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 8 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flaming_tiger_1","color":"red"}
-execute if score @s toku.form1 matches 8 if score @s krc.seq1 matches 122 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flaming_tiger_name","color":"red"}
-execute if score @s toku.form1 matches 8 if score @s krc.seq1 matches 122 run scoreboard players add @s krc.seq1 141
-execute if score @s toku.form1 matches 9 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:freezing_bear",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 9 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.freezing_bear_1","color":"blue"}
-execute if score @s toku.form1 matches 9 if score @s krc.seq1 matches 146 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.freezing_bear_name","color":"blue"}
-execute if score @s toku.form1 matches 9 if score @s krc.seq1 matches 146 run scoreboard players add @s krc.seq1 135
-execute if score @s toku.form1 matches 10 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:breaking_mammoth",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 10 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.breaking_mammoth_1","color":"gray"}
-execute if score @s toku.form1 matches 10 if score @s krc.seq1 matches 147 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.breaking_mammoth_name","color":"gray"}
-execute if score @s toku.form1 matches 10 if score @s krc.seq1 matches 147 run scoreboard players add @s krc.seq1 143
-execute if score @s toku.form1 matches 11 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:sparking_giraffe",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 11 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sparking_giraffe_1","color":"gold"}
-execute if score @s toku.form1 matches 11 if score @s krc.seq1 matches 163 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sparking_giraffe_name","color":"gold"}
-execute if score @s toku.form1 matches 11 if score @s krc.seq1 matches 163 run scoreboard players add @s krc.seq1 114
-execute if score @s toku.form1 matches 12 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:amazing_hercules",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 12 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_hercules_1","color":"green"}
-execute if score @s toku.form1 matches 12 if score @s krc.seq1 matches 119 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_hercules_name","color":"green"}
-execute if score @s toku.form1 matches 12 if score @s krc.seq1 matches 119 run scoreboard players add @s krc.seq1 126
-execute if score @s toku.form1 matches 13 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:crushing_buffalo",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 13 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.crushing_buffalo_1","color":"red"}
-execute if score @s toku.form1 matches 13 if score @s krc.seq1 matches 132 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.crushing_buffalo_name","color":"red"}
-execute if score @s toku.form1 matches 13 if score @s krc.seq1 matches 132 run scoreboard players add @s krc.seq1 93
-execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:exciting_stag",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.exciting_stag_1","color":"gold"}
-execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 173 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.exciting_stag_name","color":"gold"}
-execute if score @s toku.form1 matches 14 if score @s krc.seq1 matches 173 run scoreboard players add @s krc.seq1 112
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:gatling_hedgehog",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.gatling_hedgehog_1","color":"green"}
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 153 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.gatling_hedgehog_name","color":"green"}
-execute if score @s toku.form1 matches 15 if score @s krc.seq1 matches 153 run scoreboard players add @s krc.seq1 133
-execute if score @s toku.form1 matches 16 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:trapping_spider",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 16 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.trapping_spider_1","color":"light_purple"}
-execute if score @s toku.form1 matches 16 if score @s krc.seq1 matches 143 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.trapping_spider_name","color":"light_purple"}
-execute if score @s toku.form1 matches 16 if score @s krc.seq1 matches 143 run scoreboard players add @s krc.seq1 138
-execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:storming_penguin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.storming_penguin_1","color":"aqua"}
-execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 172 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.storming_penguin_name","color":"aqua"}
-execute if score @s toku.form1 matches 17 if score @s krc.seq1 matches 172 run scoreboard players add @s krc.seq1 117
-execute if score @s toku.form1 matches 18 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:hopping_kangaroo",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 18 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hopping_kangaroo_1","color":"aqua"}
-execute if score @s toku.form1 matches 18 if score @s krc.seq1 matches 144 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hopping_kangaroo_name","color":"aqua"}
-execute if score @s toku.form1 matches 18 if score @s krc.seq1 matches 144 run scoreboard players add @s krc.seq1 144
-execute if score @s toku.form1 matches 19 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:splashing_whale",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 19 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.splashing_whale_1","color":"blue"}
-execute if score @s toku.form1 matches 19 if score @s krc.seq1 matches 161 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.splashing_whale_name","color":"blue"}
-execute if score @s toku.form1 matches 19 if score @s krc.seq1 matches 161 run scoreboard players add @s krc.seq1 111
-execute if score @s toku.form1 matches 20 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:dynamaiting_lion",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 20 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.dynamaiting_lion_1","color":"red"}
-execute if score @s toku.form1 matches 20 if score @s krc.seq1 matches 167 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.dynamaiting_lion_name","color":"red"}
-execute if score @s toku.form1 matches 20 if score @s krc.seq1 matches 167 run scoreboard players add @s krc.seq1 118
-execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:scouting_panda",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.scouting_panda_1"}
-execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 183 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.scouting_panda_name"}
-execute if score @s toku.form1 matches 21 if score @s krc.seq1 matches 183 run scoreboard players add @s krc.seq1 108
-execute if score @s toku.form1 matches 22 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:invading_horseshoe_crab",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 22 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.invading_horseshoe_crab_1","color":"gray"}
-execute if score @s toku.form1 matches 22 if score @s krc.seq1 matches 145 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.invading_horseshoe_crab_name","color":"gray"}
-execute if score @s toku.form1 matches 22 if score @s krc.seq1 matches 145 run scoreboard players add @s krc.seq1 120
-execute if score @s toku.form1 matches 23 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:shooting_wolf",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 23 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shooting_wolf_1","color":"blue"}
-execute if score @s toku.form1 matches 23 if score @s krc.seq1 matches 146 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shooting_wolf_name","color":"blue"}
-execute if score @s toku.form1 matches 23 if score @s krc.seq1 matches 146 run scoreboard players add @s krc.seq1 136
-execute if score @s toku.form1 matches 24 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:punching_kong",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 24 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.punching_kong_1","color":"dark_gray"}
-execute if score @s toku.form1 matches 24 if score @s krc.seq1 matches 154 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.punching_kong_name","color":"dark_gray"}
-execute if score @s toku.form1 matches 24 if score @s krc.seq1 matches 154 run scoreboard players add @s krc.seq1 127
-execute if score @s toku.form1 matches 25 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:rushing_cheetah",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 25 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rushing_cheetah_1","color":"gold"}
-execute if score @s toku.form1 matches 25 if score @s krc.seq1 matches 139 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rushing_cheetah_name","color":"gold"}
-execute if score @s toku.form1 matches 25 if score @s krc.seq1 matches 139 run scoreboard players add @s krc.seq1 137
-execute if score @s toku.form1 matches 26 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:lightning_hornet",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 26 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.lightning_hornet_1","color":"yellow"}
-execute if score @s toku.form1 matches 26 if score @s krc.seq1 matches 155 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.lightning_hornet_name","color":"yellow"}
-execute if score @s toku.form1 matches 26 if score @s krc.seq1 matches 155 run scoreboard players add @s krc.seq1 109
-execute if score @s toku.form1 matches 27 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:fighting_jackal",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 27 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.fighting_jackal_1","color":"gold"}
-execute if score @s toku.form1 matches 27 if score @s krc.seq1 matches 159 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.fighting_jackal_name","color":"gold"}
-execute if score @s toku.form1 matches 27 if score @s krc.seq1 matches 159 run scoreboard players add @s krc.seq1 119
-execute if score @s toku.form1 matches 28 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:sting_scorpion",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 28 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sting_scorpion_1","color":"dark_purple"}
-execute if score @s toku.form1 matches 28 if score @s krc.seq1 matches 159 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sting_scorpion_name","color":"dark_purple"}
-execute if score @s toku.form1 matches 28 if score @s krc.seq1 matches 159 run scoreboard players add @s krc.seq1 130
-execute if score @s toku.form1 matches 29 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:flying_falcon",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 29 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flying_falcon_1","color":"light_purple"}
-execute if score @s toku.form1 matches 29 if score @s krc.seq1 matches 140 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flying_falcon_name","color":"light_purple"}
-execute if score @s toku.form1 matches 29 if score @s krc.seq1 matches 140 run scoreboard players add @s krc.seq1 143
-execute if score @s toku.form1 matches 30 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:burning_falcon",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 30 if score @s krc.seq1 matches 65 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.burning_falcon_1","color":"red"}
-execute if score @s toku.form1 matches 30 if score @s krc.seq1 matches 178 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.burning_falcon_name","color":"red"}
-execute if score @s toku.form1 matches 30 if score @s krc.seq1 matches 178 run scoreboard players add @s krc.seq1 95
-execute if score @s toku.form1 matches 31 if score @s krc.seq1 matches 65 run function krc_snd:play_global {name:"kamenridercraft:thouser_henshin",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 31 if score @s krc.seq1 matches 102 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_caucasus_1","color":"#9522ff"}
-execute if score @s toku.form1 matches 31 if score @s krc.seq1 matches 142 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_caucasus_1","color":"#9522ff"}
-execute if score @s toku.form1 matches 31 if score @s krc.seq1 matches 142 run scoreboard players add @s krc.seq1 121
+execute if entity @s[scores={toku.form1=7,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:biting_shark",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=7,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.biting_shark_1","color":"aqua"}
+execute if entity @s[scores={toku.form1=7,krc.seq1=118}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.biting_shark_name","color":"aqua"}
+execute if entity @s[scores={toku.form1=7,krc.seq1=118}] run scoreboard players add @s krc.seq1 158
+execute if entity @s[scores={toku.form1=8,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:flaming_tiger",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=8,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flaming_tiger_1","color":"red"}
+execute if entity @s[scores={toku.form1=8,krc.seq1=122}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flaming_tiger_name","color":"red"}
+execute if entity @s[scores={toku.form1=8,krc.seq1=122}] run scoreboard players add @s krc.seq1 141
+execute if entity @s[scores={toku.form1=9,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:freezing_bear",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=9,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.freezing_bear_1","color":"blue"}
+execute if entity @s[scores={toku.form1=9,krc.seq1=146}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.freezing_bear_name","color":"blue"}
+execute if entity @s[scores={toku.form1=9,krc.seq1=146}] run scoreboard players add @s krc.seq1 135
+execute if entity @s[scores={toku.form1=10,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:breaking_mammoth",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=10,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.breaking_mammoth_1","color":"gray"}
+execute if entity @s[scores={toku.form1=10,krc.seq1=147}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.breaking_mammoth_name","color":"gray"}
+execute if entity @s[scores={toku.form1=10,krc.seq1=147}] run scoreboard players add @s krc.seq1 143
+execute if entity @s[scores={toku.form1=11,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:sparking_giraffe",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=11,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sparking_giraffe_1","color":"gold"}
+execute if entity @s[scores={toku.form1=11,krc.seq1=163}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sparking_giraffe_name","color":"gold"}
+execute if entity @s[scores={toku.form1=11,krc.seq1=163}] run scoreboard players add @s krc.seq1 114
+execute if entity @s[scores={toku.form1=12,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:amazing_hercules",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=12,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_hercules_1","color":"green"}
+execute if entity @s[scores={toku.form1=12,krc.seq1=119}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_hercules_name","color":"green"}
+execute if entity @s[scores={toku.form1=12,krc.seq1=119}] run scoreboard players add @s krc.seq1 126
+execute if entity @s[scores={toku.form1=13,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:crushing_buffalo",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=13,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.crushing_buffalo_1","color":"red"}
+execute if entity @s[scores={toku.form1=13,krc.seq1=132}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.crushing_buffalo_name","color":"red"}
+execute if entity @s[scores={toku.form1=13,krc.seq1=132}] run scoreboard players add @s krc.seq1 93
+execute if entity @s[scores={toku.form1=14,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:exciting_stag",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=14,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.exciting_stag_1","color":"gold"}
+execute if entity @s[scores={toku.form1=14,krc.seq1=173}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.exciting_stag_name","color":"gold"}
+execute if entity @s[scores={toku.form1=14,krc.seq1=173}] run scoreboard players add @s krc.seq1 112
+execute if entity @s[scores={toku.form1=15,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:gatling_hedgehog",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=15,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.gatling_hedgehog_1","color":"green"}
+execute if entity @s[scores={toku.form1=15,krc.seq1=153}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.gatling_hedgehog_name","color":"green"}
+execute if entity @s[scores={toku.form1=15,krc.seq1=153}] run scoreboard players add @s krc.seq1 133
+execute if entity @s[scores={toku.form1=16,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:trapping_spider",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=16,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.trapping_spider_1","color":"light_purple"}
+execute if entity @s[scores={toku.form1=16,krc.seq1=143}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.trapping_spider_name","color":"light_purple"}
+execute if entity @s[scores={toku.form1=16,krc.seq1=143}] run scoreboard players add @s krc.seq1 138
+execute if entity @s[scores={toku.form1=17,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:storming_penguin",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=17,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.storming_penguin_1","color":"aqua"}
+execute if entity @s[scores={toku.form1=17,krc.seq1=172}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.storming_penguin_name","color":"aqua"}
+execute if entity @s[scores={toku.form1=17,krc.seq1=172}] run scoreboard players add @s krc.seq1 117
+execute if entity @s[scores={toku.form1=18,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:hopping_kangaroo",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=18,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hopping_kangaroo_1","color":"aqua"}
+execute if entity @s[scores={toku.form1=18,krc.seq1=144}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.hopping_kangaroo_name","color":"aqua"}
+execute if entity @s[scores={toku.form1=18,krc.seq1=144}] run scoreboard players add @s krc.seq1 144
+execute if entity @s[scores={toku.form1=19,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:splashing_whale",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=19,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.splashing_whale_1","color":"blue"}
+execute if entity @s[scores={toku.form1=19,krc.seq1=161}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.splashing_whale_name","color":"blue"}
+execute if entity @s[scores={toku.form1=19,krc.seq1=161}] run scoreboard players add @s krc.seq1 111
+execute if entity @s[scores={toku.form1=20,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:dynamaiting_lion",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=20,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.dynamaiting_lion_1","color":"red"}
+execute if entity @s[scores={toku.form1=20,krc.seq1=167}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.dynamaiting_lion_name","color":"red"}
+execute if entity @s[scores={toku.form1=20,krc.seq1=167}] run scoreboard players add @s krc.seq1 118
+execute if entity @s[scores={toku.form1=21,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:scouting_panda",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=21,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.scouting_panda_1"}
+execute if entity @s[scores={toku.form1=21,krc.seq1=183}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.scouting_panda_name"}
+execute if entity @s[scores={toku.form1=21,krc.seq1=183}] run scoreboard players add @s krc.seq1 108
+execute if entity @s[scores={toku.form1=22,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:invading_horseshoe_crab",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=22,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.invading_horseshoe_crab_1","color":"gray"}
+execute if entity @s[scores={toku.form1=22,krc.seq1=145}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.invading_horseshoe_crab_name","color":"gray"}
+execute if entity @s[scores={toku.form1=22,krc.seq1=145}] run scoreboard players add @s krc.seq1 120
+execute if entity @s[scores={toku.form1=23,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:shooting_wolf",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=23,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shooting_wolf_1","color":"blue"}
+execute if entity @s[scores={toku.form1=23,krc.seq1=146}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.shooting_wolf_name","color":"blue"}
+execute if entity @s[scores={toku.form1=23,krc.seq1=146}] run scoreboard players add @s krc.seq1 136
+execute if entity @s[scores={toku.form1=24,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:punching_kong",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=24,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.punching_kong_1","color":"dark_gray"}
+execute if entity @s[scores={toku.form1=24,krc.seq1=154}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.punching_kong_name","color":"dark_gray"}
+execute if entity @s[scores={toku.form1=24,krc.seq1=154}] run scoreboard players add @s krc.seq1 127
+execute if entity @s[scores={toku.form1=25,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:rushing_cheetah",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=25,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rushing_cheetah_1","color":"gold"}
+execute if entity @s[scores={toku.form1=25,krc.seq1=139}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rushing_cheetah_name","color":"gold"}
+execute if entity @s[scores={toku.form1=25,krc.seq1=139}] run scoreboard players add @s krc.seq1 137
+execute if entity @s[scores={toku.form1=26,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:lightning_hornet",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=26,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.lightning_hornet_1","color":"yellow"}
+execute if entity @s[scores={toku.form1=26,krc.seq1=155}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.lightning_hornet_name","color":"yellow"}
+execute if entity @s[scores={toku.form1=26,krc.seq1=155}] run scoreboard players add @s krc.seq1 109
+execute if entity @s[scores={toku.form1=27,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:fighting_jackal",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=27,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.fighting_jackal_1","color":"gold"}
+execute if entity @s[scores={toku.form1=27,krc.seq1=159}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.fighting_jackal_name","color":"gold"}
+execute if entity @s[scores={toku.form1=27,krc.seq1=159}] run scoreboard players add @s krc.seq1 119
+execute if entity @s[scores={toku.form1=28,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:sting_scorpion",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=28,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sting_scorpion_1","color":"dark_purple"}
+execute if entity @s[scores={toku.form1=28,krc.seq1=159}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.sting_scorpion_name","color":"dark_purple"}
+execute if entity @s[scores={toku.form1=28,krc.seq1=159}] run scoreboard players add @s krc.seq1 130
+execute if entity @s[scores={toku.form1=29,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:flying_falcon",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=29,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flying_falcon_1","color":"light_purple"}
+execute if entity @s[scores={toku.form1=29,krc.seq1=140}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.flying_falcon_name","color":"light_purple"}
+execute if entity @s[scores={toku.form1=29,krc.seq1=140}] run scoreboard players add @s krc.seq1 143
+execute if entity @s[scores={toku.form1=30,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:burning_falcon",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=30,krc.seq1=65}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.burning_falcon_1","color":"red"}
+execute if entity @s[scores={toku.form1=30,krc.seq1=178}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.burning_falcon_name","color":"red"}
+execute if entity @s[scores={toku.form1=30,krc.seq1=178}] run scoreboard players add @s krc.seq1 95
+execute if entity @s[scores={toku.form1=31,krc.seq1=65}] run function krc_snd:play_global {name:"kamenridercraft:thouser_henshin",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=31,krc.seq1=102}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_caucasus_1","color":"#9522ff"}
+execute if entity @s[scores={toku.form1=31,krc.seq1=142}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.amazing_caucasus_1","color":"#9522ff"}
+execute if entity @s[scores={toku.form1=31,krc.seq1=142}] run scoreboard players add @s krc.seq1 121
 
 execute if score @s krc.seq1 matches ..333 run return 0
 execute if score @s toku.form1 matches 0..1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zero-one.rising_hopper_end","color":"gray"}

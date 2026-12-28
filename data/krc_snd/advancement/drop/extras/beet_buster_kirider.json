@@ -33,19 +33,14 @@
 			]
 		  },
 		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:sentai/heisei/go-busters_armor"
+		  },
+		  {
 			"condition": "minecraft:entity_properties",
 			"entity": "this",
 			"predicate": {
 		  "equipment": {
-			"head": {
-			  "items": "supersentaicraft:go_busters_head"
-			},
-			"chest": {
-			  "items": "supersentaicraft:go_busters_torso"
-			},
-			"legs": {
-			  "items": "supersentaicraft:go_busters_legs"
-			},
 			"feet": {
 			  "items": "supersentaicraft:beet_morphin_blaster"
 			}

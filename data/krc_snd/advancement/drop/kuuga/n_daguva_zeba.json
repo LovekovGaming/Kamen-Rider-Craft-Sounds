@@ -33,25 +33,23 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:kuugahead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:kuugatroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:kuugalegs"
-				},
-				"feet": {
-				  "items": "minecraft:air"
-				}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/kuuga_armor"
+		  },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+			  "condition": "minecraft:entity_properties",
+			  "entity": "this",
+			  "predicate": {
+			    "equipment": {
+			      "feet": {
+			        "items": "#kamenridercraft:belts/kuuga_armor"
+			      }
+			    }
 			  }
-			}
-		  }
+            }
+          }
 		]
 	  }
 	}

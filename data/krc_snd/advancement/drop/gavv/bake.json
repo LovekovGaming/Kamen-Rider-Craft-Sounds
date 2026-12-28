@@ -5,24 +5,22 @@
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/gavv_armor"
+		  },
           {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "equipment": {
-                "head": {
-                  "items": "kamenridercraft:gavv_head"
-                },
-                "chest": {
-                  "items": "kamenridercraft:gavv_troso"
-                },
-                "legs": {
-                  "items": "kamenridercraft:gavv_legs"
-                },
-                "feet": {
-                  "items": "minecraft:air"
-                }
-              }
+            "condition": "minecraft:inverted",
+            "term": {
+			  "condition": "minecraft:entity_properties",
+			  "entity": "this",
+			  "predicate": {
+			    "equipment": {
+			      "feet": {
+			        "items": "#kamenridercraft:belts/gavv_armor"
+			      }
+			    }
+			  }
             }
           }
         ]

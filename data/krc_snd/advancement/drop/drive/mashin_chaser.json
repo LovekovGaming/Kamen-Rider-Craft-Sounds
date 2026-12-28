@@ -36,21 +36,8 @@
 			]
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:drive_head"
-				},
-				"chest": {
-				  "items": "kamenridercraft:drive_troso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:drive_legs"
-				}
-			  }
-			}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/drive_armor"
 		  }
 		]
 	  }

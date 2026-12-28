@@ -6,25 +6,23 @@
 	  "conditions": {
 		"player": [
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:den_ohead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:den_otroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:den_olegs"
-				},
-				"feet": {
-				  "items": "minecraft:air"
-				}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/den-o_armor"
+		  },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+			  "condition": "minecraft:entity_properties",
+			  "entity": "this",
+			  "predicate": {
+			    "equipment": {
+			      "feet": {
+			        "items": "#kamenridercraft:belts/den-o_armor"
+			      }
+			    }
 			  }
-			}
-		  }
+            }
+          }
 		]
 	  }
 	}

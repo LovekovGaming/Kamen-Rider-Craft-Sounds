@@ -4,27 +4,28 @@
     "1": {
       "trigger": "minecraft:summoned_entity",
       "conditions": {
-        "player": {
-          "equipment": {
-            "head": {
-              "items": "kamenridercraft:gotchard_head"
-            },
-            "chest": {
-              "items": "kamenridercraft:gotchard_torso"
-            },
-            "legs": {
-              "items": "kamenridercraft:gotchard_legs"
-            },
-            "feet": {
+        "player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/gotchard_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
               "items": "kamenridercraft:gotchardriver",
               "predicates": {
                 "minecraft:custom_data": {
                   "slot_tex1": "kamenridercraft:nijigon_ride_chemy_card_extra"
                 }
               }
-            }
-          }
-        },
+				}
+			  }
+			}
+		  }
+		],
         "entity": {
           "type": "kamenridercraft:rider_summon"
         }

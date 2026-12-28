@@ -1,10 +1,10 @@
 advancement revoke @s only krc_snd:henshin/revice/evil_seq 2
 scoreboard players add @s krc.seq1 1
 
-execute if score @s krc.seq1 matches 75 if score @s toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.bat_evil_1"}
-execute if score @s krc.seq1 matches 126 if score @s toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:bat_name",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 84 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.jackal_evil_1"}
-execute if score @s krc.seq1 matches 136 if score @s toku.form1 matches 1 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.jackal_evil_2"}
+execute if entity @s[scores={toku.form1=0,krc.seq1=75}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.bat_evil_1"}
+execute if entity @s[scores={toku.form1=0,krc.seq1=126}] run function krc_snd:play_global {name:"kamenridercraft:bat_name",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=84}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.jackal_evil_1"}
+execute if entity @s[scores={toku.form1=1,krc.seq1=136}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.jackal_evil_2"}
 
 execute if score @s krc.seq1 matches ..171 run return 0 
 execute if score @s toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.bat_evil_2"}

@@ -1,0 +1,10 @@
+{
+  "condition": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "flags": {
+      "is_on_ground": false
+    },
+    "periodic_tick": 2147483647
+  }
+}

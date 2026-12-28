@@ -11,9 +11,9 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 
 execute if score @s toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:saikou_hakkou",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 0 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.saber.saikou_hakkou","color":"yellow"}
-execute if score @s toku.form1 matches 1 if entity @s[advancements={tokudata:hooks/transform=false}] run function krc_snd:play_global {name:"kamenridercraft:saikou_hakkou",scope:"henshin_snd"}
-execute if score @s toku.form1 matches 1 if entity @s[advancements={tokudata:hooks/transform=false}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.saber.saikou_hakkou","color":"yellow"}
-execute if score @s toku.form1 matches 1 unless entity @s[advancements={tokudata:hooks/transform=false}] run scoreboard players set @s krc.seq1 64
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=1}] run function krc_snd:play_global {name:"kamenridercraft:saikou_hakkou",scope:"henshin_snd"}
+execute if entity @s[advancements={tokudata:hooks/transform=false},scores={toku.form1=1}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.saber.saikou_hakkou","color":"yellow"}
+execute if entity @s[advancements={tokudata:hooks/transform=true},scores={toku.form1=1}] run scoreboard players set @s krc.seq1 64
 execute if score @s toku.form1 matches 2 run function krc_snd:play_global {name:"kamenridercraft:x-swordman",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 3 run function krc_snd:play_global {name:"kamenridercraft:x-swordman_powerful",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 4 run function krc_snd:play_global {name:"kamenridercraft:x-swordman_wonderful",scope:"henshin_snd"}

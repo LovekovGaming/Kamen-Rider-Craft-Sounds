@@ -9,10 +9,10 @@ execute if score Form_Difference toku.form3 matches 1 run tag @s remove crane_ar
 execute if score Form_Difference toku.form4 matches 1 run tag @s remove cutter_wing
 execute unless score Form_Difference toku.form2 matches 1 unless score Form_Difference toku.form3 matches 1 unless score Form_Difference toku.form4 matches 1 run advancement grant @s only krc_snd:henshin/ooo/birth_seq 1
 execute unless score Form_Difference toku.form2 matches 1 unless score Form_Difference toku.form3 matches 1 unless score Form_Difference toku.form4 matches 1 run function krc_snd:play_global {name:"kamenridercraft:birth_knob_turn",scope:"henshin_snd"}
-execute unless entity @s[advancements={tokudata:hooks/transform=false}] run tag @s add birth_claws
-execute unless entity @s[advancements={tokudata:hooks/transform=false}] if score Form_Difference toku.form2 matches -1 run tag @s add breast_cannon
-execute unless entity @s[advancements={tokudata:hooks/transform=false}] if score Form_Difference toku.form3 matches -1 run tag @s add crane_arm
-execute unless entity @s[advancements={tokudata:hooks/transform=false}] if score Form_Difference toku.form4 matches -1 run tag @s add cutter_wing
+execute if entity @s[advancements={tokudata:hooks/transform=true}] run tag @s add birth_claws
+execute if entity @s[advancements={tokudata:hooks/transform=true}] if score Form_Difference toku.form2 matches -1 run tag @s add breast_cannon
+execute if entity @s[advancements={tokudata:hooks/transform=true}] if score Form_Difference toku.form3 matches -1 run tag @s add crane_arm
+execute if entity @s[advancements={tokudata:hooks/transform=true}] if score Form_Difference toku.form4 matches -1 run tag @s add cutter_wing
 
 execute if entity @s[advancements={tokudata:hooks/transform=false}] run function krc_snd:play_global {name:"kamenridercraft:birth_knob_turn",scope:"henshin_snd"}
 

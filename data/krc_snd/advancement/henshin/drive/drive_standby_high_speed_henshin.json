@@ -21,15 +21,6 @@
 				}
 			  },
 			  "equipment": {
-				"head": {
-				  "items": "minecraft:air"
-				},
-				"chest": {
-				  "items": "minecraft:air"
-				},
-				"legs": {
-				  "items": "minecraft:air"
-				},
 				"feet": {
 				  "items": "kamenridercraft:drivedriver"
 				}

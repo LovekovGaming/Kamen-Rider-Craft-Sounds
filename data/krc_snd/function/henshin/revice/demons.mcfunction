@@ -12,13 +12,13 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 
 execute if entity @s[advancements={tokudata:hooks/transform=false}] run tag @s add demons_henshin
 execute unless score Form_Difference toku.form1 matches 0 run tag @s add demons_henshin
-execute if score @s[tag=demons_henshin] toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:vistamp_down",scope:"henshin_snd"}
-execute if score @s[tag=demons_henshin] toku.form1 matches 1 run function krc_snd:play_global {name:"kamenridercraft:vistamp_down_giant_spider",scope:"henshin_snd"}
-execute if score @s[tag=demons_henshin] toku.form2 matches 0 if score @s toku.form3 matches 0 if score @s toku.form4 matches 0 if score @s toku.form5 matches 0 run function krc_snd:play_global {name:"kamenridercraft:demons_henshin",scope:"henshin_snd"}
-execute if score @s[tag=demons_henshin] toku.form2 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
-execute if score @s[tag=demons_henshin] toku.form2 matches 0 if score @s toku.form3 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
-execute if score @s[tag=demons_henshin] toku.form2 matches 0 if score @s toku.form3 matches 0 if score @s toku.form4 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
-execute if score @s[tag=demons_henshin] toku.form2 matches 0 if score @s toku.form3 matches 0 if score @s toku.form4 matches 0 if score @s toku.form5 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0},tag=demons_henshin] run function krc_snd:play_global {name:"kamenridercraft:vistamp_down",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=1},tag=demons_henshin] run function krc_snd:play_global {name:"kamenridercraft:vistamp_down_giant_spider",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form2=0},tag=demons_henshin] if score @s toku.form3 matches 0 if score @s toku.form4 matches 0 if score @s toku.form5 matches 0 run function krc_snd:play_global {name:"kamenridercraft:demons_henshin",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form2=1..},tag=demons_henshin] run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form2=0},tag=demons_henshin] if score @s toku.form3 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form2=0},tag=demons_henshin] if score @s toku.form3 matches 0 if score @s toku.form4 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form2=0},tag=demons_henshin] if score @s toku.form3 matches 0 if score @s toku.form4 matches 0 if score @s toku.form5 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:demons_trooper",scope:"henshin_snd"}
 execute if entity @s[tag=demons_henshin] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.revice.decide_up","color":"red"}
 
 execute unless entity @s[tag=demons_henshin] if score @s toku.form1 matches 0..1 unless score Form_Difference toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:vistamp_down_giant_spider",scope:"henshin_snd"}

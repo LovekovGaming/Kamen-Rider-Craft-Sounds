@@ -63,23 +63,10 @@
 				}
 			  ]
 			},
-			{
-			  "condition": "minecraft:entity_properties",
-			  "entity": "this",
-			  "predicate": {
-				"equipment": {
-				  "head": {
-					"items": "kamenridercraft:ex_aidhead"
-				  },
-				  "chest": {
-					"items": "kamenridercraft:ex_aidtroso"
-				  },
-				  "legs": {
-					"items": "kamenridercraft:ex_aidlegs"
-				  }
-				}
-			  }
-			}
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/ex-aid_armor"
+		  }
 		  ]
 		}
 	  }

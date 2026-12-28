@@ -3,22 +3,23 @@
 	"1": {
 	  "trigger": "minecraft:effects_changed",
 	  "conditions": {
-		"player": {
-		  "equipment": {
-			"head": {
-			  "items": "kamenridercraft:jhead"
-			},
-			"chest": {
-			  "items": "kamenridercraft:jtroso"
-			},
-			"legs": {
-			  "items": "kamenridercraft:jlegs"
-			},
-			"feet": {
-			  "items": "kamenridercraft:j_spirit"
+		"player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/showa/j_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
+				  "items": "kamenridercraft:j_spirit"
+				}
+			  }
 			}
 		  }
-		},
+		],
 		"effects": {
 		  "kamenridercraft:big": {
 			"amplifier": 2,

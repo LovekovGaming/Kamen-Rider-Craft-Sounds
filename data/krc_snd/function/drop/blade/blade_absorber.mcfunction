@@ -1,9 +1,9 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute if items entity @s container.* kamenridercraft:rouze_absorber as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:absorb_capricorn run tag @s add valid
-execute if items entity @s container.* kamenridercraft:rouze_absorber if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:evolution_caucasus run tag @s add evolution
-execute if items entity @s container.* kamenridercraft:rouze_absorber if score @s krc.henshin-stage matches 1.. as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:silver_evolution_caucasus run tag @s add evolution
+execute if items entity @s container.* kamenridercraft:rouze_absorber as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:absorb_capricorn run tag @s add valid
+execute if items entity @s[scores={krc.henshin-stage=1..}] container.* kamenridercraft:rouze_absorber as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:evolution_caucasus run tag @s add evolution
+execute if items entity @s[scores={krc.henshin-stage=1..}] container.* kamenridercraft:rouze_absorber as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:silver_evolution_caucasus run tag @s add evolution
 execute as @n[type=item,distance=..5,tag=evolution] run tag @s add valid
-execute if predicate tokudata:rider/heisei/blade_armor if entity @s[predicate=krc_snd:has_armor/gorider] if items entity @s container.* kamenridercraft:typhoon_aorider as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if items entity @s contents kamenridercraft:aorider_card run tag @s add gorider_card
+execute if entity @s[predicate=tokudata:rider/heisei/blade_armor,predicate=krc_snd:has_armor/gorider] if items entity @s container.* kamenridercraft:typhoon_aorider as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if items entity @s contents kamenridercraft:aorider_card run tag @s add gorider_card
 execute if entity @n[type=item,distance=..5,tag=gorider_card] run advancement revoke @s only krc_snd:henshin/blade/blay_buckle_off
 execute if entity @n[type=item,distance=..5,tag=gorider_card] run function krc_snd:drop/common/equip_armor {slot: "armor.head", item: "kamenridercraft:akariderhead"}
 execute if entity @n[type=item,distance=..5,tag=gorider_card] run function krc_snd:drop/common/equip_armor {slot: "armor.chest", item: "kamenridercraft:akaridertroso"}
@@ -21,8 +21,8 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=evolution] run advancement grant @s only krc_snd:henshin/blade/king_form_standby 1
 execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=..5,tag=evolution] run function krc_snd:play_global {name:"kamenridercraft:king_start",scope:"henshin_snd"}
 
-execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
-execute if score @s krc.henshin-stage matches 3.. run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:king_standby
-execute if score @s krc.henshin-stage matches 3.. run advancement revoke @s only krc_snd:henshin/blade/king_form_standby
+execute if score @s krc.henshin-stage matches 3 run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:king_standby
+execute if score @s krc.henshin-stage matches 3 run advancement revoke @s only krc_snd:henshin/blade/king_form_standby
 execute if score @s krc.henshin-stage matches 3.. run scoreboard players reset @s krc.henshin-stage
+execute as @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/return_item
 advancement revoke @s from krc_snd:drop/blade/root

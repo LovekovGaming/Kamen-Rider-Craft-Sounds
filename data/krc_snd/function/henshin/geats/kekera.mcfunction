@@ -1,7 +1,7 @@
 execute if entity @s[tag=sound_off] run return 0
 stopsound @a[scores={krc.configs.weapon_snd=1},distance=..50] player kamenridercraft:item.laser_raise_riser.shot
 function krc_snd:henshin/reset_henshin {series:geats}
-execute as @n[type=arrow,nbt={HasBeenShot:false}] run tag @s add sound_invalid
+execute as @n[type=arrow,predicate=krc_snd:first_tick] run tag @s add sound_invalid
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:lrr_start
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:lrr_standby
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:lrr_standby_premium

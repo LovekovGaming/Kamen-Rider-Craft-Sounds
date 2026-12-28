@@ -58,23 +58,10 @@
 				}
 			  }
 			},
-			{
-			  "condition": "minecraft:entity_properties",
-			  "entity": "this",
-			  "predicate": {
-				"equipment": {
-				  "head": {
-					"items": "kamenridercraft:ooohead"
-				  },
-				  "chest": {
-					"items": "kamenridercraft:oootroso"
-				  },
-				  "legs": {
-					"items": "kamenridercraft:ooolegs"
-				  }
-				}
-			  }
-			}
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/ooo_armor"
+		  }
 		  ]
 		}
 	  }

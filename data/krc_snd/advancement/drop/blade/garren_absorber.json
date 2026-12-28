@@ -33,19 +33,14 @@
 			]
 		  },
 		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/blade_armor"
+		  },
+		  {
 			"condition": "minecraft:entity_properties",
 			"entity": "this",
 			"predicate": {
 			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:bladehead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:bladetroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:bladelegs"
-				},
 				"feet": {
 				  "items": "kamenridercraft:garren_buckle"
 				}

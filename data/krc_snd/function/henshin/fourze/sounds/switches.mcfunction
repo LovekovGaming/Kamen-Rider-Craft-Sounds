@@ -133,9 +133,9 @@ execute if score @s krc.seq1 matches 1280 run title @a[scores={krc.configs.sound
 execute if score @s krc.seq1 matches 1300 run function krc_snd:play_global {name:"kamenridercraft:decade_switch",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 1300 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.decade","color":"#ec008c"}
 execute if score @s krc.seq1 matches 1320 run function krc_snd:play_global {name:"kamenridercraft:double_switch",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 1320 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.fourze.double_ooo"}," ",{"translate":"sound.kamenridercraft.decade.double","color":"green"}]
+execute if score @s krc.seq1 matches 1320 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.fourze.double_ooo"}," ",{"translate":"sound.kamenridercraft.decade.double","color":"green"}]
 execute if score @s krc.seq1 matches 1340 run function krc_snd:play_global {name:"kamenridercraft:ooo_switch",scope:"henshin_snd"}
-execute if score @s krc.seq1 matches 1340 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.fourze.double_ooo"}," ",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
+execute if score @s krc.seq1 matches 1340 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.fourze.double_ooo"}," ",{"translate":"sound.kamenridercraft.decade.ooo","color":"red"}]
 execute if score @s krc.seq1 matches 1360 run function krc_snd:play_global {name:"kamenridercraft:shin-chan_switch",scope:"henshin_snd"}
 execute if score @s krc.seq1 matches 1360 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.fourze.shin-chan","color":"red"}
 execute if score @s krc.seq2 matches 20 run advancement revoke @s only krc_snd:henshin/fourze/fourze_switches

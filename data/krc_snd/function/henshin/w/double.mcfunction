@@ -12,13 +12,13 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 
 execute if score @s toku.form1 matches 0 if items entity @s weapon.mainhand kamenridercraft:shippu_memory run tag @s add shippu_in
 execute if score @s toku.form2 matches 0 if items entity @s weapon.mainhand kamenridercraft:kirifuda_memory run tag @s add kirifuda_in
-execute if score @s[tag=!shippu_in] toku.form1 matches 0 if items entity @s weapon.offhand kamenridercraft:shippu_memory run tag @s add shippu_in
-execute if score @s[tag=!kirifuda_in] toku.form2 matches 0 if items entity @s weapon.offhand kamenridercraft:kirifuda_memory run tag @s add kirifuda_in
+execute if entity @s[scores={toku.form1=0},tag=!shippu_in] if items entity @s weapon.offhand kamenridercraft:shippu_memory run tag @s add shippu_in
+execute if entity @s[scores={toku.form2=0},tag=!kirifuda_in] if items entity @s weapon.offhand kamenridercraft:kirifuda_memory run tag @s add kirifuda_in
 execute unless score @s[tag=!shippu_in,tag=!kirifuda_in] toku.form1 matches 6 run function krc_snd:play_global {name:"kamenridercraft:doubledriver_open",scope:"henshin_snd"}
 execute unless score @s[tag=shippu_in] toku.form1 matches 6 run function krc_snd:play_global {name:"kamenridercraft:doubledriver_open_jidaigeki",scope:"henshin_snd"}
 execute unless score @s[tag=!shippu_in,tag=kirifuda_in] toku.form1 matches 6 run function krc_snd:play_global {name:"kamenridercraft:doubledriver_open_jidaigeki",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 6 run function krc_snd:play_global {name:"kamenridercraft:gold_xtreme",scope:"henshin_snd"}
 execute if score @s toku.form1 matches 6 unless score Form_Difference toku.form1 matches -1 run function krc_snd:play_global {name:"kamenridercraft:doubledriver_open",scope:"henshin_snd"}
-execute if score @s krc.configs.xtreme matches 1 unless score @s toku.form1 matches 6 if score @s toku.form1 matches 5..7 run tag @s add xtreme_armor
+execute if entity @s[scores={krc.configs.xtreme=1,toku.form1=5..7}] unless score @s toku.form1 matches 6 run tag @s add xtreme_armor
 
 advancement grant @s only krc_snd:henshin/w/doubledriver_off 1

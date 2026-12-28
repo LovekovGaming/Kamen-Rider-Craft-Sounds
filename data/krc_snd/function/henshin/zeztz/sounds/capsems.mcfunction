@@ -1,8 +1,8 @@
 advancement revoke @s only krc_snd:henshin/zeztz/capsems 2
 
-execute if score @s[advancements={krc_snd:henshin/zeztz/capsems={full=true}}] krc.seq1 matches 12 run function krc_snd:play_global {name:"kamenridercraft:full_capsem",scope:"henshin_snd"}
-execute if score @s[advancements={krc_snd:henshin/zeztz/capsems={full=true,impact=true}}] krc.seq1 matches 12 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zeztz.full","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.impact","color":"red"}]
-execute if score @s[advancements={krc_snd:henshin/zeztz/capsems={full=true,rise=true}}] krc.seq1 matches 12 run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zeztz.full","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rise","color":"white"}]
+execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={full=true}},scores={krc.seq1=12}] run function krc_snd:play_global {name:"kamenridercraft:full_capsem",scope:"henshin_snd"}
+execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={full=true,impact=true}},scores={krc.seq1=12}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zeztz.full","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.impact","color":"red"}]
+execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={full=true,rise=true}},scores={krc.seq1=12}] run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zeztz.full","color":"aqua"}," ",{"translate":"sound.kamenridercraft.zeztz.rise","color":"white"}]
 
 execute if score @s krc.seq1 matches ..19 run return 0
 execute if entity @s[advancements={krc_snd:henshin/zeztz/capsems={impact=true}}] run function krc_snd:play_global {name:"kamenridercraft:impact_capsem",scope:"henshin_snd"}

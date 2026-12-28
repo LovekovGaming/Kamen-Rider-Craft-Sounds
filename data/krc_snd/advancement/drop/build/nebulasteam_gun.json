@@ -20,21 +20,8 @@
 			}
 		  },
 		  {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-			  "equipment": {
-				"head": {
-				  "items": "kamenridercraft:buildhead"
-				},
-				"chest": {
-				  "items": "kamenridercraft:buildtroso"
-				},
-				"legs": {
-				  "items": "kamenridercraft:buildlegs"
-				}
-			  }
-			}
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/build_armor"
 		  }
 		]
 	  }

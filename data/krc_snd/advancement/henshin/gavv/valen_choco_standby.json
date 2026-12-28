@@ -19,20 +19,13 @@
 					  "1": true
 					}
 				  }
-				},
-				"equipment": {
-				  "head": {
-					"items": "kamenridercraft:gavv_head"
-				  },
-				  "chest": {
-					"items": "kamenridercraft:gavv_troso"
-				  },
-				  "legs": {
-					"items": "kamenridercraft:gavv_legs"
-				  }
 				}
 			  }
 			},
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/reiwa/gavv_armor"
+		  },
 			{
 			  "condition": "minecraft:entity_scores",
 			  "entity": "this",

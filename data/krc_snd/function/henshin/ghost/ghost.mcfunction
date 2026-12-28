@@ -11,9 +11,9 @@ stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenrider
 stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player kamenridercraft:thank_you_tousan
 
 execute if score @s toku.form1 matches 1 if items entity @s weapon.mainhand kamenridercraft:tousan_ghost_eyecon run tag @s add tousan_eyecon
-execute if score @s toku.form1 matches 0 unless entity @s[tag=tousan_eyecon] run function krc_snd:play_global {name:"kamenridercraft:ghost_driver_push",scope:"henshin_snd"}
-execute if score @s[tag=tousan_eyecon] toku.form1 matches 0 run function krc_snd:play_global {name:"kamenridercraft:thank_you_tousan",scope:"henshin_snd"}
-execute if score @s[tag=tousan_eyecon] toku.form1 matches 0 run scoreboard players set @s krc.seq1 76
+execute if entity @s[scores={toku.form1=0},tag=!tousan_eyecon] run function krc_snd:play_global {name:"kamenridercraft:ghost_driver_push",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0},tag=tousan_eyecon] run function krc_snd:play_global {name:"kamenridercraft:thank_you_tousan",scope:"henshin_snd"}
+execute if entity @s[scores={toku.form1=0},tag=tousan_eyecon] run scoreboard players set @s krc.seq1 76
 execute if score @s toku.form1 matches 1.. run function krc_snd:play_global {name:"kamenridercraft:ghost_driver_push",scope:"henshin_snd"}
 execute unless score @s toku.form1 matches 1 run tag @s remove tousan_eyecon
 

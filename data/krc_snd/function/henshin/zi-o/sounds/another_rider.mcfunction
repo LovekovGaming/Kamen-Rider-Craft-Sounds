@@ -15,7 +15,7 @@ execute if items entity @s armor.feet kamenridercraft:another_wizard_driver run 
 execute if items entity @s armor.feet kamenridercraft:another_fourze_driver run function krc_snd:play_global {name:"kamenridercraft:another_fourze",scope:"henshin_snd"}
 execute if items entity @s armor.feet kamenridercraft:another_fourze_driver run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.general.fourze","color":"#935c27"}
 execute if items entity @s armor.feet kamenridercraft:another_ooo_driver run function krc_snd:play_global {name:"kamenridercraft:another_ooo",scope:"henshin_snd"}
-execute if items entity @s armor.feet kamenridercraft:another_ooo_driver run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar ["",{"translate":"sound.kamenridercraft.zi-o.another_ooo","color":"#9c9900"}]
+execute if items entity @s armor.feet kamenridercraft:another_ooo_driver run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar [{"translate":"sound.kamenridercraft.zi-o.another_ooo","color":"#9c9900"}]
 execute if items entity @s armor.feet kamenridercraft:another_w_driver run function krc_snd:play_global {name:"kamenridercraft:another_w",scope:"henshin_snd"}
 execute if items entity @s armor.feet kamenridercraft:another_w_driver run title @a[scores={krc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.kamenridercraft.zi-o.w","color":"dark_green"}
 execute if items entity @s armor.feet kamenridercraft:another_decadriver run function krc_snd:play_global {name:"kamenridercraft:another_decade",scope:"henshin_snd"}

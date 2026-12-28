@@ -4,22 +4,23 @@
 	  "1": {
 		"trigger": "minecraft:inventory_changed",
 		"conditions": {
-		  "player": {
-			"equipment": {
-			  "head": {
-				"items": "kamenridercraft:wizard_head"
-			  },
-			  "chest": {
-				"items": "kamenridercraft:wizard_troso"
-			  },
-			  "legs": {
-				"items": "kamenridercraft:wizard_legs"
-			  },
-			  "feet": {
-				"items": "#krc_snd:white_wizardriver"
+		  "player": [
+		  {
+			"condition": "minecraft:reference",
+			"name": "tokudata:rider/heisei/wizard_armor"
+		  },
+		  {
+			"condition": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+			  "equipment": {
+				"feet": {
+				  "items": "#krc_snd:white_wizardriver"
+				}
 			  }
 			}
 		  }
+		]
 		}
 	  }
 	},

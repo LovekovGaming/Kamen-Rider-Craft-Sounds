@@ -1,8 +1,5 @@
 execute if entity @n[type=item,distance=..5,tag=pick_up] run stopsound @a[scores={krc.configs.henshin_snd=1},distance=..20] player minecraft:entity.item.pickup
-execute unless score @s toku.form1 matches 0 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:perfect_puzzle_gashat run tag @s add valid
-execute unless score @s toku.form1 matches 0 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:perfect_puzzle_gashat run tag @s add perfect_puzzle
-execute unless score @s toku.form1 matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:knock_out_fighter_gashat run tag @s add valid
-execute unless score @s toku.form1 matches 1 as @n[type=item,distance=..5,predicate=krc_snd:valid_item] if data entity @s Thrower if items entity @s contents kamenridercraft:knock_out_fighter_gashat run tag @s add knock_out_fighter
+execute as @n[type=item,distance=..5,predicate=krc_snd:first_tick] if data entity @s Thrower if items entity @s contents kamenridercraft:perfect_puzzle_gashat run tag @s add valid
 execute if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 1
 
 execute unless items entity @s armor.feet kamenridercraft:paradoxbelt if score @s krc.henshin-stage matches 1 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players add @s krc.henshin-stage 2
@@ -12,8 +9,10 @@ execute if score @s krc.henshin-stage matches 2 if entity @n[type=item,distance=
 
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run scoreboard players set @s krc.seq1 0
 execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:play_global {name:"kamenridercraft:gashat_gear_dual",scope:"henshin_snd"}
-execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=perfect_puzzle] run advancement grant @s only krc_snd:henshin/ex-aid/puzzle_standby 1
-execute if score @s krc.henshin-stage matches 3 if entity @n[type=item,distance=..5,tag=knock_out_fighter] run advancement grant @s only krc_snd:henshin/ex-aid/fighter_standby 1
+execute if entity @s[scores={krc.henshin-stage=3},advancements={tokudata:hooks/transform=false},predicate=!tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/puzzle_standby 1
+execute if entity @s[scores={krc.henshin-stage=3},advancements={tokudata:hooks/transform=false},predicate=tokudata:sneaking] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/fighter_standby 1
+execute if entity @s[scores={krc.henshin-stage=3,toku.form1=1}] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/puzzle_standby 1
+execute if entity @s[scores={krc.henshin-stage=3,toku.form1=0}] if entity @n[type=item,distance=..5,tag=valid] run advancement grant @s only krc_snd:henshin/ex-aid/fighter_standby 1
 
 execute unless items entity @s armor.feet kamenridercraft:paradoxbelt if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run function krc_snd:drop/common/equip_armor {slot: "armor.feet", item: "kamenridercraft:paradoxbelt"}
 execute if score @s krc.henshin-stage matches 4 if entity @n[type=item,distance=..5,tag=valid] run advancement revoke @s from krc_snd:henshin/ex-aid/root
